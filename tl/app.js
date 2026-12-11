@@ -106,10 +106,15 @@ function renderStartHere(){
   main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Bumalik sa mga Aralin</a><span class="kicker">MALIGAYANG PAGDATING • MAGSIMULA DITO</span><h1>Pagkilala kay Hesus</h1><p class="lead">Panimula sa iyong paglalakbay sa pag-aaral ng Biblia</p></header><div class="detail-main">${items}<div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Simulan ang Aralin 1 →</a></div></div>`;
 }
 
+function renderBasics(){
+  const basics=START_HERE.basics||[];
+  const items=basics.map(item=>`<details class="basics-question"><summary>${esc(item.question)}</summary><div class="basics-answers">${(item.answers||[]).map(answer=>`<p>${bibleRef(esc(answer))}</p>`).join('')}</div></details>`).join('');
+  main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Bumalik sa mga Aralin</a><span class="kicker">MGA PANGUNAHING TANONG</span><h1>Mga Pangunahing Tanong</h1><p class="lead">Apat na panimulang tanong tungkol kay Hesus, sa Biblia, sa propesiya at sa pananampalataya.</p></header><div class="detail-main"><section class="basics-list" aria-label="Mga Pangunahing Tanong">${items}</section><div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Simulan ang Aralin 1 →</a></div></div>`;
+}
+
 function renderHome(){
   const next=nextStudy()||ORDER[0];
-  main.innerHTML=`<section class="hero"><div class="hero-copy"><span class="kicker">MGA PAG-AARAL SA BIBLIA UPANG MATUKLASAN ANG KATOTOHANAN</span><h1>Kilalanin ang Diyos.<br>Tuklasin ang katotohanan.</h1><p>Malinaw na mga pag-aaral sa Biblia para sa mga nais umunawa sa Kasulatan nang sunod-sunod. Mabubuksan ang susunod na aralin kapag natapos ang nauna.</p><button class="btn btn-primary" data-study="${esc(next.id)}">${user.completed.length?'Magpatuloy sa '+esc(next.title):'Magsimula sa '+esc(next.title)} <span aria-hidden="true">→</span></button><div class="hero-stats"><span>✦ ${ORDER.length} aralin</span><i class="dot"></i><span>Batay sa Biblia</span><i class="dot"></i><span>Isang aralin sa bawat pagkakataon</span></div></div><div class="hero-art"><div class="verse">“At inyong makikilala ang katotohanan, at ang katotohana'y magpapalaya sa inyo.”<span>JUAN 8:32</span></div></div></section>
-    <section class="panel" style="margin:18px 0 24px;padding:22px;border:2px solid #4a8f80"><span class="kicker">BAGO KA RITO? MAGSIMULA DITO</span><h2 style="margin:9px 0">Magsimula Dito — Panimula</h2><p>Isang magiliw na panimula at gabay sa paggamit ng mga pag-aaral sa Biblia. Palaging mabubuksan at hindi kabilang sa 28 aralin.</p><a class="btn btn-primary" href="#start-here">Buksan ang Panimula →</a></section>
+  main.innerHTML=`<section class="hero"><div class="hero-copy"><span class="kicker">MGA PAG-AARAL SA BIBLIA UPANG MATUKLASAN ANG KATOTOHANAN</span><h1>Kilalanin ang Diyos.<br>Tuklasin ang katotohanan.</h1><p>Malinaw na mga pag-aaral sa Biblia para sa mga nais umunawa sa Kasulatan nang sunod-sunod. Mabubuksan ang susunod na aralin kapag natapos ang nauna.</p><a class="btn btn-primary" href="#the-basics">Mga Pangunahing Tanong <span aria-hidden="true">→</span></a><div class="hero-stats"><span>✦ ${ORDER.length} aralin</span><i class="dot"></i><span>Batay sa Biblia</span><i class="dot"></i><span>Isang aralin sa bawat pagkakataon</span></div></div><div class="hero-art"><div class="verse">“At inyong makikilala ang katotohanan, at ang katotohana'y magpapalaya sa inyo.”<span>JUAN 8:32</span></div></div></section>
     <div class="welcome-guide-grid">
       <section class="panel how-guide-panel"><span class="kicker">BAGO KA MAGSIMULA</span><h2>Paano Mag-aral ng Biblia?</h2><p>Sampung praktikal na prinsipyo sa pagbabasa at pag-unawa sa Kasulatan at sa pagtuklas ng katotohanan. Ito ay libreng gabay, hindi isang bilang na aralin.</p><a class="btn btn-primary" href="how-to-study-the-bible.html">Basahin ang Gabay →</a></section>
       <section class="panel how-guide-panel reliability-guide-panel"><span class="kicker">KARAGDAGANG PANIMULANG GABAY</span><h2>${esc(window.BIBLE_RELIABILITY_HOME?.title || 'Mapagkakatiwalaan ba ang Biblia?')}</h2><p>${esc(window.BIBLE_RELIABILITY_HOME?.lead || 'Suriin ang mga sinaunang manuskrito, mga patotoo, at arkeolohiya bago magpasya.')}</p><a class="btn btn-primary" href="bible-reliability.html">Suriin ang Ebidensiya →</a></section>
@@ -204,6 +209,8 @@ function route(){
   if(study&&STUDIES.some(x=>x.id===study)){
     if(!isUnlocked(study)){document.getElementById('homeTab').classList.add('active');if(sharedStudy===study)renderSharedStudyNotice(study);else{renderHome();toast('Tapusin muna ang mga naunang aralin upang mabuksan ang araling iyon.')}}
     else{document.getElementById('homeTab').classList.add('active');renderStudy(STUDIES.find(s=>s.id===study));}
+  }else if(hash==='#the-basics'){
+    document.getElementById('homeTab').classList.add('active');renderBasics();
   }else if(hash==='#start-here'){
     document.getElementById('homeTab').classList.add('active');renderStartHere();
   }else if(hash==='#journey'){

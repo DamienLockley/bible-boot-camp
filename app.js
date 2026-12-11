@@ -106,10 +106,15 @@ function renderStartHere(){
   main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Back to studies</a><span class="kicker">WELCOME • START HERE</span><h1>Getting to Know Jesus</h1><p class="lead">Your introduction to the Bible study journey</p></header><div class="detail-main">${items}<div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Begin Study 1 →</a></div></div>`;
 }
 
+function renderBasics(){
+  const basics=START_HERE.basics||[];
+  const items=basics.map(item=>`<details class="basics-question"><summary>${esc(item.question)}</summary><div class="basics-answers">${(item.answers||[]).map(answer=>`<p>${bibleRef(esc(answer))}</p>`).join('')}</div></details>`).join('');
+  main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Back to studies</a><span class="kicker">THE BASICS</span><h1>The Basics</h1><p class="lead">Four starting questions about Jesus, the Bible, prophecy and faith.</p></header><div class="detail-main"><section class="basics-list" aria-label="The Basics questions">${items}</section><div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Begin Study 1 →</a></div></div>`;
+}
+
 function renderHome(){
   const next=nextStudy()||ORDER[0];
-  main.innerHTML=`<section class="hero"><div class="hero-copy"><span class="kicker">BIBLE STUDIES TO DISCOVER TRUTH</span><h1>Discover God.<br>Discover truth.</h1><p>Clear Bible studies for people who want to understand Scripture step by step. Each lesson unlocks after the one before it is completed.</p><button class="btn btn-primary" data-study="${esc(next.id)}">${user.completed.length?'Continue with '+esc(next.title):'Begin with '+esc(next.title)} <span aria-hidden="true">→</span></button><div class="hero-stats"><span>✦ ${ORDER.length} studies</span><i class="dot"></i><span>Bible based</span><i class="dot"></i><span>One lesson at a time</span></div></div><div class="hero-art"><div class="verse">“You shall know the truth, and the truth shall make you free.”<span>JOHN 8:32</span></div></div></section>
-    <section class="panel" style="margin:18px 0 24px;padding:22px;border:2px solid #4a8f80"><span class="kicker">NEW HERE? BEGIN HERE</span><h2 style="margin:9px 0">Start Here — Introduction</h2><p>A friendly welcome and guide to using the Bible studies. Always available, and not part of the 28 numbered studies.</p><a class="btn btn-primary" href="#start-here">Open Start Here →</a></section>
+  main.innerHTML=`<section class="hero"><div class="hero-copy"><span class="kicker">BIBLE STUDIES TO DISCOVER TRUTH</span><h1>Discover God.<br>Discover truth.</h1><p>Clear Bible studies for people who want to understand Scripture step by step. Each lesson unlocks after the one before it is completed.</p><a class="btn btn-primary" href="#the-basics">The Basics <span aria-hidden="true">→</span></a><div class="hero-stats"><span>✦ ${ORDER.length} studies</span><i class="dot"></i><span>Bible based</span><i class="dot"></i><span>One lesson at a time</span></div></div><div class="hero-art"><div class="verse">“You shall know the truth, and the truth shall make you free.”<span>JOHN 8:32</span></div></div></section>
     <div class="welcome-guide-grid">
       <section class="panel how-guide-panel"><span class="kicker">BEFORE YOU BEGIN</span><h2>How Do You Study the Bible?</h2><p>Ten practical principles to help you read Scripture, understand its meaning and discover the truth for yourself. This is a free introductory guide, not a numbered study.</p><a class="btn btn-primary" href="how-to-study-the-bible.html">Read How to Study →</a></section>
       <section class="panel how-guide-panel reliability-guide-panel"><span class="kicker">ANOTHER INTRODUCTORY GUIDE</span><h2>${esc(window.BIBLE_RELIABILITY_HOME?.title || 'Can We Trust the Bible?')}</h2><p>${esc(window.BIBLE_RELIABILITY_HOME?.lead || 'Investigate manuscripts, ancient witnesses and archaeology before deciding for yourself.')}</p><a class="btn btn-primary" href="bible-reliability.html">Explore the Evidence →</a></section>
@@ -204,6 +209,8 @@ function route(){
   if(study&&STUDIES.some(x=>x.id===study)){
     if(!isUnlocked(study)){document.getElementById('homeTab').classList.add('active');if(sharedStudy===study)renderSharedStudyNotice(study);else{renderHome();toast('Complete the earlier studies first to unlock that lesson.')}}
     else{document.getElementById('homeTab').classList.add('active');renderStudy(STUDIES.find(s=>s.id===study));}
+  }else if(hash==='#the-basics'){
+    document.getElementById('homeTab').classList.add('active');renderBasics();
   }else if(hash==='#start-here'){
     document.getElementById('homeTab').classList.add('active');renderStartHere();
   }else if(hash==='#journey'){
