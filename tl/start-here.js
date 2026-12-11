@@ -32,7 +32,7 @@ const START_HERE = {
         "Sinabi ni Hesus, “Magsiparito sa akin, kayong lahat na nangapapagal at nangabibigatang lubha, at kayo’y aking papagpapahingahin” (Mateo 11:28; malayang salin mula sa KJV). Inaanyayahan kang tuklasin mismo kung sino Siya at kung ano ang kahulugan ng Kaniyang pag-ibig para sa iyong buhay."
       ]
     }
-  ]
+  ],
   "basics": [
   {
     "question": "Tungkol saan ang Kristiyanismo (ang Ebanghelyo)?",

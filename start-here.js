@@ -32,7 +32,7 @@ const START_HERE = {
         "Jesus said, “Come unto me, all ye that labour and are heavy laden, and I will give you rest” (Matthew 11:28, KJV). You are invited to discover for yourself who He is and what His love means for your life."
       ]
     }
-  ]
+  ],
   "basics": [
   {
     "question": "What’s Christianity (The Gospel) all about?",
