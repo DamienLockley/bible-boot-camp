@@ -47,6 +47,7 @@ const css=document.createElement('style');css.textContent=`
 .account-dialog #accountPrimary{width:100%;justify-content:center}
 `;document.head.append(css);
 const $=id=>dialog.querySelector('#'+id),msg=text=>{$('accountStatus').textContent=text||''};
+const waitFor=(promise,ms=12000)=>new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(new Error('Progress check timed out')),ms);Promise.resolve(promise).then(value=>{clearTimeout(timer);resolve(value)},error=>{clearTimeout(timer);reject(error)})});
 function open(){if(!dialog.open)dialog.showModal()}
 function cleanActionUrl(){history.replaceState(null,'',location.pathname+location.hash)}
 function mode(next,keepMessage=false){
@@ -108,7 +109,7 @@ $('accountForm').onsubmit=async e=>{
      }
      authFlow=false;
      await onSession(credential.user);
-     msg('Naka-sign in na. Binubuksan ang na-save mong progreso…');mode('signed',true);
+     mode('signed',true);
    }
    if(view==='signup'){
      authFlow=true;
@@ -138,15 +139,16 @@ $('accountLogout').onclick=async()=>{
 };
 function mergeData(cloud){const app=window.BIBLE_PROGRESS;if(!app)return;if(cloud&&typeof cloud==='object')app.replace(cloud);else scheduleSync()}
 async function loadCloud(user){
- if(!db||!user)return;hydrating=true;
+ if(!db||!user)return 'skipped';hydrating=true;
  let hasCloudProgress=false,readSucceeded=false;
  try{
-   const snap=await db.collection('study_progress').doc(user.uid).get();
+   const snap=await waitFor(db.collection('study_progress').doc(user.uid).get());
    readSucceeded=true;
    const cloud=snap.exists?snap.data()?.progress?.tagalog:null;
    if(cloud&&typeof cloud==='object'){window.BIBLE_PROGRESS?.replace(cloud);hasCloudProgress=true}
+   return hasCloudProgress?'loaded':'empty';
  }
- catch(error){msg('Hindi mabuksan ang online na progreso: '+firebaseError(error))}
+ catch(error){console.warn('Could not load online progress:',error);return 'failed'}
  finally{hydrating=false;if(readSucceeded&&!hasCloudProgress)scheduleSync()}
 }
 async function flush(){
@@ -163,17 +165,28 @@ async function onSession(user){
  current=nextUser;
  window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;window.dispatchEvent(new Event('bible-access-changed'));
  if(actionMode!=='resetPassword')mode(current?'signed':'signin',true);
- if(!current){hydrating=false;return}
- if(changed)await loadCloud(current);
- const requestedUid=current?.uid;if(!requestedUid)return;
+ if(!current){hydrating=false;return 'signed-out'}
+ const requestedUid=current.uid;
+ const progressState=changed?await loadCloud(current):'already-loaded';
+ if(current?.uid!==requestedUid)return 'superseded';
  try{
-   const snap=await db.collection('study_access').doc(requestedUid).get();
-   if(current?.uid!==requestedUid)return;
+   const snap=await waitFor(db.collection('study_access').doc(requestedUid).get());
+   if(current?.uid!==requestedUid)return 'superseded';
    window.BIBLE_ALL_UNLOCKED=snap.exists&&snap.data()?.all_studies_unlocked===true;
    window.BIBLE_SELECTED_STUDIES=Array.isArray(snap.data()?.selected_studies)?snap.data().selected_studies:[];
    window.dispatchEvent(new Event('bible-access-changed'));
  }catch(error){console.warn('Could not check special study access:',error)}
- finally{hydrating=false}
+ finally{
+   hydrating=false;
+   if(current?.uid===requestedUid&&view==='signed'){
+     msg(progressState==='failed'
+       ?'Naka-sign in ka na, pero hindi pa masuri ang online na progreso. Nananatiling ligtas ang progreso sa device na ito.'
+       :progressState==='empty'
+         ?'Naka-sign in ka na. Walang nahanap na naka-save na progreso; ise-save ang progreso sa device na ito sa account mo.'
+         :'Naka-sign in ka na. Nasuri na ang na-save mong progreso.');
+   }
+ }
+ return progressState;
 }
 async function handleEmailAction(){
  if(!requestedAction||!requestedCode)return;
