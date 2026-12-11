@@ -163,7 +163,7 @@ async function onSession(user){
  if(changed){clearTimeout(syncTimer);hydrating=true}
  current=nextUser;
  window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;window.dispatchEvent(new Event('bible-access-changed'));
- if(actionCode!=='resetPassword')mode(current?'signed':'signin',true);
+ if(actionMode!=='resetPassword')mode(current?'signed':'signin',true);
  if(!current){hydrating=false;return 'signed-out'}
  const requestedUid=current.uid;
  const progressState=changed?await loadCloud(current):'already-loaded';
