@@ -12,14 +12,21 @@
 - Preserve the distinction between warning judgments before probation closes and the seven last plagues **after** Christ's intercession ends (Revelation 15–16; 22:11). Do not call the seven last plagues a further appeal to repentance.
 
 ## Allowed source boundaries
-Use **only the previously approved project sources**; a new outside commentary, website, AI answer or unsupplied assertion is **not** an authority for changing the manuscripts. In order of responsibility:
-1. The Bible, principally the King James Version (KJV), including internal Scripture-to-Scripture explanations and Daniel–Revelation cross-references.
-2. Previously supplied and approved **Salvation in Symbols and Signs (SISS / SSS)** programmes, study transcripts, notes and associated source materials; verify particular detail against the actual programme or supplied excerpt before claiming it.
-3. Previously approved **Ellen G. White** material, including *The Acts of the Apostles*, *The Great Controversy* and other EGW books actually used/approved in the Daniel study, with accurate, verifiable references.
-4. Previously approved **Seventh-day Adventist Bible Commentary**, and approved historicist research/material supplied for the studies.
-5. **Uriah Smith** may be used where relevant and consistent with the project's decisions, but *not* as an automatic override of newer approved final interpretations.
-6. The **approved Revelation 12/13/17 seven-heads patch**, and subsequent approved EN/TL patches, determine the adopted treatment of those passages. Do not silently replace these with Smith's different seven/eighth-government scheme.
-Do not fabricate quotations, URLs, page references, programme numbers or historical citations. Record missing source checks for review instead.
+Use **only the previously approved project sources**. The established authority order is:
+1. **The Bible**, principally the King James Version (KJV), interpreted by Scripture-to-Scripture comparisons and Daniel–Revelation connections.
+2. **Ellen G. White, especially *The Great Controversy*** (the supplied 1888 edition), followed by other approved EGW works: *Early Writings*, *The Acts of the Apostles*, *Prophets and Kings*, *The Desire of Ages* and any other book whose use was expressly approved. Quote only from the actual text with verifiable references.
+3. **Salvation in Symbols and Signs (SISS/SSS)**, the owner's supplied programme guides/notes. SISS has interpretive priority **over Uriah Smith** where they differ, subordinate to Scripture and the approved EGW source hierarchy.
+4. The supplied **SDA Bible Commentary** (Daniel, volume 4; Revelation, volume 7), *Light Bearers* and *Preludes of Hope* study series, together with other previously supplied/approved studies such as *Unsealing of Daniel*, Gibson/Rafferty materials, Lyle Southwell's notes and the approved prophetic chart.
+5. **Uriah Smith**, including the supplied 1897 *Daniel and the Revelation*, is a relevant approved historicist guide but is **not** an override for the SISS interpretation or later owner-approved patches.
+6. Previously approved Daniel master and Revelation 12/13/17 seven-heads/horns patch, and subsequent approved English/Tagalog site patches, are binding editorial decisions. Keep historical claims and attribution accurate.
+
+**Previously supplied source inventory (verify original files before extracting or quoting):**
+- Revelation: 61 SISS/SSS PDF notes (programmes 1–72), 20 *Light Bearers* PDFs, 10 *Preludes of Hope* PDFs.
+- Daniel: separate SISS programmes 73–112 archive (19 PDFs in a later re-upload; earlier fuller archive contained more material), SDA Bible Commentary Daniel 1–12, Gibson/Rafferty materials, *Unsealing of Daniel*, Lyle Southwell, Uriah Smith 1897, prophetic charts and history references.
+- EGW: previously supplied *The Great Controversy* (1888) and *Early Writings* (1882), with additional approved books named above.
+- Official SDA material, AdventAI and EGW Writings resources were previously authorised as **reference/verification** within the agreed SDA-source boundaries. They are not permission to introduce unrelated outside interpretations; any AdventAI suggestion still requires independent checking against the approved primary texts.
+
+**Access limitation:** An earlier conversation inventory, master text mentioning a source, or a search excerpt is **not the same as opening the original source**. Confirm the specific source PDF/text is retrievable before asserting its wording, programme number or page reference. If not, flag the source as still needing recovery; do not silently substitute web material. Do not fabricate citations or claims.
 
 ## Which masters are authoritative
 - The **latest owner-approved English Word master** for each site is the editable content authority; identify its actual filename, date and version before editing. Do not assume that an older V2, “Pass 50,” or interim patch is the latest.
