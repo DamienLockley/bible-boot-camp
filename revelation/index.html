@@ -500,6 +500,11 @@ document.addEventListener("keydown",function(event){const h=event.target.closest
   }
   let activeChapter;
   let activeScene;
+  // rev-scroll-to-selection-v1: scroll only after the selected content is visible.
+  function scrollToSelection(target) {
+    if (!target) return;
+    requestAnimationFrame(() => target.scrollIntoView({block:'start', behavior:'instant'}));
+  }
 
   function showSection(scene) {
     activeScene = scene;
@@ -541,9 +546,8 @@ document.addEventListener("keydown",function(event){const h=event.target.closest
         button.dataset.scene = scene.id;
         button.setAttribute('aria-pressed', 'false');
         button.addEventListener('click', () => {
-          if (activeScene === scene) return;
-          history.pushState(null, '', '#' + scene.id);
-          showSection(scene);
+          if (location.hash !== '#' + scene.id) history.pushState(null, '', '#' + scene.id);
+          followHash();
         });
         list.append(button);
       });
@@ -562,13 +566,12 @@ document.addEventListener("keydown",function(event){const h=event.target.closest
   function followHash() {
     const target = document.getElementById(location.hash.slice(1));
     const chapter = target?.closest('#study > section.chapter') || null;
+    document.body.classList.toggle('rev-about-view', Boolean(target?.closest('#about-sources')));
     selectChapter(chapter);
     highlightBook(target,chapter);
     const scene = target?.closest('article.scene[id]') || null;
     showSection(scene);
-    if (target && target !== chapter && target !== scene) {
-      requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
-    }
+    scrollToSelection(target);
   }
 
   chapterLinks.forEach(link => link.addEventListener('click', event => {
@@ -577,9 +580,7 @@ document.addEventListener("keydown",function(event){const h=event.target.closest
     if (!chapter) return;
     event.preventDefault();
     if (location.hash !== link.hash) history.pushState(null, '', link.hash);
-    selectChapter(chapter);
-    highlightBook(chapter,chapter);
-    showSection(null);
+    followHash();
   }));
   bookLinks.forEach(link => link.addEventListener('click',event=>{
     if(event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)return;
