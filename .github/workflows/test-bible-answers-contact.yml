@@ -1,0 +1,19 @@
+name: Bible Answers contact checks
+on:
+  push:
+    paths:
+      - 'bible-answers/**'
+      - 'site-config.js'
+      - 'tests/bible-answers-contact.test.cjs'
+      - '.github/workflows/test-bible-answers-contact.yml'
+  workflow_dispatch:
+jobs:
+  contact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock jsdom@26
+      - run: node tests/bible-answers-contact.test.cjs
