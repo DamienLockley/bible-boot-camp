@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "cases": [
+    [
+      "en",
+      "Are all Christians saved",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "Lahat ba ng mga Kristiyano ay maliligtas?",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "once saved always saved",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "Mawawala ba ang kaligtasan ko?",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "How can I be saved?",
+      "grace"
+    ],
+    [
+      "tl",
+      "Paano ako maliligtas?",
+      "grace"
+    ],
+    [
+      "en",
+      "Can good people go to heaven without Jesus?",
+      "need-christ"
+    ],
+    [
+      "tl",
+      "Maliligtas ba ang mabuting tao?",
+      "need-christ"
+    ],
+    [
+      "en",
+      "Can I be saved without baptism?",
+      "baptism"
+    ],
+    [
+      "tl",
+      "Maliligtas ba ako kung hindi ako nabinyagan?",
+      "baptism"
+    ],
+    [
+      "en",
+      "Can God forgive me?",
+      "forgiveness"
+    ],
+    [
+      "tl",
+      "Mapapatawad pa ba ako?",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "I don't feel forgiven",
+      "faith-feelings"
+    ],
+    [
+      "tl",
+      "Hindi ko nararamdamang pinatawad ako",
+      "faith-feelings"
+    ],
+    [
+      "en",
+      "faith and works",
+      "law-love"
+    ],
+    [
+      "tl",
+      "pananampalataya at gawa",
+      "law-love"
+    ],
+    [
+      "en",
+      "What happens when I die?",
+      "death"
+    ],
+    [
+      "en",
+      "salvaton",
+      "grace"
+    ],
+    [
+      "tl",
+      "panalangin",
+      "prayer"
+    ],
+    [
+      "en",
+      "quantum mechanics",
+      ""
+    ]
+  ]
+}
