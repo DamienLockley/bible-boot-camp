@@ -8,45 +8,193 @@
     const button=document.createElement('button');
     button.id='tg-supplement-button'; button.type='button'; button.textContent=label; button.className='nav-link'; button.style.gridColumn='1/-1'; button.style.gridRow='3';
     header.prepend(button);
+    // Only suppress the known unfinished template when its replacement is present.
+    const source=window.TG_SUPPLEMENTARY||[];
+    const full=source.find(s=>/^righteousness by faith$/i.test(s.title.trim())&&s.sections.length>2);
+    const draft=s=>/^righteousness by faitn$/i.test(s.title.trim())&&s.sections.length<=2;
+    const studies=full&&source.some(draft)
+      ?source.filter(s=>s!==full).map(s=>draft(s)?full:s):source;
+    window.TG_SUPPLEMENTARY=studies;
     const dialog=document.createElement('dialog');
-    dialog.style.cssText='width:min(92vw,850px);max-height:85vh;overflow:auto;padding:1.25rem;border:1px solid #aaa;border-radius:12px;color:#203c52;background:white;';
+    dialog.id='tg-library';
+    dialog.setAttribute('aria-labelledby','tg-library-title');
+    const style=document.createElement('style');
+    style.textContent=`
+#tg-library{width:min(94vw,970px);max-width:100%;max-height:90vh;max-height:90dvh;padding:0;border:0;border-radius:18px;color:#183953;background:#f5f8fb;box-shadow:0 20px 80px #041e3955;overflow:auto;overscroll-behavior:contain}
+#tg-library::backdrop{background:rgba(8,30,48,.53)}
+body:has(#tg-library[open]){overflow:hidden}
+#tg-library .tg-head{position:sticky;top:0;z-index:2;background:linear-gradient(110deg,#123852,#175977);color:white;display:flex;align-items:center;gap:14px;padding:20px 24px}
+#tg-library h2{margin:0;font-size:clamp(20px,3vw,26px);line-height:1.22;letter-spacing:-.02em;color:inherit;overflow-wrap:anywhere}
+#tg-library .tg-kicker{font-size:11px;letter-spacing:.13em;font-weight:700;color:#aae2dc;text-transform:uppercase;margin-bottom:4px}
+#tg-library .tg-icon{width:44px;height:44px;flex:none;display:grid;place-items:center;background:#ffffff14;border:1px solid #ffffff36;border-radius:12px;color:#c2f3e9}
+#tg-library .tg-head button{flex:none;display:grid;place-items:center;width:38px;height:38px;color:white;background:#ffffff12;border:1px solid #ffffff52;padding:0;border-radius:50%}
+#tg-library .tg-head button:hover{background:#ffffff35}
+#tg-library .tg-close{margin-left:auto}
+#tg-library .tg-tools{display:flex;align-items:center;gap:16px;margin:18px 24px 14px}
+#tg-library .tg-filter{position:relative;flex:1;min-width:0;color:#567489}
+#tg-library .tg-filter svg{position:absolute;left:14px;top:12px;pointer-events:none}
+#tg-library input,#tg-library select{background:white;color:#163950;width:100%;font:inherit;font-size:16px;border-radius:10px;border:1px solid #bdcfdd;padding:10px 12px 10px 42px;height:44px}
+#tg-library .tg-count{font-size:14px;color:#456175;font-weight:600}
+#tg-library .tg-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;padding:0 24px 24px}
+#tg-library .tg-card{display:flex;align-items:center;gap:12px;text-align:left;line-height:1.32;min-height:62px;font-size:15px;font-weight:650;padding:10px 14px;background:white;color:#173b56;border:1px solid #d7e4ec;border-radius:11px;box-shadow:0 2px 3px #16395606;white-space:normal;overflow-wrap:anywhere}
+#tg-library .tg-card:hover,#tg-library .tg-card:focus-visible{background:#f1fcfa;border-color:#318a88}
+#tg-library .tg-num{flex:none;font-variant-numeric:tabular-nums;display:grid;place-items:center;width:33px;height:33px;font-size:13px;background:#e3f4f1;color:#116864;border-radius:9px}
+#tg-library .tg-card svg{flex:none;color:#53829a;margin-left:auto}
+#tg-library .tg-actions{display:flex;flex-wrap:wrap;gap:8px;padding:14px 22px 0}
+#tg-library .tg-actions button{font-size:14px;padding:8px 12px}
+#tg-library>p{margin:12px 24px;line-height:1.55;color:#41617a}
+#tg-library .tg-read{display:grid;grid-template-columns:minmax(180px,29%) minmax(0,1fr);align-items:start;gap:16px;padding:16px 22px 24px}
+#tg-library nav{display:grid;gap:5px}
+#tg-library nav button{white-space:normal;text-align:left;padding:10px;border-color:transparent;background:transparent;color:#38536a;font-size:14px}
+#tg-library nav button:hover{background:white}
+#tg-library nav button[aria-current]{background:#dcefeb;color:#085d59;border-left:4px solid #167771}
+#tg-library section{background:white;border:1px solid #d9e6ed;padding:20px;border-radius:12px;line-height:1.65;overflow-wrap:anywhere}
+#tg-library section h2{color:#12655e;font-size:21px}
+#tg-library section p:last-child{margin-bottom:0}
+#tg-library select{display:none;padding:8px}
+#tg-library .tg-empty{grid-column:1/-1;text-align:center;padding:20px}
+@media(max-width:700px){
+ #tg-library{width:96vw;border-radius:14px;max-height:93dvh}
+ #tg-library .tg-head{gap:10px;padding:15px}
+ #tg-library .tg-icon{display:none}
+ #tg-library .tg-tools{margin:12px;gap:8px}
+ #tg-library .tg-count{font-size:12px}
+ #tg-library .tg-list{grid-template-columns:minmax(0,1fr);gap:7px;padding:0 12px 14px}
+ #tg-library .tg-card{min-height:54px;padding:9px 11px}
+ #tg-library .tg-read{display:block;padding:12px}
+ #tg-library nav{display:none}
+ #tg-library select{display:block;margin-bottom:10px}
+ #tg-library .tg-actions{padding:12px 12px 0}
+ #tg-library>p{margin:12px}
+ #tg-library section{padding:14px}
+}`;
+    document.head.append(style);
     document.body.append(dialog);
+    const icon=(paths,size=20)=>'<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="'+paths+'"/></svg>';
+    function el(tag,cls,parent,text){
+      const node=document.createElement(tag);
+      node.className=cls;
+      if(text!==undefined)node.textContent=text;
+      parent.append(node);return node;
+    }
     function makeButton(text,fn,parent){
-      const b=document.createElement('button');b.type='button';b.textContent=text;
-      b.style.cssText='margin:.25rem;padding:.55rem .8rem;white-space:normal;';
-      b.addEventListener('click',fn);parent.append(b);return b;
+      const b=el('button','',parent,text);b.type='button';
+      b.addEventListener('click',fn);return b;
     }
-    function heading(text,parent){
-      const h=document.createElement('h2');h.textContent=text;parent.append(h);
-    }
+    function heading(text,parent){return el('h2','',parent,text);}
     function paragraphs(list,parent){
       list.forEach(text=>{
-        const p=document.createElement('p');
+        const p=el('p','',parent);
         if(typeof highlightRefs==='function')p.innerHTML=highlightRefs(text);
         else p.textContent=text;
-        parent.append(p);
+      });
+    }
+    function displayTitle(title){
+      if(title!==title.toUpperCase())return title;
+      return title.toLowerCase().replace(/\b[a-z]+\b/g,(word,i,s)=>{
+        if(i&&!/[—:–]\s*$/.test(s.slice(0,i))&&/^(a|an|and|as|at|by|for|from|in|of|on|or|the|to|with|ang|ng|sa|na|mga|ay|ni|at)$/.test(word))return word;
+        if(/^(kjv|egw|sda|bibleapi)$/.test(word))return word.toUpperCase();
+        if(i&&s[i-1]==="'"||i&&s[i-1]==="’")return word;
+        return word[0].toUpperCase()+word.slice(1);
       });
     }
     function reset(title,back){
-      dialog.replaceChildren();
-      makeButton(tl?'Isara':'Close',()=>dialog.close(),dialog);
-      if(back)makeButton(tl?'Bumalik':'Back',back,dialog);
-      heading(title,dialog);
+      dialog.replaceChildren();dialog.scrollTop=0;
+      const head=el('div','tg-head',dialog);
+      if(back){
+        const b=makeButton('',back,head);b.title=tl?'Bumalik':'Back to studies';b.setAttribute('aria-label',b.title);
+        b.innerHTML=icon('M20 12H4m7-7-7 7 7 7');
+      }else{
+        el('span','tg-icon',head).innerHTML=icon('M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20',26);
+      }
+      const box=el('div','',head);
+      el('div','tg-kicker',box,back?label:(tl?'Gabay ng Guro':'Teacher’s Guide'));
+      heading(title,box).id='tg-library-title';
+      const close=makeButton('',()=>dialog.close(),head);close.className='tg-close';
+      close.title=tl?'Isara':'Close';close.setAttribute('aria-label',close.title);
+      close.innerHTML=icon('M6 6l12 12M18 6 6 18');
     }
-    function menu(){
+    function menu(value='',selected=null,scroll=0){
       reset(label);
-      const studies=window.TG_SUPPLEMENTARY||[];
-      studies.forEach(study=>makeButton(study.title,()=>openStudy(study),dialog));
-      if(!studies.length)paragraphs([tl?'Wala pang karagdagang pag-aaral.':'No supplementary studies yet.'],dialog);
+      const tools=el('div','tg-tools',dialog),filter=el('div','tg-filter',tools);
+      filter.innerHTML=icon('M16 16l5 5M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 1 0 15 0');
+      const input=el('input','',filter);input.type='search';input.value=value;
+      input.placeholder=tl?'Salain ang mga pamagat':'Filter study titles';
+      input.setAttribute('aria-label',input.placeholder);
+      const count=el('span','tg-count',tools);count.setAttribute('role','status');
+      const list=el('div','tg-list',dialog);
+      const normal=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+      function draw(){
+        const words=normal(input.value).split(' ');
+        list.replaceChildren();let n=0;
+        studies.forEach((study,i)=>{
+          if(!words.every(w=>normal(study.title).includes(w)))return;
+          n++;
+          const b=makeButton('',()=>openStudy(study,input.value,dialog.scrollTop),list);
+          b.className='tg-card';
+          el('span','tg-num',b,String(i+1).padStart(2,'0'));
+          el('span','',b,displayTitle(study.title));
+          b.insertAdjacentHTML('beforeend',icon('M9 6l6 6-6 6',17));
+          if(study===selected)b.focus({preventScroll:true});
+        });
+        count.textContent=(n===studies.length?n:n+' / '+studies.length)+' '+(tl?'pag-aaral':studies.length===1?'study':'studies');
+        if(!n)el('p','tg-empty',list,tl?'Walang nahanap na pag-aaral.':'No studies found.');
+      }
+      input.oninput=draw;
+      input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)list.querySelector('button')?.click();};
+      draw();dialog.scrollTop=scroll;
     }
-    function openStudy(study){
-      reset(study.title,menu);
+    function openStudy(study,value='',scroll=0){
+      reset(displayTitle(study.title),()=>menu(value,study,scroll));
+      const actions=el('div','tg-actions',dialog);
+      if(study.pdf){
+        const url=new URL(study.pdf, document.baseURI).href;
+        makeButton(tl?'Buksan / I-print ang PDF':'Open / Print PDF',()=>window.open(url,'_blank','noopener'),actions);
+        makeButton(tl?'I-download ang PDF':'Download PDF',()=>{
+          const a=document.createElement('a');a.href=url;a.download=study.title+'.pdf';a.click();
+        },actions);
+        const local=location.protocol==='file:' || /^(localhost|127\.|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.|\[::1\])/.test(location.hostname);
+        if(local && navigator.share && navigator.canShare){
+          makeButton(tl?'Ibahagi ang PDF':'Share PDF',async()=>{
+            try{
+              const response=await fetch(url);
+              if(!response.ok)throw Error();
+              const file=new File([await response.blob()],study.title+'.pdf',{type:'application/pdf'});
+              if(!navigator.canShare({files:[file]}))throw Error();
+              await navigator.share({files:[file],title:study.title});
+            }catch(e){if(e.name!=='AbortError')window.open(url,'_blank','noopener');}
+          },actions);
+        }else if(!local && navigator.share){
+          makeButton(tl?'Ibahagi ang PDF':'Share PDF',async()=>{
+            try{await navigator.share({title:study.title,url});}
+            catch(e){if(e.name!=='AbortError')window.prompt('PDF',url);}
+          },actions);
+        }else if(!local){
+          makeButton(tl?'Kopyahin ang link':'Copy PDF link',()=>window.prompt('PDF',url),actions);
+        }
+      }
+      if(!actions.children.length)actions.remove();
       paragraphs(study.intro,dialog);
-      const nav=document.createElement('nav');dialog.append(nav);
-      const content=document.createElement('section');dialog.append(content);
-      study.sections.forEach(section=>makeButton(section.title,()=>{
+      const reader=el('div','tg-read',dialog);
+      const labelText=tl?'Mga bahagi':'Study sections';
+      const nav=el('nav','',reader);nav.setAttribute('aria-label',labelText);
+      const pick=el('select','',reader);pick.setAttribute('aria-label',labelText);
+      const content=el('section','',reader);content.setAttribute('aria-live','polite');
+      function choose(i){
+        const section=study.sections[i];if(!section)return;
+        Array.from(nav.children).forEach((b,j)=>{
+          if(i===j)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
+        });
+        pick.selectedIndex=i;
         content.replaceChildren();heading(section.title,content);paragraphs(section.paragraphs,content);
-      },nav));
+      }
+      study.sections.forEach((section,i)=>{
+        makeButton(section.title,()=>{choose(i);dialog.scrollTop=0;},nav);
+        el('option','',pick,section.title);
+      });
+      pick.onchange=()=>choose(pick.selectedIndex);
+      choose(0);
+      if(dialog.open)dialog.querySelector('.tg-head button').focus({preventScroll:true});
     }
     window.tgOpenSupplement=hit=>{
       openStudy(window.TG_SUPPLEMENTARY[hit.supp]);
