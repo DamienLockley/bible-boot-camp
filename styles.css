@@ -135,20 +135,45 @@ button:disabled{cursor:not-allowed;opacity:.5}
 }
 
 /* GTKJ-EN-TL-HEADER-UNIFIED-v1 */
-/* Keep both editions on the same responsive grid, including long TL navigation labels. */
-@media (min-width:701px) and (max-width:1399px) {
- .site-header .topbar {display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;gap:10px 12px;align-items:center;flex-wrap:nowrap!important;padding-top:9px;padding-bottom:9px}
- .site-header .brand {grid-column:1;grid-row:1;min-width:0}
- .site-header .main-nav {grid-column:1 / -1;grid-row:2;order:0!important;width:100%!important;justify-content:center;min-width:0;flex-wrap:wrap}
- .site-header .header-actions {grid-column:2;grid-row:1;margin:0!important;justify-self:end;display:flex;align-items:center;flex-wrap:nowrap}
- .site-header #connectButton {grid-column:3;grid-row:1;justify-self:end;margin:0!important}
+/* GTKJ-DESKTOP-LAYOUT-v2 */
+/* One deliberate brand/tools row and a separate, consistently styled navigation row. */
+.site-header .main-nav{background:transparent;border-radius:0;padding:0;gap:6px;align-items:center;min-width:0}
+.site-header .main-nav .nav-link{display:inline-flex;align-items:center;justify-content:center;min-height:38px;border:1px solid var(--line);border-radius:9px;padding:7px 13px;background:var(--surface);color:var(--ink);font-size:.86rem;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;white-space:nowrap;box-shadow:none;flex:0 0 auto}
+.site-header .main-nav .nav-link[hidden]{display:none!important}
+.site-header .main-nav .nav-link:hover{background:var(--surface2);border-color:var(--gold)}
+.site-header .main-nav .nav-link.active{background:#21483e;color:#fff;border-color:#21483e}
+:root[data-theme="dark"] .site-header .main-nav .nav-link.active{background:#d1e7d8;color:#193a33;border-color:#d1e7d8}
+.site-header .header-actions{align-items:center;gap:8px}
+.site-header .header-actions .btn,.site-header .header-actions .icon-button,.site-header .header-actions .gtkj-language-flag,.site-header #connectButton{height:40px;min-height:40px;border-radius:9px;flex-shrink:0}
+.site-header .header-actions .icon-button,.site-header #connectButton{width:40px}
+.site-header .header-actions .btn{display:inline-flex;align-items:center;justify-content:center;padding:0 13px!important;line-height:1.3}
+.site-header .brand{min-width:0}
+.site-header .brand>span:last-child{min-width:0}
+@media(min-width:931px){
+ #main.shell,.site-header .shell{max-width:1520px;padding-left:clamp(24px,3vw,42px);padding-right:clamp(24px,3vw,42px)}
+ #main:has(.detail-grid){max-width:1520px}
+ #main .hero-copy{padding:clamp(42px,4vw,64px)}
+ #main .hero p{max-width:640px}
 }
-@media (min-width:1400px) {
- .site-header .topbar {display:grid!important;grid-template-columns:minmax(180px,1fr) auto auto auto;gap:9px;align-items:center;flex-wrap:nowrap!important}
- .site-header .brand {grid-column:1;grid-row:1;min-width:0}
- .site-header .main-nav {grid-column:2;grid-row:1;order:0!important;width:auto!important;white-space:nowrap}
- .site-header .header-actions {grid-column:3;grid-row:1;margin:0!important;display:flex;flex-wrap:nowrap}
- .site-header #connectButton {grid-column:4;grid-row:1;margin:0!important}
+@media(min-width:701px){
+ .site-header .topbar{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto auto;align-items:center;gap:10px 10px;min-height:0;padding-top:12px;padding-bottom:12px}
+ .site-header .brand{grid-column:1;grid-row:1;justify-self:start;gap:12px}
+ .site-header .brand strong{font-size:1.45rem;white-space:normal;line-height:1.2;display:block}
+ .site-header .brand small{font-size:.62rem;letter-spacing:1.3px;white-space:normal}
+ .site-header .brand-mark{width:48px;height:48px}
+ .site-header .main-nav{grid-column:1/-1;grid-row:2;order:0!important;width:100%!important;justify-content:flex-start;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
+ .site-header .header-actions{grid-column:2;grid-row:1;justify-self:end;margin:0!important;display:flex;flex-wrap:nowrap}
+ .site-header #connectButton{grid-column:3;grid-row:1;justify-self:end;margin:0!important}
+}
+@media(max-width:700px){
+ .site-header .main-nav{flex-wrap:wrap;justify-content:center}
+ .site-header .main-nav .nav-link{min-height:36px;padding:6px 10px;font-size:.78rem;white-space:normal}
+ .site-header .header-actions{flex-wrap:wrap;justify-content:flex-end;min-width:0}
+ .site-header .brand strong{white-space:normal}
+}
+@media(max-width:500px){
+ .site-header .header-actions{width:100%;justify-self:stretch;justify-content:flex-end}
+ .site-header .header-actions .btn{max-width:100%;white-space:normal!important}
 }
 #main:has(.detail-grid) .detail-main:only-child{grid-column:1 / -1}
 .learning-quiz .gtk-quiz-item{min-inline-size:0;margin:1rem 0;padding:.65rem 1rem 1rem;border:1px solid #d6ddd8;border-radius:8px}
