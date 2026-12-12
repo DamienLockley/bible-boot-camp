@@ -21,57 +21,57 @@
           "kind": "core",
           "start": 3,
           "end": 14,
-          "label": "Ang pahayag ng Biblia"
+          "label": "Ang pahayag ng Biblia tungkol sa inspirasyon"
         },
         {
           "kind": "core",
           "start": 15,
           "end": 23,
-          "label": "Magsimula sa karakter ng Diyos"
+          "label": "Katibayan — ang karakter ng Diyos"
         },
         {
           "kind": "core",
           "start": 24,
           "end": 43,
-          "label": "Bakit mahalaga ang propesiya"
+          "label": "Katibayan — mga propesiyang nagbabadya ng mangyayari"
         },
         {
           "kind": "core",
           "start": 44,
           "end": 48,
-          "label": "Pangunahing Pag-aaral 4"
+          "label": "Pagkakatugma sa mga kultura"
         },
         {
           "kind": "core",
           "start": 49,
           "end": 52,
-          "label": "Pangunahing Pag-aaral 5"
+          "label": "Pagkakatugma ng nilalaman"
         },
         {
           "kind": "core",
           "start": 53,
           "end": 61,
-          "label": "Pangunahing Pag-aaral 6"
+          "label": "Pagkakatugma ng mga manuskrito at salin"
         },
         {
           "kind": "core",
           "start": 62,
           "end": 64,
-          "label": "Pangunahing Pag-aaral 7"
+          "label": "Pagkakatugma sa karanasan"
         },
         {
           "kind": "core",
           "start": 65,
           "end": 69,
-          "label": "Suriin ang naririnig"
+          "label": "Paanyayang magpatuloy sa pag-aaral"
         }
       ],
       "application": {
-        "text": "Paglalapat: Ilapit ang aral kay Hesus sa iyong pang-araw-araw na buhay.",
+        "text": "Ang Kasulatan ay isang paanyayang kilalanin ang karakter ng Diyos, higit pa sa pangangalap ng impormasyon.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano ka tutugon kay Hesus?",
+        "text": "Nais mo bang patuloy na tuklasin kung ano ang inihahayag ng Kasulatan tungkol sa Diyos?",
         "origin": "Word master"
       }
     },
@@ -127,11 +127,11 @@
         }
       ],
       "application": {
-        "text": "Paglalapat: Ilapit ang aral kay Hesus sa iyong pang-araw-araw na buhay.",
+        "text": "Ihambing ang pag-ibig at habag ng Diyos sa pamimilit at paghihimagsik.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano ka tutugon kay Hesus?",
+        "text": "Ano ang ipinakikita sa iyo ng pagkakaiba ng daan ng Diyos at ng daan ni Satanas tungkol sa karakter ng Diyos?",
         "origin": "Word master"
       }
     },
@@ -289,11 +289,11 @@
         }
       ],
       "application": {
-        "text": "Ang kaligtasan ay isang kaloob ng biyaya ng Diyos na humahantong sa pagbabago ng buhay.",
+        "text": "Tinatanggap ang biyaya bilang kaloob. Inihahayag ng krus ang pag-ibig ng Diyos.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Handa ka bang lumapit sa Diyos sa pananampalataya at tanggapin ang Kanyang kaloob?",
+        "text": "Paano ka maaaring tumugon sa kaloob na biyaya ng Diyos?",
         "origin": "Word master"
       }
     },
@@ -337,11 +337,11 @@
         }
       ],
       "application": {
-        "text": "Ang pag-ibig sa Diyos ay humuhubog sa pagsunod mula sa binagong puso, hindi sa pamamagitan ng pagtatrabaho para sa kaligtasan.",
+        "text": "Bunga ng kaligtasan ang pagsunod.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano maipakikita ng iyong pagsunod ang pag-ibig at pasasalamat sa Diyos?",
+        "text": "Ano ang pagkakaiba ng pagsunod kay Hesus dahil sa pag-ibig at ng pagsisikap upang makamit ang Kanyang pagsang-ayon?",
         "origin": "Word master"
       }
     },
@@ -357,13 +357,13 @@
           "kind": "core",
           "start": 3,
           "end": 11,
-          "label": "Sino ang antikristo ayon kay Juan?"
+          "label": "Ang kahulugan at diwa ng antikristo"
         },
         {
           "kind": "core",
           "start": 12,
           "end": 22,
-          "label": "Ang mga kapangyarihan sa propesiya ni Daniel"
+          "label": "Daniel 7 at ang mga katangiang nagpapakilala"
         },
         {
           "kind": "core",
@@ -375,69 +375,69 @@
           "kind": "supplement",
           "start": 30,
           "end": 43,
-          "label": "Ipagtanggol ang katotohanan tungkol sa antikristo"
+          "label": "Ang anti ba ay nangangahulugang laban sa o kapalit ng?"
         },
         {
           "kind": "supplement",
           "start": 44,
           "end": 95,
-          "label": "Buod ng huling tunggalian"
+          "label": "Ano ang mga usapin tungkol sa pagsamba at pagsunod?"
         },
         {
           "kind": "supplement",
           "start": 96,
           "end": 130,
-          "label": "Karagdagang Pag-aaral 3"
+          "label": "Paano inuunawa ang mga halimaw at iba pang simbolo ng propesiya?"
         },
         {
           "kind": "supplement",
           "start": 131,
           "end": 184,
-          "label": "Karagdagang Pag-aaral 4"
+          "label": "Anong mga katangiang nagpapakilala ang tinatalakay sa kasaysayan?"
         },
         {
           "kind": "supplement",
           "start": 185,
           "end": 219,
-          "label": "Mga sangguniang pangkasaysayan tungkol sa antikristo"
+          "label": "Sino ang sampung sungay at anu-ano ang mga nahating kaharian?"
         },
         {
           "kind": "supplement",
           "start": 220,
           "end": 240,
-          "label": "Karagdagang Pag-aaral 6"
+          "label": "Anong mga pag-angkin sa awtoridad ang binabanggit?"
         },
         {
           "kind": "supplement",
           "start": 241,
           "end": 264,
-          "label": "Karagdagang Pag-aaral 7"
+          "label": "Anong mga sanggunian ang tumatalakay sa pag-uusig at sa takdang panahon ng propesiya?"
         },
         {
           "kind": "supplement",
           "start": 265,
           "end": 329,
-          "label": "Karagdagang Pag-aaral 8"
+          "label": "Anong mga pahayag tungkol sa awtoridad ng papa ang sinipi?"
         },
         {
           "kind": "supplement",
           "start": 330,
           "end": 336,
-          "label": "Karagdagang Pag-aaral 9"
+          "label": "Ano ang sinasabi tungkol sa pagpapatawad ng mga kasalanan?"
         },
         {
           "kind": "supplement",
           "start": 337,
           "end": 371,
-          "label": "Mga puntong mamarkahan sa Biblia"
+          "label": "Paano mamarkahan ng guro ang mga sanggunian sa Biblia?"
         }
       ],
       "application": {
-        "text": "Manatiling nakasentro kay Hesus at suriin sa Kasulatan ang bawat aral at pag-aangkin ng awtoridad. Ang layunin ng propesiya ay higit na katapatan sa Kanya at pag-ibig sa kapwa.",
+        "text": "Panatilihing sentro ang katapatan kay Hesus at huwag ituon ang galit sa mga indibidwal na mananampalataya.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo mapananatiling si Hesus, sa halip na takot o isang taong pinuno, ang sentro ng iyong pananampalataya at pagsamba?",
+        "text": "Paano mo mapananatiling sentro ng iyong pananampalataya si Cristo?",
         "origin": "Word master"
       }
     },
@@ -453,45 +453,45 @@
           "kind": "core",
           "start": 3,
           "end": 20,
-          "label": "Ang kalagayan ng propesiya"
+          "label": "Ang propesiya at ang layunin nito"
         },
         {
           "kind": "core",
           "start": 21,
           "end": 44,
-          "label": "Ang Mesiyas na Pinahiran"
+          "label": "Ang Mesiyas at ang mahahalagang yugto ng propesiya"
         },
         {
           "kind": "core",
           "start": 45,
           "end": 65,
-          "label": "Paglaganap ng ebanghelyo sa mga bansa"
+          "label": "Katuparan at pagpapahayag ng ebanghelyo"
         },
         {
           "kind": "supplement",
           "start": 66,
           "end": 76,
-          "label": "Karagdagang mga punto"
+          "label": "Anong iba pang katibayan at detalye ang ibinibigay?"
         },
         {
           "kind": "supplement",
           "start": 77,
           "end": 91,
-          "label": "Apendiks: Ang propesiya ng pitumpung linggo"
+          "label": "Paano nauugnay rito ang paglilingkod ni Esteban?"
         },
         {
           "kind": "supplement",
           "start": 92,
           "end": 120,
-          "label": "Karagdagang Pag-aaral 3"
+          "label": "Paano nagkakaugnay ang Daniel 8 at 9?"
         }
       ],
       "application": {
-        "text": "Ipinapakita ng takdang panahon ng propesiya ang katapatan ng Diyos sa Kanyang mga pangako at itinuturo tayong magtiwala kay Jesu-Cristo bilang Mesiyas at Tagapagligtas.",
+        "text": "Layunin ng propesiya na patibayin ang pagtitiwala kay Hesus bilang Mesiyas.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano pinatitibay ng mga pangako ng Diyos at ng katuparan ng propesiya ang iyong pagtitiwala kay Hesus?",
+        "text": "Paano naaapektuhan ng mga ugnayang ito sa Biblia ang iyong pagtitiwala kay Cristo?",
         "origin": "Word master"
       }
     },
@@ -499,47 +499,47 @@
       "id": 8,
       "title": "Ang Pagiging Makasaysayan ni Hesus",
       "source_unit_count": 62,
-      "purpose": "KAALAMAN SA PAGTUTURO — Bakit itinala ng mga manunulat ang mga pangyayari: Ipinakilala ni Lucas ang kanyang Ebanghelyo bilang isang salaysay na maingat na sinaliksik. Sinabi ni Juan na pinili niya ang ilang mga tanda upang maniwala ang mga tao kay Hesus. Hindi nila inilalarawan ang Cristianismo bilang pilosopiya lamang; ipinahahayag nilang may mga tunay na pangyayaring naganap.",
-      "central_truth": "Tanong sa talakayan: Ayon kay Lucas, ano ang nais niyang matamo ng kanyang mambabasa?",
+      "purpose": "Suriin ang mga makasaysayang sangguniang hindi Cristiano tungkol kay Hesus, pati ang katibayan tungkol sa Kanyang paglilingkod at sa kilusan ng mga unang Cristiano.",
+      "central_truth": "Mga makasaysayang sanggunian at katibayan tungkol kay Hesus.",
       "intro_origin": "proposed",
       "groups": [
         {
           "kind": "core",
           "start": 1,
           "end": 19,
-          "label": "Kasaysayan at patotoo tungkol kay Hesus"
+          "label": "Mga sangguniang Griyego at Romano na hindi Cristiano"
         },
         {
           "kind": "core",
           "start": 20,
           "end": 34,
-          "label": "Ang mga saksi ayon sa konteksto"
+          "label": "Mga sinaunang sangguniang Judio"
         },
         {
           "kind": "core",
           "start": 35,
           "end": 49,
-          "label": "Ang ebidensiya ay tumuturo kay Hesus"
+          "label": "Ano ang sinasabi ng mga sangguniang ito tungkol kay Hesus?"
         },
         {
           "kind": "supplement",
           "start": 50,
           "end": 55,
-          "label": "Kabanalan at buhay na binago"
+          "label": "Paano ito nauugnay sa kabanalan at kaligtasan?"
         },
         {
           "kind": "supplement",
           "start": 56,
           "end": 61,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Limang punto ng Calvinism (suriin ang pagkakalagay)"
         }
       ],
       "application": {
-        "text": "Ang pagtitiwala sa makasaysayang katibayan tungkol kay Hesus ay dapat humantong sa personal na pagkakilala sa Kanya at sa pagbabagong-buhay.",
+        "text": "Suriing mabuti ang katibayan sa kasaysayan at maging bukas sa mga tapat na tanong.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano ka tutugon kay Hesus batay sa mga patotoong ito at sa mensahe ng mga Ebanghelyo?",
+        "text": "Nais mo bang suriin ang mga Ebanghelyo sa liwanag ng mga makasaysayang sangguniang ito?",
         "origin": "Word master"
       }
     },
@@ -555,27 +555,27 @@
           "kind": "core",
           "start": 3,
           "end": 46,
-          "label": "Ang kahulugan ng makatarungang paghuhukom"
+          "label": "Bakit inihahayag ng paghuhukom ang karakter ng Diyos?"
         },
         {
           "kind": "core",
           "start": 47,
           "end": 66,
-          "label": "Ang paghuhukom at ebanghelyo"
+          "label": "Ang mga yugto ng paghuhukom at ang mga nakikibahagi rito"
         },
         {
           "kind": "core",
           "start": 67,
           "end": 79,
-          "label": "Ang tugon ng pananampalataya sa paghuhukom"
+          "label": "Ang pamantayan at ang tungkulin ni Cristo"
         }
       ],
       "application": {
-        "text": "Ipinapakita ng paghuhukom na ang Diyos ay makatarungan, hayag, at mapagmahal. Tinatawag Niya tayong magtiwala kay Hesus at tumugon sa Kanyang biyaya ngayon.",
+        "text": "Pag-isipan ang katarungan at pagiging hayag ng paghuhukom ng Diyos kasabay ng gawaing pagliligtas ni Hesus.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Anong pasiya ang nais mong gawin ngayon bilang pagtugon sa katarungan at pag-ibig ng Diyos?",
+        "text": "Ano ang kahulugan para sa iyo ng paninindigan ng Diyos para sa katarungan?",
         "origin": "Word master"
       }
     },
@@ -591,21 +591,33 @@
           "kind": "core",
           "start": 3,
           "end": 24,
-          "label": "Ang mahabang panahong propetiko"
+          "label": "Ang santuwaryo at ang Araw ng Pagtubos"
         },
         {
           "kind": "core",
           "start": 25,
+          "end": 48,
+          "label": "Ang makalangit na paglilingkod ni Cristo"
+        },
+        {
+          "kind": "core",
+          "start": 49,
+          "end": 58,
+          "label": "Ang kabuluhan para sa ebanghelyo"
+        },
+        {
+          "kind": "supplement",
+          "start": 59,
           "end": 97,
-          "label": "Ang huwaran ng Araw ng Pagtubos"
+          "label": "Paano nagkakaugnay ang Daniel 2, 7, 8 at 9, at ano ang usapin tungkol sa 1844?"
         }
       ],
       "application": {
-        "text": "Ang mensahe ng 1844 at ng santuwaryo ay dapat magpalalim ng pagtitiwala sa natapos na sakripisyo ni Cristo, sa Kanyang pamamagitan, at sa awa ng Diyos.",
+        "text": "Ipinakikita ng paglilingkod ni Hesus ang paninindigan ng Diyos para sa kaligtasan at katarungan.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano nakatutulong ang pagkaunawa sa ministeryo ni Hesus bilang Dakilang Saserdote upang mamuhay kang handang salubungin Siya?",
+        "text": "Paano pinalalakas ng patuloy na paglilingkod ni Cristo ang iyong pagtitiwala sa Kanya?",
         "origin": "Word master"
       }
     },
@@ -621,43 +633,43 @@
           "kind": "core",
           "start": 3,
           "end": 19,
-          "label": "Mga simbolo ayon sa Kasulatan"
+          "label": "Ang ikalawang halimaw"
         },
         {
           "kind": "core",
           "start": 20,
           "end": 45,
-          "label": "Kalayaan sa halip na sapilitang pagsamba"
+          "label": "Relihiyon, pamahalaan at kalayaan"
         },
         {
           "kind": "supplement",
           "start": 46,
           "end": 75,
-          "label": "Apendiks: Mga sipi at sangguniang pangkasaysayan"
+          "label": "Anong mga sipi ang tungkol sa relihiyon at pamahalaan?"
         },
         {
           "kind": "supplement",
           "start": 76,
           "end": 118,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Ano ang sinasabi tungkol sa iglesia at estado?"
         },
         {
           "kind": "supplement",
           "start": 119,
           "end": 145,
-          "label": "Mga pahayag tungkol sa Holy Office"
+          "label": "Ano ang makasaysayang talakayan tungkol sa Holy Office?"
         },
         {
           "kind": "supplement",
           "start": 146,
           "end": 172,
-          "label": "Karagdagang Pag-aaral 4"
+          "label": "Ano ang sinipi tungkol sa Linggo?"
         },
         {
           "kind": "supplement",
           "start": 173,
           "end": 186,
-          "label": "Karagdagang Pag-aaral 5"
+          "label": "Anong iba pang pahayag tungkol sa politika ang isinama?"
         }
       ],
       "application": {
@@ -665,7 +677,7 @@
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano ka makapaninindigan sa katotohanan at kasabay nito ay maipagtatanggol ang kalayaang panrelihiyon ng iba?",
+        "text": "Paano natin igagalang ang budhi ng iba habang nananatiling tapat sa ating mga paniniwala?",
         "origin": "Word master"
       }
     },
@@ -673,35 +685,35 @@
       "id": 12,
       "title": "Ang Bughaw na Bato:",
       "source_unit_count": 33,
-      "purpose": "KAALAMAN SA PAGTUTURO — Ang bundok at mga tapyas na bato: Nakakita sina Moises at ang mga matatanda ng isang sahig na inilarawang parang sapiro sa ilalim ng mga paa ng Diyos, at tinanggap ni Moises ang mga tapyas na bato. Pareho itong binanggit sa iisang kabanata. Hindi tuwirang sinasabi ng teksto na gawa sa sapiro ang mga tapyas; ang pag-uugnay sa dalawa ay isang mungkahing ilustrasyon at hindi isang nakasaad na katotohanan.",
-      "central_truth": "Tanong sa talakayan: Ano talaga ang sinasabi ng Exodo na parang sapiro?",
+      "purpose": "Suriin ang mga ugnayan ng mga larawan ng santuwaryo, propesiya at kautusan ng Diyos na nagtuturo sa ating pangangailangan kay Hesus.",
+      "central_truth": "Inihahayag ng kautusan ang katuwiran ng Diyos at ang pangangailangan natin sa isang Tagapagligtas. Tugon sa biyaya ang pagsunod.",
       "intro_origin": "proposed",
       "groups": [
         {
           "kind": "core",
           "start": 1,
           "end": 8,
-          "label": "Ang bundok at mga tapyas na bato"
+          "label": "Mga simbolo ng propesiya sa Apocalipsis 17"
         },
         {
           "kind": "core",
           "start": 9,
           "end": 20,
-          "label": "Paglilingkod ng saserdote at kabanalan"
+          "label": "Mga kulay at larawan ng santuwaryo"
         },
         {
           "kind": "core",
           "start": 21,
           "end": 32,
-          "label": "Isinusulat ng Diyos ang kautusan sa puso"
+          "label": "Inaakay tayo ng kautusan ng Diyos kay Hesus"
         }
       ],
       "application": {
-        "text": "Ang mga larawan ng santuwaryo at ang kautusan ay nagtuturo kay Hesus, na nagliligtas sa pamamagitan ng biyaya at nagsusulat ng Kanyang kautusan sa ating puso.",
+        "text": "Ipinakikita ng kautusan ng Diyos ang pangangailangan natin kay Cristo. Ang Kanyang biyaya ang tumutugon sa pangangailangang iyon.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo pahihintulutang hubugin ng pag-ibig at biyaya ni Hesus ang pagsunod mo sa Diyos?",
+        "text": "Paano ka itinuturo ng kautusan kay Hesus sa halip na sa pagtitiwala sa sarili?",
         "origin": "Word master"
       }
     },
@@ -717,49 +729,49 @@
           "kind": "core",
           "start": 3,
           "end": 14,
-          "label": "Pinagpala ang ikapitong araw"
+          "label": "Ang Sabbath at ang Paglalang"
         },
         {
           "kind": "core",
           "start": 15,
           "end": 29,
-          "label": "Paglalang at muling paglalang"
+          "label": "Paglalang, muling paglalang at kaligtasan"
         },
         {
           "kind": "core",
           "start": 30,
           "end": 51,
-          "label": "Pahinga, kagalakan at pagsamba"
+          "label": "Pagsamba at pamamahinga sa ikapitong araw"
         },
         {
           "kind": "supplement",
           "start": 52,
           "end": 68,
-          "label": "Mahihirap na mga talata"
+          "label": "Anong mga sinaunang sangguniang Cristiano ang tumatalakay sa Linggo?"
         },
         {
           "kind": "supplement",
           "start": 69,
           "end": 78,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Ano ang ibig sabihin ng Mga Gawa 20:7?"
         },
         {
           "kind": "supplement",
           "start": 79,
           "end": 104,
-          "label": "Karagdagang Pag-aaral 3"
+          "label": "Paano inuunawa ang mahihirap na talata?"
         },
         {
           "kind": "supplement",
           "start": 105,
           "end": 128,
-          "label": "Karagdagang Pag-aaral 4"
+          "label": "Ano ang sinasabi sa Colosas at sa ibang mga talata?"
         },
         {
           "kind": "supplement",
           "start": 129,
           "end": 143,
-          "label": "Apendiks: Ang Sabbath"
+          "label": "Ano ang sinasabi sa kalakip na talakayang pangkasaysayan?"
         }
       ],
       "application": {
@@ -767,7 +779,7 @@
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo gagawing panahon ng kagalakan, pagsamba, at paglapit kay Hesus ang Sabbath?",
+        "text": "Paano mapalalalim ng oras na kasama ang Diyos ang iyong ugnayan sa Kanya?",
         "origin": "Word master"
       }
     },
@@ -789,19 +801,19 @@
           "kind": "core",
           "start": 14,
           "end": 23,
-          "label": "Pagkabuhay na mag-uli at muling pagkikita"
+          "label": "Ano ang mangyayari sa Kanyang pagdating?"
         },
         {
           "kind": "supplement",
           "start": 24,
           "end": 35,
-          "label": "Mga pagtutol sa hayag na ikalawang pagdating"
+          "label": "Literal, makikita at maririnig ba ang Kanyang pagdating?"
         },
         {
           "kind": "supplement",
           "start": 36,
           "end": 43,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Ano ang ibig sabihin ng pagdating na gaya ng magnanakaw?"
         }
       ],
       "application": {
@@ -809,7 +821,7 @@
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo ipamumuhay ang pag-asang muling darating si Hesus upang makasama ka?",
+        "text": "Paano naaapektuhan ng pangako ng pagbabalik ni Hesus ang iyong pag-asa?",
         "origin": "Word master"
       }
     },
@@ -825,13 +837,13 @@
           "kind": "core",
           "start": 3,
           "end": 21,
-          "label": "Paano nagsisimula ang buhay ng tao"
+          "label": "Ano ang isang buhay na kaluluwa?"
         },
         {
           "kind": "core",
           "start": 22,
           "end": 34,
-          "label": "Ang kamatayan bilang pagtulog"
+          "label": "Paano inilalarawan ng Kasulatan ang kamatayan?"
         },
         {
           "kind": "core",
@@ -851,7 +863,7 @@
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano ka inaaliw ng pangako ni Hesus tungkol sa pagkabuhay na mag-uli sa harap ng kamatayan?",
+        "text": "Paano ka kinakausap ng pangako ng muling pagkabuhay sa iyong karanasan ng pagkawala?",
         "origin": "Word master"
       }
     },
@@ -867,57 +879,57 @@
           "kind": "core",
           "start": 3,
           "end": 18,
-          "label": "Ang usapin ng tanda ay katapatan"
+          "label": "Ang pagsamba at ang tanda"
         },
         {
           "kind": "core",
           "start": 19,
           "end": 23,
-          "label": "Tumugon kay Hesus, hindi sa takot"
+          "label": "Paanyayang sumunod kay Cristo"
         },
         {
           "kind": "supplement",
           "start": 24,
           "end": 43,
-          "label": "Mga katibayan at pananaw tungkol sa tanda"
+          "label": "Ano ang ibig sabihin ng mga simbolo?"
         },
         {
           "kind": "supplement",
           "start": 44,
           "end": 82,
-          "label": "Apendiks: Ang tanda ng halimaw"
+          "label": "Anong mga sanggunian ang tumatalakay sa Sabbath at Linggo?"
         },
         {
           "kind": "supplement",
           "start": 83,
           "end": 117,
-          "label": "Karagdagang Pag-aaral 3"
+          "label": "Anong mga pahayag ng mga denominasyon ang sinipi?"
         },
         {
           "kind": "supplement",
           "start": 118,
           "end": 151,
-          "label": "Karagdagang Pag-aaral 4"
+          "label": "Anong iba pang sangguniang pangkasaysayan ang binabanggit?"
         },
         {
           "kind": "supplement",
           "start": 152,
           "end": 177,
-          "label": "Karagdagang Pag-aaral 5"
+          "label": "Anong mga pahayag ang tungkol sa sapilitang pagpapatupad?"
         },
         {
           "kind": "supplement",
           "start": 178,
           "end": 195,
-          "label": "Karagdagang Pag-aaral 6"
+          "label": "Ano pa ang nilalaman ng kalakip na talakayang pangkasaysayan?"
         }
       ],
       "application": {
-        "text": "Ang sentrong usapin sa propesiya ay ang ating katapatan kay Hesus. Ang pag-ibig, pagtitiwala sa Kanyang Salita, at kalayaan ng budhi ang dapat mag-udyok sa pagsamba.",
+        "text": "Ang pangunahing usapin ay ang ating katapatan kay Hesus. Iwasang hatulan ang ibang tao.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo maipapakita ang tapat na pagsamba kay Hesus nang walang takot at nang may paggalang sa budhi ng iba?",
+        "text": "Kaninong awtoridad ang pinagkakatiwalaan mo kapag hinahamon ang iyong mga paniniwala?",
         "origin": "Word master"
       }
     },
@@ -933,33 +945,33 @@
           "kind": "core",
           "start": 3,
           "end": 14,
-          "label": "Pagkabuhay na mag-uli sa pagdating ni Hesus"
+          "label": "Bakit may isang libong taon?"
         },
         {
           "kind": "core",
           "start": 15,
           "end": 28,
-          "label": "Ang kahulugan ng isang libong taon"
+          "label": "Ang pagdating ni Cristo at ang muling pagkabuhay"
         },
         {
           "kind": "core",
           "start": 29,
           "end": 40,
-          "label": "Paghahambing sa tiwangwang na lupa"
+          "label": "Ang isang libong taon"
         },
         {
           "kind": "core",
           "start": 41,
           "end": 49,
-          "label": "Ang bagong paglalang"
+          "label": "Ang wakas ng tunggalian"
         }
       ],
       "application": {
-        "text": "Ipinapakita ng paghuhukom na makatarungan ang Diyos at na ang hangganan ng Kanyang layunin ay ang panibagong lupa kung saan wala nang kamatayan.",
+        "text": "Inilalahad ang pangwakas na paglutas ng Diyos sa kasamaan bilang makatarungan at hayag sa lahat.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano nagbibigay sa iyo ng pag-asa ang pangako ng Diyos tungkol sa bagong lupa at Kanyang presensiya?",
+        "text": "Anong larawan ng katarungan ng Diyos ang lumilitaw sa pag-aaral na ito?",
         "origin": "Word master"
       }
     },
@@ -975,63 +987,63 @@
           "kind": "core",
           "start": 3,
           "end": 19,
-          "label": "Ang pag-ibig at katarungan ng Diyos"
+          "label": "Ano ang sinasabi ng Kasulatan tungkol sa impiyerno?"
         },
         {
           "kind": "core",
           "start": 20,
           "end": 40,
-          "label": "Ang katapusan ng kasamaan"
+          "label": "Kailan at paano nagaganap ang paghuhukom?"
         },
         {
           "kind": "core",
           "start": 41,
           "end": 54,
-          "label": "Walang-hanggang epekto ng paghuhukom"
+          "label": "Ang karakter ng Diyos at ang wakas ng kasalanan"
         },
         {
           "kind": "core",
           "start": 55,
           "end": 63,
-          "label": "Ang mundong walang kamatayan"
+          "label": "Paanyayang nakasalig sa awa"
         },
         {
           "kind": "supplement",
           "start": 64,
           "end": 79,
-          "label": "Mahihirap na mga talata"
+          "label": "Ano ang tungkol sa mayaman at kay Lazaro?"
         },
         {
           "kind": "supplement",
           "start": 80,
           "end": 87,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Palagi bang tumutukoy sa panahong walang katapusan ang magpakailanman?"
         },
         {
           "kind": "supplement",
           "start": 88,
           "end": 91,
-          "label": "Karagdagang Pag-aaral 3"
+          "label": "Ano ang ibig sabihin ng uod?"
         },
         {
           "kind": "supplement",
           "start": 92,
           "end": 93,
-          "label": "Karagdagang Pag-aaral 4"
+          "label": "May mga espiritu ba sa impiyerno?"
         },
         {
           "kind": "supplement",
           "start": 94,
           "end": 123,
-          "label": "Isang malawak na bangin"
+          "label": "Ano ang ibig sabihin ng malawak na bangin?"
         }
       ],
       "application": {
-        "text": "Hindi sadista ang Diyos. Ang Kanyang paghatol ay dapat maunawaan ayon sa karakter na ipinahayag kay Hesus—pag-ibig, katarungan, at hangaring wakasan ang kasalanan.",
+        "text": "Unawain ang paghuhukom ng Diyos kasabay ng Kanyang hangaring wakasan ang pagdurusa.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano binabago ng pag-ibig at sakripisyo ni Hesus ang iyong pagkaunawa sa paghuhukom at sa karakter ng Diyos?",
+        "text": "Anong larawan ng karakter ng Diyos ang lumilitaw sa mga talatang ito?",
         "origin": "Word master"
       }
     },
@@ -1047,45 +1059,45 @@
           "kind": "core",
           "start": 3,
           "end": 16,
-          "label": "Mga kaloob para sa paglilingkod"
+          "label": "Bakit nagsusugo ang Diyos ng mga propeta?"
         },
         {
           "kind": "core",
           "start": 17,
           "end": 57,
-          "label": "Ang kaloob sa unang iglesia"
+          "label": "Ang paraan ng paggabay sa pamamagitan ng propesiya"
         },
         {
           "kind": "core",
           "start": 58,
           "end": 77,
-          "label": "Subukin ang turo at bunga"
+          "label": "Pagsusuri sa mga nag-aangking nagsasalita bilang propeta"
         },
         {
           "kind": "core",
           "start": 78,
           "end": 82,
-          "label": "Ang patotoo ni Hesus"
+          "label": "Pagtugon sa paggabay ng Diyos"
         },
         {
           "kind": "supplement",
           "start": 83,
           "end": 91,
-          "label": "Paglilinaw sa mga tanong tungkol sa propesiya"
+          "label": "Maaari bang maging propeta ang mga babae?"
         },
         {
           "kind": "supplement",
           "start": 92,
           "end": 103,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Paano dapat suriin ang mga sulating pangpropesiya?"
         }
       ],
       "application": {
-        "text": "Ang anumang kaloob ng propesiya ay dapat sumaksi kay Jesu-Cristo, magpatibay sa Kanyang bayan at masuri ayon sa Kasulatan.",
+        "text": "Dapat palalimin ng gabay na pangpropesiya ang pagtitiwala kay Hesus at suriin ito ayon sa Kasulatan.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo susubukin ang isang mensaheng sinasabing mula sa Diyos nang nananatiling nakasentro kay Hesus?",
+        "text": "Paano ka magiging bukas sa paggabay habang nananatiling nakasalig sa Biblia?",
         "origin": "Word master"
       }
     },
@@ -1101,45 +1113,45 @@
           "kind": "core",
           "start": 3,
           "end": 18,
-          "label": "Ang bayan at mensahe"
+          "label": "Tinitipon ni Cristo ang Kanyang kawan"
         },
         {
           "kind": "core",
           "start": 19,
           "end": 40,
-          "label": "Isang kawan at isang Pastol"
+          "label": "Mga simbolo at ang bayan ng Diyos"
         },
         {
           "kind": "core",
           "start": 41,
           "end": 62,
-          "label": "Misyon sa buong mundo"
+          "label": "Mga katangiang nagpapakilala"
         },
         {
           "kind": "core",
           "start": 63,
           "end": 68,
-          "label": "Katapatan sa araw-araw"
+          "label": "Pagtugon kay Cristo"
         },
         {
           "kind": "supplement",
           "start": 69,
           "end": 83,
-          "label": "Mga tanong tungkol sa iglesia"
+          "label": "Anong mahihirap na talata ang tungkol sa iglesia?"
         },
         {
           "kind": "supplement",
           "start": 84,
           "end": 101,
-          "label": "Apendiks: Ang Natitirang Iglesia"
+          "label": "Anong makasaysayang mga pangyayari ang nauugnay sa 1798?"
         }
       ],
       "application": {
-        "text": "Tinatawag ni Hesus ang Kanyang bayan na pakinggan ang Kanyang tinig, mamuhay nang tapat, at ibahagi ang ebanghelyo sa buong mundo nang may pagpapakumbaba.",
+        "text": "Ang pagiging kabilang sa bayan ng Diyos ay nangangahulugan ng pagsunod kay Hesus at pakikitungo sa iba nang may pag-ibig.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano mo susundin ang tinig ng Mabuting Pastol at maglilingkod sa Kanyang mga tupa nang may pag-ibig?",
+        "text": "Ano ang ibig sabihin ng pagsunod sa Pastol saanman Niya tayo akayin?",
         "origin": "Word master"
       }
     },
@@ -1155,33 +1167,33 @@
           "kind": "core",
           "start": 3,
           "end": 16,
-          "label": "Ang buong buhay ay para sa Diyos"
+          "label": "Pagkakakilanlan at panloob na pagbabago"
         },
         {
           "kind": "core",
           "start": 17,
           "end": 36,
-          "label": "Kapag nagiging diyus-diyosan ang pag-aari"
+          "label": "Pagpapalamuti at mga inuuna"
         },
         {
           "kind": "core",
           "start": 37,
           "end": 61,
-          "label": "Isantabi ang humahadlang"
+          "label": "Pagpapakumbaba at pagpapatotoo"
         },
         {
           "kind": "core",
           "start": 62,
           "end": 67,
-          "label": "Pagiging simple na gaya ni Cristo"
+          "label": "Si Cristo ang ating halimbawa"
         }
       ],
       "application": {
-        "text": "Ang pagiging simple, mapagpakumbaba, at mapagbigay ay dapat magmula sa pusong binabago ni Hesus, hindi sa paghamak sa ibang tao.",
+        "text": "Ang mga pagpili ng isang Cristiano ay dapat magmula sa pusong binago ng Diyos at makita sa kanyang pamumuhay.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Mayroon bang gawi o pag-aari na nais mong isantabi upang mas malaya kang makapaglingkod kay Hesus?",
+        "text": "Anong mga prayoridad ang maaaring inaanyayahan ni Cristo na muli mong pag-isipan?",
         "origin": "Word master"
       }
     },
@@ -1197,45 +1209,45 @@
           "kind": "core",
           "start": 3,
           "end": 13,
-          "label": "Si Hesus at ang panalangin"
+          "label": "Ang halimbawa ni Hesus sa pananalangin"
         },
         {
           "kind": "core",
           "start": 14,
           "end": 25,
-          "label": "Ang Amang nakikinig"
+          "label": "Pananampalataya at kalooban ng Diyos"
         },
         {
           "kind": "core",
           "start": 26,
           "end": 33,
-          "label": "Panalangin ayon sa kalooban ng Diyos"
+          "label": "Buhay na may panalangin"
         },
         {
           "kind": "core",
           "start": 34,
           "end": 40,
-          "label": "Patuloy na panalangin"
+          "label": "Isang paanyayang manalangin"
         },
         {
           "kind": "supplement",
           "start": 41,
           "end": 43,
-          "label": "Mga tanong tungkol sa panalangin"
+          "label": "Mahalaga ba ang posisyon ng katawan sa pananalangin?"
         },
         {
           "kind": "supplement",
           "start": 44,
           "end": 48,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Paano ang pananampalataya at ang panalanging hindi nasagot?"
         }
       ],
       "application": {
-        "text": "Inaanyayahan tayo ni Hesus na lumapit sa Ama araw-araw nang may pagpapakumbaba, katiyakan, at pagtitiwala sa Kanyang kalooban.",
+        "text": "Ang panalangin ay bahagi ng ugnayang may pagtitiwala sa Diyos. Sa pananalangin, ipinauubaya natin sa Kanya ang magiging bunga.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Anong alalahanin ang nais mong ipagkatiwala sa Diyos sa panalangin ngayon?",
+        "text": "Ano ang nais mong ilapit sa Diyos sa panalangin?",
         "origin": "Word master"
       }
     },
@@ -1251,19 +1263,19 @@
           "kind": "core",
           "start": 3,
           "end": 16,
-          "label": "Pagmamalasakit sa buong tao"
+          "label": "Kalusugan ng buong tao"
         },
         {
           "kind": "core",
           "start": 17,
           "end": 29,
-          "label": "Pangangalaga sa nilikha"
+          "label": "Ang orihinal na plano ng Diyos"
         },
         {
           "kind": "core",
           "start": 30,
           "end": 54,
-          "label": "Ang katawan bilang templo"
+          "label": "Nutrisyon at pangangalaga"
         },
         {
           "kind": "core",
@@ -1275,27 +1287,27 @@
           "kind": "supplement",
           "start": 65,
           "end": 75,
-          "label": "Mga tanong tungkol sa pagkain at kalusugan"
+          "label": "Ano ang tungkol sa kalinisang seremonyal?"
         },
         {
           "kind": "supplement",
           "start": 76,
           "end": 91,
-          "label": "Karagdagang Pag-aaral 2"
+          "label": "Anong mga talata ang tumatalakay sa alak?"
         },
         {
           "kind": "supplement",
           "start": 92,
           "end": 97,
-          "label": "Karagdagang Pag-aaral 3"
+          "label": "Ano ang payo ni Pablo at ano ang kalayaan tungkol sa pagkain?"
         }
       ],
       "application": {
-        "text": "Pinahahalagahan ng Diyos ang buong tao—katawan, isip, at espiritu. Ang pag-aalaga sa kalusugan ay dapat maging tugon ng pasasalamat at pagmamahal, hindi sukatan ng pagiging higit sa iba.",
+        "text": "Ang pag-aalaga sa kalusugan ay pagpapahayag ng pasasalamat at mabuting pagiging katiwala. Ang halaga ng tao ay hindi nasusukat dito.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Anong makabuluhang pagbabago sa pang-araw-araw mong gawi ang maaari mong gawin bilang mabuting katiwala ng kalusugang ipinagkaloob ng Diyos?",
+        "text": "Anong praktikal na hakbang tungo sa mas malusog na pamumuhay ang maaari mong isaalang-alang?",
         "origin": "Word master"
       }
     },
@@ -1311,33 +1323,33 @@
           "kind": "core",
           "start": 3,
           "end": 23,
-          "label": "Ang halimbawa ni Hesus"
+          "label": "Ang halimbawa at kahulugan ng bautismo"
         },
         {
           "kind": "core",
           "start": 24,
           "end": 36,
-          "label": "Inilibing at ibinangon kasama ni Cristo"
+          "label": "Pagsisisi at pagiging alagad"
         },
         {
           "kind": "core",
           "start": 37,
           "end": 42,
-          "label": "Bautismo at habambuhay na pagiging alagad"
+          "label": "Paanyayang sumunod kay Cristo"
         },
         {
           "kind": "supplement",
           "start": 43,
           "end": 46,
-          "label": "Mga tanong tungkol sa bautismo"
+          "label": "Ano ang masasabi sa mga pagtutol tungkol sa bautismo?"
         }
       ],
       "application": {
-        "text": "Ang bautismo ay hayagang pagpapahayag ng pananampalataya kay Hesus at ng pagsisimula ng bagong buhay na sumusunod sa Kanya.",
+        "text": "Inilalarawan ng bautismo ang pagtalikod sa kasalanan at pagsisimula ng buhay bilang alagad.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Ano ang kahulugan para sa iyo ng pagsunod kay Hesus at pagpapabautismo bilang Kanyang alagad?",
+        "text": "Anong karagdagang hakbang sa pagsunod kay Hesus ang maaari mong gawin?",
         "origin": "Word master"
       }
     },
@@ -1353,27 +1365,27 @@
           "kind": "core",
           "start": 3,
           "end": 20,
-          "label": "Iisa ang Diyos"
+          "label": "Ang Ama at ang Anak"
         },
         {
           "kind": "core",
           "start": 21,
           "end": 40,
-          "label": "Ama, Anak at Banal na Espiritu"
+          "label": "Ang Espiritu at ang pagkakaisa ng Pagka-Diyos"
         },
         {
           "kind": "supplement",
           "start": 41,
           "end": 52,
-          "label": "Mga tanong sa pagka-Diyos ni Hesus"
+          "label": "Ano ang sinasabi ng Kasulatan tungkol sa pagka-Diyos ni Cristo?"
         }
       ],
       "application": {
-        "text": "Tinatawag tayong sumamba sa iisang Diyos at kilalanin ang pag-ibig at pagkakaisang ipinahahayag sa Ama, Anak, at Banal na Espiritu.",
+        "text": "Ang pagkaunawa sa Pagka-Diyos ay dapat magpalalim ng pag-ibig, pagsamba at pagtitiwala.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Paano nakatutulong ang pagkakilala sa Ama, Anak, at Banal na Espiritu upang lumalim ang pagtitiwala at pag-ibig mo sa Diyos?",
+        "text": "Ano ang natuklasan mo tungkol sa Ama, Anak at Banal na Espiritu?",
         "origin": "Word master"
       }
     },
@@ -1395,13 +1407,13 @@
           "kind": "core",
           "start": 13,
           "end": 22,
-          "label": "Ikapu at pagtitiwala"
+          "label": "Pagiging katiwala at tapat na pagbibigay"
         },
         {
           "kind": "core",
           "start": 23,
           "end": 30,
-          "label": "Panahon at kakayahan bilang mga kaloob"
+          "label": "Pagsunod sa halimbawa ni Hesus"
         }
       ],
       "application": {
@@ -1409,7 +1421,7 @@
         "origin": "Word master"
       },
       "response": {
-        "text": "Anong panahon, kakayahan, o ari-arian ang nais mong higit na ilaan sa paglilingkod sa Diyos at sa kapwa?",
+        "text": "Paano maaaring baguhin ng kagandahang-loob ng Diyos ang paggamit mo sa iyong mga pinagkukunang-yaman at panahon?",
         "origin": "Word master"
       }
     },
@@ -1425,27 +1437,27 @@
           "kind": "core",
           "start": 3,
           "end": 12,
-          "label": "Isinugo ni Hesus ang Kanyang mga alagad"
+          "label": "Tinawag upang magpatotoo"
         },
         {
           "kind": "core",
           "start": 13,
           "end": 20,
-          "label": "Gumawa ng mga alagad"
+          "label": "Pagbabahagi ng ginawa ni Cristo"
         },
         {
           "kind": "core",
           "start": 21,
           "end": 25,
-          "label": "Ipagkatiwala sa Diyos ang mga bunga"
+          "label": "Personal na paanyayang maglingkod"
         }
       ],
       "application": {
-        "text": "Ang pagbabahagi ng ebanghelyo ay pagtulong sa kapwa na makilala si Hesus sa pamamagitan ng ating pananalita, gawa, pagkakaibigan, at pag-ibig.",
+        "text": "Ang pagpapatotoo ay bunga ng personal na pagkilala kay Hesus at pagsunod sa Kanya.",
         "origin": "Word master"
       },
       "response": {
-        "text": "Sino ang isang taong maaari mong mahalin, ipanalangin, at anyayahang higit na makilala si Hesus?",
+        "text": "Sino ang maaaring makinabang sa pakikinig sa ginawa ni Hesus sa buhay mo?",
         "origin": "Word master"
       }
     }

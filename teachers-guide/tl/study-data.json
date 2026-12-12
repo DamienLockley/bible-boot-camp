@@ -2156,7 +2156,7 @@
         },
         {
           "kind": "insight",
-          "text": "Karagdagang pag-aaral: Gamitin ang Exodus 40:9–10, Numbers 7 at Leviticus 16 upang makilala ang pagtatalaga at taunang paglilinis. Iniuugnay ng presentasyon kay Richard Davidson ang magkatulad na pagbasa sa Hebrews 6:19–20 at 10:19–21, na nasa gitna ang Hebrews 9:1–10. Ang pagpasok sa loob ng tabing sa pag-akyat ni Cristo ay hindi nangangahulugang nagsimula na ang huling Araw ng Pagtubos. Suriin muna ang orihinal na pananaliksik sa Griyego bago ituring na tiyak ang mga argumento tungkol sa salita. Bakit mahalaga ang layunin ng pagpasok? (Exodus 40:9–10; Numbers 7:1, 10–11, 84, 88; Leviticus 16; Hebrews 6:19–20; 9:12, 18; 10:19–21)",
+          "text": "Karagdagang pag-aaral — Sa loob ng tabing: layunin ng pagpasok. Gamitin ang Exodus 40:9–10, Numbers 7 at Leviticus 16 upang pag-ibahin ang pagtatalaga at ang taunang paglilinis. Iniuugnay ng presentasyon kay Richard Davidson ang magkatulad na pagbasa sa Hebrews 6:19–20 at 10:19–21, na nasa gitna ang Hebrews 9:1–10. Iniuugnay nito ang enkainizō sa Hebrews 10:20 sa mga salitang ginagamit para sa pagtatalaga sa Numbers 7, at ang tragos sa Hebrews 9:12 sa mga handog para sa pagtatalaga. Ang punto ng argumento ay hindi kailangang mangahulugan ang pagpasok sa loob ng tabing sa pag-akyat ni Cristo na nagsimula na ang huling Araw ng Pagtubos. Suriin ang orihinal na pananaliksik sa Griyego bago ituring na tiyak ang mga argumentong ito tungkol sa mga salita. Itanong: Bakit mahalaga ang layunin ng pagpasok? (Exodus 40:9–10; Numbers 7:1, 10–11, 84, 88; Leviticus 16; Hebrews 6:19–20; 9:12, 18; 10:19–21)",
           "images": []
         }
       ],
@@ -2242,6 +2242,9 @@
         "Leviticus 16",
         "Hebrews 6:19–20",
         "Hebrews 9:1–10",
+        "Hebrews 10:20",
+        "Numbers 7",
+        "Hebrews 9:12",
         "Exodus 40:9–10",
         "Numbers 7:1, 10–11, 84, 88",
         "Leviticus 16",
@@ -2325,6 +2328,8 @@
           "Leviticus 16",
           "Hebrews 6:19–20",
           "Hebrews 9:1–10",
+          "Hebrews 10:20",
+          "Hebrews 9:12",
           "Numbers 7:1, 10–11, 84, 88",
           "Hebrews 6:19–20; 9:12, 18; 10:19–21"
         ]
@@ -7234,27 +7239,27 @@
           "images": []
         },
         {
-          "kind": "text",
+          "kind": "insight",
           "text": "KAALAMAN SA PAGTUTURO — Tinatawag tayo ng paghuhukom sa pagsamba: Tinatawag ng mga huling mensahe ang mga tao na sambahin ang Manlilikha, parangalan ang Diyos, at manatiling tapat kay Hesus. Dapat magbunga ang propesiya ng buhay ng pagtitiwala, pagsamba, at katapatan, hindi ng haka-hakang pumapalit sa araw-araw na pananampalataya.",
           "images": []
         },
         {
-          "kind": "text",
+          "kind": "question",
           "text": "Tanong sa talakayan: Anong praktikal na pagtugon ang hinihingi ng mensahe ng paghuhukom?",
           "images": []
         },
         {
-          "kind": "text",
+          "kind": "answer",
           "text": "Iminungkahing sagot: Paggalang sa Diyos, pagtitiwala kay Hesus, at tapat na pamumuhay.",
           "images": []
         },
         {
-          "kind": "text",
+          "kind": "insight",
           "text": "KONTEKSTONG PANGKASAYSAYAN / PANGPROPESIYA — Ano ang dapat ibunga ng mensahe ng paghuhukom?: Ang praktikal na diin ay ang pagtitiwala kay Hesus bilang Dakilang Saserdote, ang pagiging tapat sa pag-amin ng kasalanan, at ang katiyakan sa awa ng Diyos. Dapat humantong ang aralin sa propesiya sa pagsamba at paghahandang salubungin si Cristo, hindi lamang sa pagtitiwala sa isang petsa. Iniuugnay ng salaysay ng Apocalipsis ang mensahe tungkol sa oras ng paghuhukom sa walang-hanggang ebanghelyo.",
           "images": []
         },
         {
-          "kind": "text",
+          "kind": "heading",
           "text": "Huling pahayag:",
           "images": []
         },
@@ -7284,7 +7289,7 @@
           "images": []
         },
         {
-          "kind": "text",
+          "kind": "heading",
           "text": "Ikalawang bahagi: (Ang kontrobersiya tungkol sa 1844)?",
           "images": []
         },
@@ -7535,95 +7540,95 @@
       ],
       "tables": [
         {
-          "start": 48,
-          "end": 71,
+          "start": 61,
+          "end": 84,
           "rows": [
             [
-              [
-                48
-              ],
-              [
-                49
-              ],
-              [
-                50
-              ]
-            ],
-            [
-              [
-                51
-              ],
-              [
-                52
-              ],
-              [
-                53
-              ]
-            ],
-            [
-              [
-                54
-              ],
-              [
-                55
-              ],
-              [
-                56
-              ]
-            ],
-            [
-              [
-                57
-              ],
-              [
-                58
-              ],
-              [
-                59
-              ]
-            ],
-            [
-              [
-                60
-              ],
               [
                 61
               ],
               [
                 62
+              ],
+              [
+                63
               ]
             ],
             [
-              [
-                63
-              ],
               [
                 64
               ],
               [
                 65
+              ],
+              [
+                66
               ]
             ],
             [
-              [
-                66
-              ],
               [
                 67
               ],
               [
                 68
+              ],
+              [
+                69
               ]
             ],
             [
-              [
-                69
-              ],
               [
                 70
               ],
               [
                 71
+              ],
+              [
+                72
+              ]
+            ],
+            [
+              [
+                73
+              ],
+              [
+                74
+              ],
+              [
+                75
+              ]
+            ],
+            [
+              [
+                76
+              ],
+              [
+                77
+              ],
+              [
+                78
+              ]
+            ],
+            [
+              [
+                79
+              ],
+              [
+                80
+              ],
+              [
+                81
+              ]
+            ],
+            [
+              [
+                82
+              ],
+              [
+                83
+              ],
+              [
+                84
               ]
             ]
           ],
@@ -7631,29 +7636,29 @@
           "caption": "Scripture and teaching comparison"
         },
         {
-          "start": 75,
-          "end": 80,
+          "start": 89,
+          "end": 94,
           "rows": [
             [
               [
-                75
+                89
               ],
               [
-                76
+                90
               ],
               [
-                77
+                91
               ]
             ],
             [
               [
-                78
+                92
               ],
               [
-                79
+                93
               ],
               [
-                80
+                94
               ]
             ]
           ],
@@ -7688,17 +7693,17 @@
           "Psalm 56:8",
           "Revelation 14:6-7",
           "Revelation 14:14-16",
-          "Revelation 22:11",
-          "Daniel 2",
-          "Daniel 7",
-          "Daniel 8",
-          "Mt 24:15",
-          "Rev 14:6",
-          "Daniel 9"
+          "Revelation 22:11"
         ],
         "supplementary": [
+          "Daniel 9",
+          "Daniel 8",
           "Heb 9:11",
           "Col 2:13-17",
+          "Daniel 2",
+          "Daniel 7",
+          "Mt 24:15",
+          "Rev 14:6",
           "Daniel 9:21–23",
           "Hebrews 8:1–2; 9:24–28",
           "Jeremiah 31:31–34",
