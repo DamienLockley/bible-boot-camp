@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cases": [
     [
       "en",
@@ -95,6 +95,226 @@
       "tl",
       "panalangin",
       "prayer"
+    ],
+    [
+      "en",
+      "quantum mechanics",
+      ""
+    ],
+    [
+      "en",
+      "am I lost",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "lost",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "am I doomed",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "Am I going to hell?",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "will I end up in hell",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "am i spiritually lost",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "am I damned",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "I've stuffed up",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "have I messed everything up",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "I'm screwed",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "God has given up on me",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "Does God hate me?",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "is there no hope for me",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "can I make it to heaven",
+      "grace"
+    ],
+    [
+      "en",
+      "am i good enough",
+      "grace"
+    ],
+    [
+      "en",
+      "does Jesus love me",
+      "god-love"
+    ],
+    [
+      "en",
+      "will God take me back",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "I've backslidden",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "I keep messing up",
+      "temptation"
+    ],
+    [
+      "en",
+      "same sin again",
+      "temptation"
+    ],
+    [
+      "en",
+      "I feel ashamed",
+      "faith-feelings"
+    ],
+    [
+      "en",
+      "how can i get right with God",
+      "grace"
+    ],
+    [
+      "en",
+      "do I have to be perfect",
+      "need-christ"
+    ],
+    [
+      "tl",
+      "Mapapahamak ba ako?",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "Pupunta ba ako sa impyerno?",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "Di na ba ako maliligtas?",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "Maliligtas pa ba ako?",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "may chance pa ba ako",
+      "forgiveness"
+    ],
+    [
+      "tl",
+      "may pag-asa pa ba ako?",
+      "forgiveness"
+    ],
+    [
+      "tl",
+      "ang dami kong kasalanan",
+      "forgiveness"
+    ],
+    [
+      "tl",
+      "sumablay ako",
+      "forgiveness"
+    ],
+    [
+      "tl",
+      "Mahal ba ako ng Diyos?",
+      "god-love"
+    ],
+    [
+      "tl",
+      "Makakapasok ba ako sa langit?",
+      "grace"
+    ],
+    [
+      "tl",
+      "Tatanggapin pa ba ako ng Diyos?",
+      "grace"
+    ],
+    [
+      "tl",
+      "Lumayo ako sa Diyos",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "pano ako makabalik kay Hesus",
+      "lasting-faith"
+    ],
+    [
+      "tl",
+      "paulit-ulit akong nagkakasala",
+      "temptation"
+    ],
+    [
+      "tl",
+      "guilty ako",
+      "faith-feelings"
+    ],
+    [
+      "tl",
+      "pano aq maliligtas",
+      "grace"
+    ],
+    [
+      "tl",
+      "am I lost",
+      "lasting-faith"
+    ],
+    [
+      "en",
+      "may chance pa ba ako",
+      "forgiveness"
+    ],
+    [
+      "en",
+      "how to find lost car keys",
+      ""
+    ],
+    [
+      "tl",
+      "nawawala ang susi ko",
+      ""
     ],
     [
       "en",
