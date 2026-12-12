@@ -10,10 +10,8 @@
     header.prepend(button);
     // Only suppress the known unfinished template when its replacement is present.
     const source=window.TG_SUPPLEMENTARY||[];
-    // Keep the complete study in either language; replace the legacy two-section placeholder.
-    const isRighteousness=s=>/^(?:righteousness by fai(?:th|tn)|katuwiran sa pamamagitan ng pananampalataya)$/i.test((s.title||'').trim());
-    const full=source.find(s=>isRighteousness(s)&&s.sections.length>2);
-    const draft=s=>isRighteousness(s)&&s.sections.length<=2;
+    const full=source.find(s=>/^righteousness by faith$/i.test(s.title.trim())&&s.sections.length>2);
+    const draft=s=>/^righteousness by faitn$/i.test(s.title.trim())&&s.sections.length<=2;
     const studies=full&&source.some(draft)
       ?source.filter(s=>s!==full).map(s=>draft(s)?full:s):source;
     window.TG_SUPPLEMENTARY=studies;
