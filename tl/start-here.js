@@ -34,33 +34,35 @@ const START_HERE = {
     }
   ],
   "basics": [
-  {
-    "question": "Tungkol saan ang Kristiyanismo (ang Ebanghelyo)?",
-    "answers": [
-      "Si Hesus ang sentro ng Kristiyanismo. Sa Kaniyang buhay, kamatayan at pagkabuhay na muli, nakikita natin ang pag-ibig ng Diyos at ang plano Niyang ibalik tayo sa Kaniya. (Juan 3:16–17; 1 Corinto 15:3–4)",
-      "Ang pagsunod kay Hesus ay nangangahulugang natututo tayong magtiwala sa Kaniya at hinahayaang hubugin ng Kaniyang halimbawa ang paraan ng ating pamumuhay. (Juan 13:15)"
-    ]
-  },
-  {
-    "question": "Bakit natin kailangan ang Biblia?",
-    "answers": [
-      "Isinasalaysay ng Biblia ang gawain ng Diyos upang iligtas tayo, at si Hesus ang sentro nito. (Lucas 24:27; Juan 5:39)",
-      "Tinutulungan tayo nitong makilala ang Diyos at suriin mismo ang ating naririnig. (2 Timoteo 3:16–17; Gawa 17:11)"
-    ]
-  },
-  {
-    "question": "Tungkol saan ang propesiya?",
-    "answers": [
-      "Ipinakikita ng propesiya na alam ng Diyos ang wakas mula sa pasimula at Siya ang may kapangyarihan sa takbo ng kasaysayan. (Isaias 46:9–10; Daniel 2:28)",
-      "Kapag nakikita nating natutupad ang mga propesiya, nagkakaroon tayo ng dahilan upang magtiwala sa mga pangako ng Diyos, kabilang ang Kaniyang walang hanggang kaharian. (Juan 14:29; Daniel 2:44)"
-    ]
-  },
-  {
-    "question": "Bakit ko kailangan si Hesus?",
-    "answers": [
-      "Inihihiwalay tayo ng kasalanan sa Diyos, at naparito si Hesus upang hanapin at iligtas ang mga nawawala. Sa pamamagitan ng Kaniyang kamatayan at pagkabuhay na muli, nag-aalok Siya ng kapatawaran at pakikipagkasundo sa Diyos, at inaakay Niya tayo sa binagong buhay. (Isaias 59:2; Lucas 19:10; Roma 5:8–10; 2 Corinto 5:17)",
-      "Ipinangako ni Hesus ang buhay na binabago. Habang natututo ka tungkol sa Kaniya at hinahayaang hubugin Niya ang iyong kinabukasan, nag-aalok Siya ng mas mabuting paraan ng pamumuhay at payapang isipan. Ito ang patotoo ko—at ito ang dahilan kung bakit ibinabahagi ko sa iyo ang pag-aaral na ito, at kung bakit buhay pa rin ang mensahe ng Kristiyanismo ngayon. Maaari rin itong maging patotoo mo. Papapasukin mo ba Siya? (Mateo 11:28–30; Roma 12:2)"
-    ]
-  }
-]
+    {
+      "question": "Tungkol saan ang Kristiyanismo (ang Ebanghelyo)?",
+      "answers": [
+        "Si Hesus ang sentro ng Kristiyanismo. Sa Kaniyang buhay, kamatayan at pagkabuhay na muli, nakikita natin ang pag-ibig ng Diyos at ang plano Niyang ibalik tayo sa Kaniya. (Juan 3:16–17; 1 Corinto 15:3–4)",
+        "Ang pagsunod kay Hesus ay nangangahulugang natututo tayong magtiwala sa Kaniya at hinahayaang hubugin ng Kaniyang halimbawa ang paraan ng ating pamumuhay. (Juan 13:15)"
+      ]
+    },
+    {
+      "question": "Bakit natin kailangan ang Biblia?",
+      "answers": [
+        "Isinasalaysay ng Biblia ang gawain ng Diyos upang iligtas tayo, at si Hesus ang sentro nito. (Lucas 24:27; Juan 5:39)",
+        "Tinutulungan tayo nitong makilala ang Diyos at suriin mismo ang ating naririnig. (2 Timoteo 3:16–17; Gawa 17:11)"
+      ]
+    },
+    {
+      "question": "Tungkol saan ang propesiya?",
+      "answers": [
+        "Ipinakikita ng propesiya na alam ng Diyos ang wakas mula sa pasimula at Siya ang may kapangyarihan sa takbo ng kasaysayan. (Isaias 46:9–10; Daniel 2:28)",
+        "Kapag nakikita nating natutupad ang mga propesiya, nagkakaroon tayo ng dahilan upang magtiwala sa mga pangako ng Diyos, kabilang ang Kaniyang walang hanggang kaharian. (Juan 14:29; Daniel 2:44)"
+      ]
+    },
+    {
+      "question": "Bakit ko kailangan si Hesus?",
+      "answers": [
+        "Inihihiwalay tayo ng kasalanan sa Diyos, at naparito si Hesus upang hanapin at iligtas ang mga nawawala. Sa pamamagitan ng Kaniyang kamatayan at pagkabuhay na muli, nag-aalok Siya ng kapatawaran at pakikipagkasundo sa Diyos, at inaakay Niya tayo sa binagong buhay. (Isaias 59:2; Lucas 19:10; Roma 5:8–10; 2 Corinto 5:17)",
+        "Ipinangako ni Hesus ang buhay na binabago. Habang natututo ka tungkol sa Kaniya at hinahayaang hubugin Niya ang iyong kinabukasan, nag-aalok Siya ng mas mabuting paraan ng pamumuhay at payapang isipan. Ito ang patotoo ko—at ito ang dahilan kung bakit ibinabahagi ko sa iyo ang pag-aaral na ito, at kung bakit buhay pa rin ang mensahe ng Kristiyanismo ngayon. Maaari rin itong maging patotoo mo. Papapasukin mo ba Siya? (Mateo 11:28–30; Roma 12:2)",
+        "At siya nga pala, kung gusto mong makipag-ugnayan sa akin, pindutin mo lang ang Help/Connect button sa itaas ng site at magpadala ka sa akin ng mensahe. Binabasa ko silang lahat.",
+        "— Damien Lockley"
+      ]
+    }
+  ]
 };
