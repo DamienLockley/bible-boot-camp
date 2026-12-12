@@ -1,5 +1,5 @@
 {
-  "version": "1.0-initial",
+  "version": "2.0-christ-centred",
   "language": "en",
   "groups": [
     [
@@ -9,23 +9,30 @@
         [
           "bible-authority",
           "How can I recognise God's truth?",
-          "Let Scripture be the standard against which you test every spiritual claim. God can work through teachers and spiritual gifts, but their messages must agree with His written Word. Read a passage in context, compare it with other passages on the same subject and ask God for understanding.",
+          "Let Scripture be the standard against which you test every spiritual claim. God can work through teachers and spiritual gifts, but their messages must agree with His written Word. Read a passage in context, compare it with other passages on the same subject and ask God for understanding.\n\nAsk God to make you willing to follow what He shows you, not merely to confirm what you already believe. A teachable heart and careful study belong together.",
           "Isaiah 8:20; 1 Thessalonians 5:20–21; 2 Timothy 3:16–17",
-          "Book, section 8; section 5"
+          "Book, section 8; section 5; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 10, 12"
         ],
         [
           "bible-reading",
           "Where should I begin reading the Bible?",
-          "Begin with a Gospel, such as John, to get to know Jesus. Read a manageable passage each day, notice what it reveals about God, and consider how it applies to your life. If a verse is difficult, look at the surrounding verses and related passages before drawing a conclusion. You can also study with other believers.",
+          "Begin with a Gospel, such as John, to get to know Jesus. Read a manageable passage each day, notice what it reveals about God, and consider how it applies to your life. If a verse is difficult, look at the surrounding verses and related passages before drawing a conclusion. You can also study with other believers.\n\nBefore opening the Bible, ask the Holy Spirit to help you see Christ. Rather than measuring progress by how many chapters you finish, choose one truth to remember and practise during the day.",
           "John 20:31; Psalm 119:105; Acts 17:11",
-          "Book, sections 5 and 8"
+          "Book, sections 5 and 8; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 10, 11"
         ],
         [
           "bible-message",
           "What is the central message of Scripture?",
-          "The Bible reveals God's love for humanity and His plan to rescue us from sin. Jesus came so that those who trust in Him may receive eternal life. The good news includes forgiveness, a changed life and the hope of being with God forever.",
+          "The Bible reveals God's love for humanity and His plan to rescue us from sin. Jesus came so that those who trust in Him may receive eternal life. The good news includes forgiveness, a changed life and the hope of being with God forever.\n\nThe cross does not persuade an unwilling Father to love us. It reveals the love that moved Him to send His Son. When you read the Bible, look for what it teaches about that love and how Jesus restores our relationship with God.",
           "John 3:16; Romans 6:23; Jeremiah 29:13",
-          "Book, section 8"
+          "Book, section 8; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 1, 2"
+        ],
+        [
+          "doubts",
+          "What should I do when I have doubts about God or the Bible?",
+          "Faith is not the refusal to ask questions. God gives us grounds for trust, even though there are mysteries we cannot fully explain. Study difficult passages patiently and compare them with clearer passages. Ask the Holy Spirit for understanding and be willing to act on the truth you already know.\n\nWrite down a question that troubles you, pray about it, and investigate it carefully with Scripture and a trustworthy fellow believer. Do not let one unanswered question prevent you from following Jesus in the light you have received.",
+          "John 7:17; John 20:29–31; 2 Peter 3:16–18; James 1:5",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 10,12"
         ]
       ]
     ],
@@ -34,32 +41,39 @@
       "Meet the God who created us, loves us and came to save us.",
       [
         [
+          "god-love",
+          "Does God really love me?",
+          "The Father did not begin loving us when Jesus died. He sent Jesus because He already loved us. Jesus shows us the Father's character through His compassion for the suffering, His welcome to sinners who came to Him and His willingness to give His life for us. Sin separates us from God, but His love is reaching out to restore us.\n\nWhen you feel unwanted or ashamed of your past, read how Jesus treated the people who sought His help. Let His life and the cross, rather than your circumstances or feelings, tell you what God is like.",
+          "John 3:16; John 14:9; Romans 5:8; Jeremiah 31:3",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 1"
+        ],
+        [
           "eternal-god",
           "Did God have a beginning?",
-          "Everything in our created world has a beginning, but God is not part of creation. Scripture describes Him as eternal. We cannot fully comprehend an existence beyond our experience of time, yet we can trust the One who has always been and will always be.",
+          "Everything in our created world has a beginning, but God is not part of creation. Scripture describes Him as eternal. We cannot fully comprehend an existence beyond our experience of time, yet we can trust the One who has always been and will always be.\n\nYou do not have to solve every mystery about God before trusting Him. Learn His character from the life of Jesus. Let what He has made clear encourage you when you encounter what you cannot yet understand.",
           "Psalm 90:2; Psalm 93:2; Isaiah 57:15",
-          "Book, section 1"
+          "Book, section 1; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 12, 13"
         ],
         [
           "father-son-spirit",
           "How can God be one and yet three?",
-          "The Bible reveals one God in three distinct persons: the Father, the Son and the Holy Spirit. At Jesus' baptism, the Son is baptised, the Spirit descends and the Father speaks. They are united in divine love and purpose. We can accept what Scripture reveals without claiming to explain every mystery of God's nature.",
+          "The Bible reveals one God in three distinct persons: the Father, the Son and the Holy Spirit. At Jesus' baptism, the Son is baptised, the Spirit descends and the Father speaks. They are united in divine love and purpose. We can accept what Scripture reveals without claiming to explain every mystery of God's nature.\n\nThe Father welcomes us through Jesus, and the Holy Spirit brings the presence of Christ into our daily lives. This truth invites us into fellowship with God, not simply a discussion about His nature.",
           "Deuteronomy 6:4; Matthew 3:16–17; Matthew 28:19; John 17:21",
-          "Book, section 1"
+          "Book, section 1; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 1, 8"
         ],
         [
           "jesus-eternal",
           "Was Jesus created?",
-          "Jesus existed before His birth in Bethlehem. John identifies Him as the divine Word through whom all created things came into being. The description of Christ as firstborn in Colossians points to His supremacy, not to His having been created. Jesus is fully divine and became human to save us.",
+          "Jesus existed before His birth in Bethlehem. John identifies Him as the divine Word through whom all created things came into being. The description of Christ as firstborn in Colossians points to His supremacy, not to His having been created. Jesus is fully divine and became human to save us.\n\nThe greatness of Jesus makes His humility all the more wonderful. The One through whom the world was made chose to share our humanity and bear our sins. You can approach Him with confidence because He understands human weakness.",
           "John 1:1–3, 14; John 8:58; Colossians 1:15–18; Hebrews 13:8",
-          "Book, section 1"
+          "Book, section 1; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 1, 2"
         ],
         [
           "evil",
           "Why does God allow evil?",
-          "God desires willing love rather than obedience produced by fear. The rebellion against Him has been allowed to reveal the consequences of rejecting His government. This does not mean He approves of suffering. Jesus shows us God's compassion, and Scripture promises that evil will ultimately end.",
+          "God desires willing love rather than obedience produced by fear. The rebellion against Him has been allowed to reveal the consequences of rejecting His government. This does not mean He approves of suffering. Jesus shows us God's compassion, and Scripture promises that evil will ultimately end.\n\nDo not judge God's character solely by the pain you are experiencing. Look to Jesus, who entered our suffering to save us. Bring your sorrow to Him, accept help from others, and trust that suffering will not have the last word.",
           "1 John 4:8; 1 Corinthians 4:9; Revelation 21:4",
-          "Book, section 2"
+          "Book, section 2; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 1, 13"
         ]
       ]
     ],
@@ -68,39 +82,67 @@
       "Understand forgiveness, faith and the beginning of a new life.",
       [
         [
+          "need-christ",
+          "Why do I need Jesus if I try to be a good person?",
+          "Education, discipline and good intentions can improve our outward conduct, but they cannot remove guilt or create a heart that truly loves God. Sin has damaged our relationship with Him and our ability to live as He intended. Only Christ can reconcile us to God and give us new spiritual life.\n\nDo not compare your goodness with the failures of others. Ask Jesus to show you your need of Him and to change the motives behind your actions. Depend on His righteousness and ask for the power to live differently.",
+          "John 3:3–7; Romans 7:18–25; Romans 8:3–4; John 14:6",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 2"
+        ],
+        [
           "grace",
           "How can I be saved?",
-          "Salvation is God's gift, not a reward we earn. Jesus gave His life for sinners. Come to Him in faith, acknowledge your sin, ask for forgiveness and surrender your life to Him. His grace not only pardons the past but also gives us strength to follow Him.",
+          "Salvation is God's gift, not a reward we earn. Jesus gave His life for sinners. Come to Him in faith, acknowledge your sin, ask for forgiveness and surrender your life to Him. His grace not only pardons the past but also gives us strength to follow Him.\n\nDo not postpone coming to Jesus until you have made yourself good enough. You need His help even to turn from sin. Tell Him honestly what is wrong, ask Him for a new heart, and trust His promise of forgiveness. Begin following Him today, relying on His strength rather than your own merits.",
           "John 3:16; Ephesians 2:8–10; 1 John 1:9",
-          "Book, sections 2 and 5; Amazing Facts, Bible Study Guides"
+          "Book, sections 2 and 5; Amazing Facts, Bible Study Guides; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 2, 3, 6"
+        ],
+        [
+          "repentance",
+          "What does it mean to repent?",
+          "Repentance is more than regretting the consequences of a wrong decision. It includes sorrow for the sin itself and a willingness to turn away from it. We cannot manufacture genuine repentance by trying harder. Christ draws us through His love, and the Holy Spirit shows us what needs to change.\n\nDo not wait until you feel sufficiently sorry before approaching Jesus. Ask Him to give you a repentant heart. Be honest about the wrong, turn from it with His help and seek to repair the harm it caused.",
+          "Acts 5:31; Romans 2:4; 2 Corinthians 7:10; Acts 3:19; Psalm 51:10",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 3"
+        ],
+        [
+          "surrender",
+          "How do I surrender my life to Jesus?",
+          "God does not force our love or obedience. He asks us to place our decisions, desires and future under His care. Surrender is not a promise that you will never struggle again. It is a genuine choice to belong to Christ and allow Him to work in you.\n\nTell Jesus that you want His will to guide your life. Give Him the specific decision or habit you have been holding back. Ask for strength to act on what is right, then take that step with His help. Renew your commitment each morning.",
+          "Jeremiah 29:13; Joshua 24:15; Philippians 2:13; Romans 12:1–2",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 5,8"
         ],
         [
           "law-love",
           "Why obey if salvation is a gift?",
-          "God rescued Israel from slavery before giving the commandments at Sinai. In the same way, we obey because Christ has rescued us, not to purchase His favour. Love for Jesus leads us to respect His commandments. Obedience is the fruit of faith, not a substitute for it.",
+          "God rescued Israel from slavery before giving the commandments at Sinai. In the same way, we obey because Christ has rescued us, not to purchase His favour. Love for Jesus leads us to respect His commandments. Obedience is the fruit of faith, not a substitute for it.\n\nGod wants more than outward conformity. Ask Christ to change the desires behind your actions so that obedience becomes an expression of love. His righteousness, not your record of achievement, is your hope; His Spirit empowers the changed life that follows.",
           "Exodus 20:1–17; John 14:15; Ephesians 2:8–10",
-          "Book, section 2; Amazing Facts, Bible Study Guides"
+          "Book, section 2; Amazing Facts, Bible Study Guides; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 7, 8"
         ],
         [
           "forgiveness",
           "Have I gone too far for God to forgive me?",
-          "The Holy Spirit leads us to recognise sin and seek forgiveness. The unpardonable sin involves persistently rejecting that work until we refuse repentance. If you long to return to God, do not let fear keep you away. Respond to His invitation today and trust His promise to forgive those who confess.",
+          "The Holy Spirit leads us to recognise sin and seek forgiveness. The unpardonable sin involves persistently rejecting that work until we refuse repentance. If you long to return to God, do not let fear keep you away. Respond to His invitation today and trust His promise to forgive those who confess.\n\nYour fear is not a reason to run away from God. Bring the sin itself to Him and ask for a willing heart. Do not make your feelings the measure of His mercy; rely on His promise and respond to the Spirit while He is drawing you.",
           "Matthew 12:31–32; John 16:8; 1 John 1:9",
-          "Book, section 2"
+          "Book, section 2; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 3, 6"
         ],
         [
           "baptism",
           "What does baptism mean?",
-          "Baptism by immersion expresses faith in Christ and marks the beginning of a new life. It represents burial of the old life and rising to walk with Jesus. Prepare through learning, repentance and faith. When circumstances genuinely prevent baptism, as with the thief on the cross, we can trust God's mercy.",
+          "Baptism by immersion expresses faith in Christ and marks the beginning of a new life. It represents burial of the old life and rising to walk with Jesus. Prepare through learning, repentance and faith. When circumstances genuinely prevent baptism, as with the thief on the cross, we can trust God's mercy.\n\nBaptism is a public commitment to the One who saves you, not the end of your journey. Begin building habits of prayer and Bible reading now, and ask a mature believer to help you prepare and grow after baptism.",
           "Romans 6:3–4; Matthew 28:19–20; Luke 23:39–43",
-          "Book, section 2; Amazing Facts, Bible Study Guides"
+          "Book, section 2; Amazing Facts, Bible Study Guides; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 6, 8"
+        ],
+        [
+          "faith-feelings",
+          "What if I do not feel forgiven?",
+          "God's promise of forgiveness is more dependable than the changing feelings of our hearts. When we sincerely confess our sin and come to Christ in faith, we can trust His word. We need not wait for an extraordinary emotion before believing that He receives us. Faith takes God at His word; it does not excuse continuing deliberately in sin.\n\nRead 1 John 1:9 and John 6:37 slowly. Thank God for His promise, ask Him to help you forsake the wrong, and continue your day in reliance on Christ. Return to these promises whenever discouragement threatens your confidence.",
+          "1 John 1:9; John 6:37; Mark 11:24; Ephesians 1:7",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 6"
         ],
         [
           "lasting-faith",
           "Can I have assurance of salvation?",
-          "Christ does not turn away those who come to Him. We can rest in His promise while choosing to remain with Him. God does not take away our freedom to reject Him, so Scripture encourages us to persevere. When we stumble, return to Jesus in repentance rather than living in constant fear.",
+          "Christ does not turn away those who come to Him. We can rest in His promise while choosing to remain with Him. God does not take away our freedom to reject Him, so Scripture encourages us to persevere. When we stumble, return to Jesus in repentance rather than living in constant fear.\n\nYour confidence rests in Christ's promise, not in how strongly you feel it at a particular moment. Give yourself to Him anew each day. When the Spirit shows you a wrong, acknowledge it, seek forgiveness and continue walking with Jesus. Do not confuse a struggle against sin with a settled decision to abandon Him.",
           "John 6:37; Hebrews 10:23; 2 Peter 2:20–22; Romans 8:14–15",
-          "Book, section 2"
+          "Book, section 2; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 6, 7, 8"
         ]
       ]
     ],
@@ -111,23 +153,23 @@
         [
           "sabbath-day",
           "Which day is the biblical Sabbath?",
-          "God blessed the seventh day at creation, before the nation of Israel existed. The fourth commandment calls us to remember that day. The Gospel account places the Sabbath between the preparation day and the first day of the week, corresponding to Saturday. Scripture does not command a transfer of its holiness to Sunday.",
+          "God blessed the seventh day at creation, before the nation of Israel existed. The fourth commandment calls us to remember that day. The Gospel account places the Sabbath between the preparation day and the first day of the week, corresponding to Saturday. Scripture does not command a transfer of its holiness to Sunday.\n\nAs you learn about the Sabbath, respond to the truth out of love for its Lord. Observing a day cannot buy salvation. Neither should we knowingly set aside God's command because obedience is inconvenient. Ask Him to help you put what you learn into practice.",
           "Genesis 2:1–3; Exodus 20:8–11; Luke 23:54–24:3",
-          "Book, section 3; Amazing Facts, Bible Study Guides"
+          "Book, section 3; Amazing Facts, Bible Study Guides; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 7"
         ],
         [
           "sabbath-joy",
           "How can I enjoy the Sabbath?",
-          "Set aside ordinary work and the concerns of the week to spend time with God. Worship with others, read Scripture, enjoy creation and care for people in need. Jesus' healing ministry shows that compassionate service belongs on the Sabbath. The purpose is a loving relationship with our Creator, not earning salvation.",
+          "Set aside ordinary work and the concerns of the week to spend time with God. Worship with others, read Scripture, enjoy creation and care for people in need. Jesus' healing ministry shows that compassionate service belongs on the Sabbath. The purpose is a loving relationship with our Creator, not earning salvation.\n\nPrepare for the day beforehand so you can give it your attention without unnecessary pressure. Let time in Scripture, prayer, nature and fellowship remind you of God's goodness. Look for a simple way to bring encouragement to someone else.",
           "Leviticus 23:3; Luke 4:16; Matthew 12:9–12; Isaiah 58:13–14",
-          "Book, section 3"
+          "Book, section 3; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 10, 13"
         ],
         [
           "ceremonial-days",
           "Did the cross abolish the Sabbath?",
-          "The annual festival days and sacrifices pointed forward to Christ's saving work. The weekly Sabbath, however, was blessed before sin entered the world and belongs to God's Ten Commandments. Distinguish the ceremonial observances discussed by Paul from the creation memorial rather than treating them as the same institution.",
+          "The annual festival days and sacrifices pointed forward to Christ's saving work. The weekly Sabbath, however, was blessed before sin entered the world and belongs to God's Ten Commandments. Distinguish the ceremonial observances discussed by Paul from the creation memorial rather than treating them as the same institution.\n\nRejoice that Jesus fulfilled the sacrifices that anticipated His death. Let gratitude for that sacrifice lead you to honour God's moral law, including the Sabbath, rather than treating obedience as a way to earn forgiveness.",
           "Genesis 2:1–3; Exodus 20:8–11; Colossians 2:14–17",
-          "Book, sections 3 and 5"
+          "Book, sections 3 and 5; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 7"
         ]
       ]
     ],
@@ -138,23 +180,23 @@
         [
           "fellowship",
           "Why should I join a church?",
-          "Following Jesus brings us into a community of believers. Together we can study, encourage each other, serve and learn to love. Some people cannot attend a congregation, but when fellowship is available it is a valuable part of Christian growth. Look for a church that submits its teachings to Scripture.",
+          "Following Jesus brings us into a community of believers. Together we can study, encourage each other, serve and learn to love. Some people cannot attend a congregation, but when fellowship is available it is a valuable part of Christian growth. Look for a church that submits its teachings to Scripture.\n\nDo not attend only to receive something for yourself. Pray for others, welcome a newcomer and look for someone who needs encouragement. A church community grows healthier when its members reflect the kindness of Jesus.",
           "Acts 2:42–47; Hebrews 10:24–25; Acts 17:11",
-          "Book, section 5"
+          "Book, section 5; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 9, 11, 13"
         ],
         [
           "confession",
           "To whom should I confess my sins?",
-          "God is the One who forgives sin. Bring private sins directly to Him in prayer. If you have wronged another person, acknowledge the harm and seek reconciliation with that person. A wrong that has affected a whole community may require public acknowledgement. Confession should lead towards healing and restoration.",
+          "God is the One who forgives sin. Bring private sins directly to Him in prayer. If you have wronged another person, acknowledge the harm and seek reconciliation with that person. A wrong that has affected a whole community may require public acknowledgement. Confession should lead towards healing and restoration.\n\nBe specific about what you did wrong rather than offering excuses or blaming someone else. Where possible, make amends and abandon the wrong practice. Christ is our mediator; you can confess directly to God without paying a penalty to obtain His pardon.",
           "Psalm 51:4; Matthew 5:23–24; 1 John 1:9",
-          "Book, section 5"
+          "Book, section 5; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 4"
         ],
         [
           "communion",
           "What is the purpose of communion?",
-          "The Lord's Supper directs our thoughts to Jesus' sacrifice and invites us to renew our trust in Him. Examine your own heart, seek reconciliation and approach with reverence. The example of Jesus encourages a redemptive welcome rather than trying to determine the spiritual worth of other participants.",
+          "The Lord's Supper directs our thoughts to Jesus' sacrifice and invites us to renew our trust in Him. Examine your own heart, seek reconciliation and approach with reverence. The example of Jesus encourages a redemptive welcome rather than trying to determine the spiritual worth of other participants.\n\nLet the remembrance of the cross renew your gratitude. Before participating, ask God to reveal resentment or wrongdoing that needs attention. Seek reconciliation where it is safe and possible, and remember that all of us depend upon the same Saviour.",
           "1 Corinthians 11:23–29; 2 Corinthians 13:5; John 13:1–17",
-          "Book, section 5"
+          "Book, section 5; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 1, 4, 7"
         ]
       ]
     ],
@@ -163,39 +205,60 @@
       "Apply biblical principles to ordinary decisions and relationships.",
       [
         [
+          "daily-growth",
+          "How do I grow closer to Jesus every day?",
+          "Spiritual growth comes from an ongoing relationship with Christ, just as the beginning of our new life comes from Him. We cannot produce spiritual life through self-improvement alone. As we rely on His Spirit, meditate on His character and follow His teaching, He changes us over time.\n\nBegin each morning by committing the day to Jesus. Read a portion of Scripture, pray about your responsibilities, and choose one practical way to follow Him. Return to Him throughout the day. Do not measure your growth by comparing yourself with others.",
+          "John 15:4–5; Colossians 2:6–7; Ephesians 4:15; 2 Corinthians 3:18",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 8"
+        ],
+        [
           "prayer",
           "How can I grow through prayer?",
-          "Prayer is a living relationship with God, not a technique for earning His attention. Speak honestly to Him, thank Him, ask for help and remember others. Continue praying about burdens on your heart without reducing prayer to meaningless repeated words. Read Scripture regularly as part of your daily walk.",
+          "Prayer is a living relationship with God, not a technique for earning His attention. Speak honestly to Him, thank Him, ask for help and remember others. Continue praying about burdens on your heart without reducing prayer to meaningless repeated words. Read Scripture regularly as part of your daily walk.\n\nSet aside a regular quiet time for private prayer, but also speak to God during ordinary tasks. Bring Him your joys, fears and decisions. Seek His will rather than insisting on your own answer, and make thanksgiving a genuine part of your prayers.",
           "Matthew 6:7–13; John 17; Psalm 119:11",
-          "Book, section 5; White Estate, Steps to Christ study guide"
+          "Book, section 5; White Estate, Steps to Christ study guide; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 11"
         ],
         [
           "temptation",
           "How can I overcome temptation?",
-          "Jesus understands temptation and offers help. Strengthen your spiritual life through Scripture, prayer, fellowship and service. Be thoughtful about the influences you welcome into your life. When you fail, confess your sin and return to Christ; growth comes through depending on Him, not merely on willpower.",
+          "Jesus understands temptation and offers help. Strengthen your spiritual life through Scripture, prayer, fellowship and service. Be thoughtful about the influences you welcome into your life. When you fail, confess your sin and return to Christ; growth comes through depending on Him, not merely on willpower.\n\nWhen temptation comes, turn your attention immediately to Jesus and ask for help. Choose to leave the situation if you can. Do not spend the whole day examining your weaknesses; dwell on His character and promises. If you fall, return to Him and take practical steps to avoid repeating the wrong.",
           "Romans 8:1–14; Hebrews 4:15–16; 1 John 2:1",
-          "Book, sections 1 and 5"
+          "Book, sections 1 and 5; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 5, 8"
         ],
         [
           "relationships",
           "What should I look for in a life partner?",
-          "Seek a relationship rooted in shared faith, mutual respect and good character. Learn how the person treats others and handles responsibility. Set boundaries that honour God and protect both people. Physical attraction alone cannot establish the foundation of a lasting marriage.",
+          "Seek a relationship rooted in shared faith, mutual respect and good character. Learn how the person treats others and handles responsibility. Set boundaries that honour God and protect both people. Physical attraction alone cannot establish the foundation of a lasting marriage.\n\nPray for a willingness to put God's will above your own preferences. A Christ-centred relationship should help both people grow in truthfulness, kindness and self-control. Never mistake pressure, control or mistreatment for Christian love.",
           "2 Corinthians 6:14; Philippians 4:8; Genesis 2:24",
-          "Book, section 6"
+          "Book, section 6; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 5, 7"
         ],
         [
           "choices",
           "How should I choose entertainment?",
-          "Consider what your reading, viewing and listening cultivate in your mind. Does it encourage purity, truth and love, or make destructive attitudes seem attractive? Labels such as Christian or family-friendly are not enough by themselves. Choose thoughtfully in light of Jesus' example.",
+          "Consider what your reading, viewing and listening cultivate in your mind. Does it encourage purity, truth and love, or make destructive attitudes seem attractive? Labels such as Christian or family-friendly are not enough by themselves. Choose thoughtfully in light of Jesus' example.\n\nNotice what repeatedly draws your thoughts away from Christ. Rather than simply giving something up, choose an activity that strengthens your relationship with God or allows you to bless others. Ask Him to reshape your interests as well as your habits.",
           "Philippians 4:8; Psalm 101:3",
-          "Book, section 6"
+          "Book, section 6; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 8"
         ],
         [
           "giving",
           "What does the Bible teach about giving?",
-          "God calls believers to generosity and faithful stewardship. Tithe supports gospel ministry, while offerings provide further opportunities to serve. Give out of love and trust rather than treating giving as a way to purchase blessings or guarantee wealth.",
+          "God calls believers to generosity and faithful stewardship. Tithe supports gospel ministry, while offerings provide further opportunities to serve. Give out of love and trust rather than treating giving as a way to purchase blessings or guarantee wealth.\n\nGiving is also a way of loosening the hold of selfishness on our hearts. Consider your time, abilities and resources together. Choose a regular, thoughtful way to support others without neglecting your genuine responsibilities.",
           "Malachi 3:10; Matthew 23:23; 1 Corinthians 9:14; 2 Corinthians 9:7",
-          "Book, section 6"
+          "Book, section 6; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 9"
+        ],
+        [
+          "service",
+          "How can I share Jesus when I am still learning?",
+          "We do not have to become experts before helping others. The love of Christ changes how we treat people, and serving others gives us opportunities to grow. You can share what Jesus has done for you without pretending to know every answer.\n\nBegin where you are. Listen to someone who is lonely, offer practical help, pray for a friend or share a Bible promise that has encouraged you. Let your conduct agree with your words, and leave the results with God.",
+          "Matthew 5:16; Mark 5:19; Galatians 6:9–10; John 13:35",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 9,13"
+        ],
+        [
+          "joy-in-christ",
+          "Can I have peace and joy even when life is difficult?",
+          "Christian joy does not mean pretending that pain or disappointment is absent. Jesus invites us to entrust our burdens to Him while doing what we reasonably can to meet our responsibilities. Remembering His goodness strengthens our confidence when the future is uncertain.\n\nBring today's worries to God in prayer. Recall one way He has helped you, thank Him for it, and take the next practical step before you. Ask for support when you need it. His presence is more precious than a life without difficulties.",
+          "John 14:27; Philippians 4:4–7; Matthew 6:25–34; 1 Peter 5:7",
+          "Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 13"
         ]
       ]
     ],
@@ -206,23 +269,23 @@
         [
           "death",
           "What happens when we die?",
-          "Scripture compares death to sleep. The breath of life returns to God, and the dead do not continue conscious activity on earth. For those who trust Christ, the great hope is the resurrection when He returns. We can take comfort in His promise to awaken His people.",
+          "Scripture compares death to sleep. The breath of life returns to God, and the dead do not continue conscious activity on earth. For those who trust Christ, the great hope is the resurrection when He returns. We can take comfort in His promise to awaken His people.\n\nGrief is real, even for those who believe in the resurrection. You need not hide your sorrow. Let Christ's promise give you comfort as you mourn, and seek the company of people who can support you.",
           "Ecclesiastes 9:5–6; Ecclesiastes 12:7; John 11:11–14; 1 Thessalonians 4:16–18",
-          "Book, section 2; Amazing Facts, Death and Resurrection"
+          "Book, section 2; Amazing Facts, Death and Resurrection; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 13"
         ],
         [
           "second-coming",
           "What is our hope when Jesus returns?",
-          "Jesus promised to return and receive His followers. At His coming the dead in Christ rise, and together with living believers they meet Him. This hope is an invitation to live faithfully now, not to predict a date for His return.",
+          "Jesus promised to return and receive His followers. At His coming the dead in Christ rise, and together with living believers they meet Him. This hope is an invitation to live faithfully now, not to predict a date for His return.\n\nReadiness is not a life of anxious date-watching. It is a daily relationship with Jesus. Let the certainty of His return encourage faithful service and loving care for the people around you today.",
           "John 14:1–3; 1 Thessalonians 4:16–18; Mark 13:32",
-          "Book, sections 2 and 6"
+          "Book, sections 2 and 6; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 8, 13"
         ],
         [
           "new-earth",
           "Will God restore this earth?",
-          "God's purpose for creation will not be defeated by sin. After the promised reign with Christ and the final judgment, Scripture describes a new heaven and a new earth. God will dwell with His people, and death and sorrow will be gone. The Christian hope is a restored creation in God's presence.",
+          "God's purpose for creation will not be defeated by sin. After the promised reign with Christ and the final judgment, Scripture describes a new heaven and a new earth. God will dwell with His people, and death and sorrow will be gone. The Christian hope is a restored creation in God's presence.\n\nThe promised future gives us courage to face today's difficulties. Remember God's past mercies and hold on to His promises. The hope of dwelling with Him should shape how we treat people now.",
           "Matthew 5:5; Revelation 20:4–15; Revelation 21:1–4",
-          "Book, section 2"
+          "Book, section 2; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 13"
         ]
       ]
     ],
@@ -233,23 +296,23 @@
         [
           "david",
           "Can God restore someone after serious sin?",
-          "David's wrongdoing brought painful consequences, but he turned to God in repentance. His story shows that forgiveness is possible even when the consequences of our choices cannot all be reversed. Do not use grace as an excuse for wrongdoing; let it lead you to genuine repentance and a changed life.",
+          "David's wrongdoing brought painful consequences, but he turned to God in repentance. His story shows that forgiveness is possible even when the consequences of our choices cannot all be reversed. Do not use grace as an excuse for wrongdoing; let it lead you to genuine repentance and a changed life.\n\nDavid's prayer in Psalm 51 asks for inward cleansing, not merely escape from punishment. When you recognise sin, ask God to change your heart, acknowledge the specific wrong and repair the harm wherever possible.",
           "2 Samuel 12; Psalm 51; 1 John 1:9",
-          "Book, section 4"
+          "Book, section 4; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 3, 4"
         ],
         [
           "jacob",
           "What can we learn from Jacob's struggle?",
-          "Facing the consequences of his past, Jacob wrestled through the night with a mysterious divine messenger. The account identifies the encounter with God; it points to Christ before His incarnation. Jacob's determination to receive a blessing illustrates the importance of holding on to God in faith rather than trusting our own strength.",
+          "Facing the consequences of his past, Jacob wrestled through the night with a mysterious divine messenger. The account identifies the encounter with God; it points to Christ before His incarnation. Jacob's determination to receive a blessing illustrates the importance of holding on to God in faith rather than trusting our own strength.\n\nLike Jacob, we may fear that our failures have separated us from God. The ladder in his earlier dream points to Christ, who bridges that separation. Stop depending on your own schemes for security and entrust your future to Him.",
           "Genesis 32:24–30; Hosea 12:3–4; John 8:58",
-          "Book, section 4"
+          "Book, section 4; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 2, 5"
         ],
         [
           "transfiguration",
           "Why did Moses and Elijah appear with Jesus?",
-          "At the transfiguration, the disciples saw a preview of Christ's glorious return. Elijah had been taken to heaven without dying. Moses' appearance, together with Jude's reference to his body, points to a special resurrection rather than the usual experience of death. These two men illustrate the hope of the resurrected and translated believers.",
+          "At the transfiguration, the disciples saw a preview of Christ's glorious return. Elijah had been taken to heaven without dying. Moses' appearance, together with Jude's reference to his body, points to a special resurrection rather than the usual experience of death. These two men illustrate the hope of the resurrected and translated believers.\n\nPeter, James and John were given a glimpse of the glory that lay beyond their present trials. Let this scene direct your attention to Jesus when your own circumstances seem discouraging. Our hope is in Him, not in our ability to escape every hardship.",
           "Matthew 17:1–8; 2 Kings 2:11; Jude 9; 1 Thessalonians 4:16–17",
-          "Book, sections 1 and 4"
+          "Book, sections 1 and 4; Ellen G. White, Steps to Christ (Original Sources/EGW/en_SC.pdf), ch. 8, 13"
         ]
       ]
     ]
@@ -259,5 +322,7 @@
     "https://www.amazingfacts.org/study/bible-study-guides/",
     "https://www.amazingfacts.org/watch/broadcasts/sabbath-school-study-hour/the-teachings-of-jesus-2014/death-and-resurrection/",
     "https://whiteestate.org/legacy/guides-sc-html/"
-  ]
+  ],
+  "primary_spiritual_source": "Original Sources/EGW/en_SC.pdf",
+  "editorial_note": "Preserved the previous doctrinal readings and added original Scripture-based spiritual applications, with internal chapter citations to Steps to Christ. V2 is a spiritual application review, not an exhaustive audit of every question in Book of Bible Answers."
 }
