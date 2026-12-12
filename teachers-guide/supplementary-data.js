@@ -640,9 +640,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Deuteronomy 6:4–9, 20–25",
      "When a child asked why Israel kept the commandments, the answer began with deliverance from Egypt. The family handed on the meaning of the written law by telling what God had done for them.",
+     "The history of Scripture is more than a history of books. In Deuteronomy 6, parents are commanded to rehearse the acts and words of God in ordinary family life. In Acts 8, the gospel travels because dispersed believers carry it. Ask the class to distinguish preservation of a written text from the living transmission of its message: both matter, but even a carefully preserved Bible can remain unread. Invite learners to trace one passage from its first hearers to a present-day family and identify where teaching, memory and obedience enter the chain.",
      "Discussion question: Where would you begin if a child asked why you obey God?",
-     "Suggested answer: Tell how the Lord delivered you. His goodness gives the command a setting a child can understand.",
-     "Teacher expansion — The history of Scripture is more than a history of books. In Deuteronomy 6, parents are commanded to rehearse the acts and words of God in ordinary family life. In Acts 8, the gospel travels because dispersed believers carry it. Ask the class to distinguish preservation of a written text from the living transmission of its message: both matter, but even a carefully preserved Bible can remain unread. Invite learners to trace one passage from its first hearers to a present-day family and identify where teaching, memory and obedience enter the chain."
+     "Suggested answer: Tell how the Lord delivered you. His goodness gives the command a setting a child can understand."
     ]
    },
    {
@@ -650,6 +650,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Psalm 119:11, 105; Acts 8:1–4",
      "Persecution scattered the early believers. Wherever they went they carried the gospel. Centuries later Waldensian believers learnt portions of Scripture by heart and carried copies into places where few could obtain them.",
+     "The sequence now moves from family teaching to believers carrying the Word under pressure. Psalm 119 connects memorising Scripture with making daily choices; Acts 8 shows how that inner store of truth can travel when homes and routines are lost. Ask learners which promise they could share without opening a Bible.",
      "Discussion question: If our Bibles were taken away, what could we still share?",
      "Suggested answer: Invite someone to give a promise from memory and explain when it helped them. A remembered verse can become another person’s encouragement."
     ]
@@ -659,9 +660,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Nehemiah 8:1–8, 12",
      "The people rejoiced because they understood what was read. In England the work of John Wycliffe and his associates brought the Scriptures from Latin into English. Handwritten copies passed from reader to reader.",
+     "The transcription A Lamp in the Dark recounts costly efforts to read and distribute Scripture. Use those accounts as historical illustrations, not as a substitute for checking claims against documented history. Set them beside Nehemiah 8: the crucial outcome is that people understand God's Word. Wycliffe and Tyndale belong to different periods and circumstances; distinguish manuscript translation from the printing-era spread of translated texts. Ask what accuracy, accessibility and personal courage each contributed.",
      "Discussion question: What responsibility rests on the person reading aloud?",
-     "Suggested answer: Give the sense faithfully. Ask listeners to explain the passage in their own words before moving on.",
-     "Historical setting — The transcription A Lamp in the Dark recounts costly efforts to read and distribute Scripture. Use those accounts as historical illustrations, not as a substitute for checking claims against documented history. Set them beside Nehemiah 8: the crucial outcome is that people understand God's Word. Wycliffe and Tyndale belong to different periods and circumstances; distinguish manuscript translation from the printing-era spread of translated texts. Ask what accuracy, accessibility and personal courage each contributed."
+     "Suggested answer: Give the sense faithfully. Ask listeners to explain the passage in their own words before moving on."
     ]
    },
    {
@@ -678,19 +679,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "James 1:21–25; Colossians 3:16",
      "A Bible may survive centuries of opposition and then lie unopened in the home of someone free to read it. James pictures a man who sees his own face and promptly forgets what he saw.",
+     "Have students pair Acts 17:11 with James 1:22–25. The Bereans examined the teaching they heard; James warns that hearing without doing leaves the hearer unchanged. In groups, choose one gospel paragraph, explain its meaning in ordinary language, and write a practical response. A final question is whether our freedom to read produces the same readiness to share that persecuted believers displayed. Return the lesson to Christ, the centre of the Scriptures (John 5:39).",
      "Discussion question: How could we keep today’s reading from ending that way?",
-     "Suggested answer: Read one command together. Choose a way to practise it today and ask one another about it tomorrow.",
-     "Teaching application — Have students pair Acts 17:11 with James 1:22–25. The Bereans examined the teaching they heard; James warns that hearing without doing leaves the hearer unchanged. In groups, choose one gospel paragraph, explain its meaning in ordinary language, and write a practical response. A final question is whether our freedom to read produces the same readiness to share that persecuted believers displayed. Return the lesson to Christ, the centre of the Scriptures (John 5:39)."
+     "Suggested answer: Read one command together. Choose a way to practise it today and ask one another about it tomorrow."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "God has entrusted His Word to us. Choose a passage you would want the next generation to know. Learn it, live it and make time to explain it to someone this week.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "God has entrusted His Word to us. Choose a passage you would want the next generation to know. Learn it, live it and make time to explain it to someone this week."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE REFORMATION AND FREEDOM OF CONSCIENCE",
@@ -703,9 +704,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Daniel 3:4–6, 16–18; Exodus 20:3–6",
      "The king could order the music and prescribe the penalty. He could never create love for God. The three Hebrews had settled whom they would worship before they knew what the furnace would cost them.",
+     "Freedom of conscience does not mean that every conviction is equally true; it means no human power can create faith by compulsion. Compare Daniel 3 with John 18:36. The three Hebrews refused an imposed act of worship, while Jesus declared that His kingdom is not sustained by worldly force. Let learners distinguish faithful witness, civil obedience and the point at which a command conflicts with God's Word. Avoid turning this lesson into a general attack on particular people or churches.",
      "Discussion question: Why did they include the possibility that God might leave them in the fire?",
-     "Suggested answer: God’s right to their worship rested on who He was. It remained the same whatever the king might do.",
-     "Teacher expansion — Freedom of conscience does not mean that every conviction is equally true; it means no human power can create faith by compulsion. Compare Daniel 3 with John 18:36. The three Hebrews refused an imposed act of worship, while Jesus declared that His kingdom is not sustained by worldly force. Let learners distinguish faithful witness, civil obedience and the point at which a command conflicts with God's Word. Avoid turning this lesson into a general attack on particular people or churches."
+     "Suggested answer: God’s right to their worship rested on who He was. It remained the same whatever the king might do."
     ]
    },
    {
@@ -713,6 +714,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Acts 17:10–12; Isaiah 8:20",
      "The Bereans listened eagerly to Paul and then examined his teaching. The writings of Wycliffe reached Bohemia, where Jan Hus called hearers back to the authority of Scripture. Hus was condemned and burned at Constance.",
+     "The Bereans give the reformers' later struggles a biblical foundation. They listened seriously, then tested the message by Scripture. This habit resists both blind submission and the instinct to dismiss an unfamiliar teaching. A teacher who values conscience should welcome the same examination from students.",
      "Discussion question: How can we teach people to examine even a trusted teacher?",
      "Suggested answer: Leave the passage open. Invite the class to identify which words support the conclusion and to read the surrounding verses."
     ]
@@ -722,9 +724,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Acts 4:18–20; 5:27–32; Romans 13:1–7",
      "Peter respected authority yet continued preaching Christ. At Worms Martin Luther faced a demand to retract his writings. His stand brought a practical question before Europe. Who has the final claim upon a conscience bound by God’s Word?",
+     "The approved transcriptions A Lamp in the Dark and Tares Among the Wheat contain narratives of religious coercion. The Great Controversy also discusses reformers, conscience and the cost of loyalty to Scripture. Explain that particular historical claims require careful sourcing, and concentrate on what the biblical principle demands of believers who themselves hold influence. At Worms, Luther's dispute illustrates the question of authority; Acts 5:29 supplies the test: obedience to God remains supreme when commands truly conflict.",
      "Discussion question: Does a strong personal preference carry the same authority as a command of God?",
-     "Suggested answer: No. Identify what God requires and where the human demand conflicts with it. Be willing to have your own understanding corrected.",
-     "Historical setting — The approved transcriptions A Lamp in the Dark and Tares Among the Wheat contain narratives of religious coercion. The Great Controversy also discusses reformers, conscience and the cost of loyalty to Scripture. Explain that particular historical claims require careful sourcing, and concentrate on what the biblical principle demands of believers who themselves hold influence. At Worms, Luther's dispute illustrates the question of authority; Acts 5:29 supplies the test: obedience to God remains supreme when commands truly conflict."
+     "Suggested answer: No. Identify what God requires and where the human demand conflicts with it. Be willing to have your own understanding corrected."
     ]
    },
    {
@@ -741,19 +743,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "1 Peter 3:15–16; 2 Timothy 2:24–26",
      "A Bible student says, “I need more time before I can accept that.” This is an opportunity to show how much confidence we really have in the truth and in the work of the Holy Spirit.",
+     "Give the class three scenarios: a pupil asks a difficult question, a relative rejects a religious invitation, and a member disagrees with a church leader. Ask each group to reply with both 1 Peter 3:15 and 2 Timothy 2:24–26 in mind. A reply can be clear about truth without using humiliation or threats. The goal is neither indifference nor control, but patient testimony that leaves room for honest inquiry and the work of the Holy Spirit.",
      "Discussion question: What might you say before ending the study?",
-     "Suggested answer: “Which passage troubles you? Let us read it together. You can take time to study it and we can meet again.”",
-     "Practical discussion — Give the class three scenarios: a pupil asks a difficult question, a relative rejects a religious invitation, and a member disagrees with a church leader. Ask each group to reply with both 1 Peter 3:15 and 2 Timothy 2:24–26 in mind. A reply can be clear about truth without using humiliation or threats. The goal is neither indifference nor control, but patient testimony that leaves room for honest inquiry and the work of the Holy Spirit."
+     "Suggested answer: “Which passage troubles you? Let us read it together. You can take time to study it and we can meet again.”"
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Conscience needs the light of Scripture and freedom to obey God. Think of someone who disagrees with you. How will you defend that person’s freedom while speaking honestly about what you believe?",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Conscience needs the light of Scripture and freedom to obey God. Think of someone who disagrees with you. How will you defend that person’s freedom while speaking honestly about what you believe?"
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "BIBLE MANUSCRIPTS AND THE PRESERVATION OF SCRIPTURE",
@@ -767,8 +769,7 @@ window.TG_SUPPLEMENTARY = [
      "Isaiah 40:6–8; 1 Peter 1:23–25",
      "Peter identifies the enduring Word with the gospel preached to his readers. They had heard that gospel in their own lifetime. God intended His message to reach people long after the first messengers had died.",
      "Discussion question: What confidence does Peter give a reader today?",
-     "Suggested answer: The passing of a generation cannot bring the life-giving message of Christ to an end.",
-     "Teacher expansion — Begin with a physical distinction: an autograph is an original writing, a manuscript is a handwritten witness, an edition is a prepared text, and a translation expresses that text in another language. Colossians 4:16 shows that apostolic letters were meant to circulate. Explain why different surviving copies may sometimes differ, without suggesting that every textual variant changes a doctrine. Students should be able to tell whether two Bible editions differ through translation choices or through different underlying readings."
+     "Suggested answer: The passing of a generation cannot bring the life-giving message of Christ to an end."
     ]
    },
    {
@@ -776,6 +777,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Colossians 4:16; 1 Thessalonians 5:27; Revelation 1:11",
      "Paul directed that letters be read publicly and exchanged. A handwritten copy is a manuscript. As copies multiplied, the churches held witnesses to the wording that could be compared with one another.",
+     "Begin with a physical distinction: an autograph is an original writing, a manuscript is a handwritten witness, an edition is a prepared text, and a translation expresses that text in another language. Colossians 4:16 shows that apostolic letters were meant to circulate. Explain why different surviving copies may sometimes differ, without suggesting that every textual variant changes a doctrine. Students should be able to tell whether two Bible editions differ through translation choices or through different underlying readings.",
      "Discussion question: Why is a manuscript different from a translation?",
      "Suggested answer: A Greek letter copied in Greek remains in the same language. A translator expresses its meaning in another language."
     ]
@@ -785,9 +787,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 1:1–4; Acts 17:11",
      "Erasmus compared Greek manuscripts and published a printed Greek New Testament. Later editions by Stephanus and Beza belong to the line known as the Received Text, or Textus Receptus. This tradition underlies the King James New Testament.",
+     "Read 1 Timothy 3:16, John 1:1–14 and a translation footnote together. The class should separate what a particular textual reading states from what the whole Bible teaches. A textual comparison is not strengthened by overstating the evidence. Mark 16 is another useful case: identify what a footnote says, read the passage itself, then compare Luke 24 and Acts 1. Explain the differences honestly and do not ask students to fear investigation.",
      "Discussion question: Why might two English Bibles differ even when both translators know Greek?",
-     "Suggested answer: They may express the same Greek words differently, or they may be translating different Greek readings. Ask which has happened.",
-     "Careful comparison — Read 1 Timothy 3:16, John 1:1–14 and a translation footnote together. The class should separate what a particular textual reading states from what the whole Bible teaches. A textual comparison is not strengthened by overstating the evidence. Mark 16 is another useful case: identify what a footnote says, read the passage itself, then compare Luke 24 and Acts 1. Explain the differences honestly and do not ask students to fear investigation."
+     "Suggested answer: They may express the same Greek words differently, or they may be translating different Greek readings. Ask which has happened."
     ]
    },
    {
@@ -795,6 +797,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "1 Timothy 3:16; John 1:1–3, 14",
      "Westcott and Hort gave great weight to Vaticanus and Sinaiticus, two important witnesses to the Alexandrian text. Read the KJV wording “God was manifest in the flesh”. Compare “He was manifested in the flesh”. The Received Text names God explicitly where the other reading uses a pronoun in English.",
+     "The early churches needed copies of letters so that distant congregations could hear apostolic teaching. Trace the route from an original letter to a handwritten copy, a printed edition and a translation. Students can then distinguish differences caused by copying from differences caused by translating, before they encounter a specific footnote.",
      "Discussion question: What does John make plain about the One who became flesh?",
      "Suggested answer: The Word was God and became flesh. Read the whole sentence in Timothy and trace the experience of Jesus from His coming to His reception in glory."
     ]
@@ -804,19 +807,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Mark 16:1–20; Luke 24:36–49; Acts 1:1–11",
      "Some editions draw attention to the absence of Mark 16:9–20 from Vaticanus and Sinaiticus. Read the passage retained in the KJV. Then find the appearances, commission and ascension in Luke and Acts.",
+     "The manuscript and Reformation sections of A Lamp in the Dark and the associated transcriptions can supply prompts about copying, translation and distribution. Use them with care: a film transcript is not itself a manuscript catalogue. The teacher's aim is confidence founded on examination. End by inviting students to compare one short passage across two translations, note what changes and what remains clear, and explain how the passage leads to Christ.",
      "Discussion question: How could you help a new believer unsettled by a marginal note?",
-     "Suggested answer: Read the note accurately and then read the passages together. Luke also records the risen Lord meeting His disciples, sending them out and ascending to heaven.",
-     "Historical connection — The manuscript and Reformation sections of A Lamp in the Dark and the associated transcriptions can supply prompts about copying, translation and distribution. Use them with care: a film transcript is not itself a manuscript catalogue. The teacher's aim is confidence founded on examination. End by inviting students to compare one short passage across two translations, note what changes and what remains clear, and explain how the passage leads to Christ."
+     "Suggested answer: Read the note accurately and then read the passages together. Luke also records the risen Lord meeting His disciples, sending them out and ascending to heaven."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "We can give thanks for the preserved Word and take care with every reading. Practise explaining the difference between a copy, an edition and a translation, then share the good news the disciples were sent to proclaim.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "We can give thanks for the preserved Word and take care with every reading. Practise explaining the difference between a copy, an edition and a translation, then share the good news the disciples were sent to proclaim."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE GOODNESS OF GOD LEADS TO REPENTANCE",
@@ -830,8 +833,7 @@ window.TG_SUPPLEMENTARY = [
      "Romans 2:1–4; 2 Peter 3:9",
      "Paul addresses someone who sees another person’s fault clearly while excusing the same sin in himself. He has mistaken the delay in judgment for permission to continue.",
      "Discussion question: What does God intend His patience to accomplish in me?",
-     "Suggested answer: He gives me time to recognise my own sin and turn to Him. I can begin with the fault I so readily notice in another.",
-     "Teacher expansion — Romans 2:4 places God's goodness before the call to repentance. The order matters: kindness is not permission to sin, but an invitation to see sin truthfully without running from God. Compare the pain of being found out with the godly sorrow described in 2 Corinthians 7:9–11. Ask students to name evidence of repentance that does not depend on emotional intensity: confession, a changed decision, willingness to repair harm, and openness to counsel."
+     "Suggested answer: He gives me time to recognise my own sin and turn to Him. I can begin with the fault I so readily notice in another."
     ]
    },
    {
@@ -839,6 +841,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "2 Corinthians 7:9–11; Psalm 51:1–4, 10",
      "A person may regret being discovered and still wish to repeat the act. David wanted more than relief from shame. He asked God to create a clean heart within him.",
+     "Romans 2:4 places God's goodness before the call to repentance. The order matters: kindness is not permission to sin, but an invitation to see sin truthfully without running from God. Compare the pain of being found out with the godly sorrow described in 2 Corinthians 7:9–11. Ask students to name evidence of repentance that does not depend on emotional intensity: confession, a changed decision, willingness to repair harm, and openness to counsel.",
      "Discussion question: What question might reveal the difference between regret and repentance?",
      "Suggested answer: If nobody ever discovered it, would I still want God to remove this sin from my life?"
     ]
@@ -848,9 +851,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "John 12:32–33; Acts 5:30–31",
      "The same Jesus whom men crucified was exalted to give repentance and forgiveness. If repentance is His gift, a sinner who feels hard and indifferent has a reason to come to Him at once.",
+     "Steps to Christ, especially the chapter Repentance, treats repentance as a response awakened by Christ rather than a condition the sinner must manufacture before coming to Him. Read Psalm 51 and John 12:32 alongside that theme. David asks for a clean heart instead of merely relief from consequences; Jesus draws people to Himself through the revelation of His sacrificial love. Keep the invitation immediate: come to Christ even with a hard heart and ask Him to change it.",
      "Discussion question: What can I pray when I scarcely feel sorry?",
-     "Suggested answer: “Lord, show me what my sin cost You. Give me a willing heart and teach me to hate what has hurt You and others.”",
-     "Source connection — Steps to Christ, especially the chapter Repentance, treats repentance as a response awakened by Christ rather than a condition the sinner must manufacture before coming to Him. Read Psalm 51 and John 12:32 alongside that theme. David asks for a clean heart instead of merely relief from consequences; Jesus draws people to Himself through the revelation of His sacrificial love. Keep the invitation immediate: come to Christ even with a hard heart and ask Him to change it."
+     "Suggested answer: “Lord, show me what my sin cost You. Give me a willing heart and teach me to hate what has hurt You and others.”"
     ]
    },
    {
@@ -858,6 +861,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 22:31–34, 54–62",
      "Before Peter denied Him, Jesus had prayed for him and spoken of his future service. When Jesus turned and looked at him, Peter remembered His words and went out weeping.",
+     "The two kinds of sorrow differ in what they seek. Mere regret wants painful consequences to disappear; repentance longs for the wrong itself to be put right. Psalm 51 gives the teacher a prayer for a changed heart, preparing the class to see why Christ's kindness draws rather than drives the sinner.",
      "Discussion question: What gave Peter reason to hope even as he wept?",
      "Suggested answer: Jesus had foreseen the failure and had already made provision for his return. Peter could trust that love enough to face the truth."
     ]
@@ -867,19 +871,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 19:1–10; Proverbs 28:13",
      "Jesus offered to stay in the home of a despised tax collector. Zacchaeus stood up and addressed two matters his neighbours understood very well, his wealth and the money he had taken unfairly.",
+     "In Luke 19, Zacchaeus connects a welcome from Jesus with restitution. Explain that restitution does not purchase mercy; it expresses the change mercy has brought. A teacher should be sensitive when discussing serious wrongdoing and should not encourage unsafe private confrontation. Use an ordinary example of speaking falsely about someone: confession includes correcting the report where possible. End with one concrete, prayerful step toward restored truthfulness or trust.",
      "Discussion question: If I have damaged someone’s reputation, what might restitution involve?",
-     "Suggested answer: Go to those who heard the false report, withdraw it plainly and do what you can to restore the person’s good name.",
-     "Pastoral application — In Luke 19, Zacchaeus connects a welcome from Jesus with restitution. Explain that restitution does not purchase mercy; it expresses the change mercy has brought. A teacher should be sensitive when discussing serious wrongdoing and should not encourage unsafe private confrontation. Use an ordinary example of speaking falsely about someone: confession includes correcting the report where possible. End with one concrete, prayerful step toward restored truthfulness or trust."
+     "Suggested answer: Go to those who heard the false report, withdraw it plainly and do what you can to restore the person’s good name."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Bring Jesus the very sin that makes you want to hide. Ask Him for repentance, confess the wrong specifically and take the first step towards making it right.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Bring Jesus the very sin that makes you want to hide. Ask Him for repentance, confess the wrong specifically and take the first step towards making it right."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE SURRENDER OF THE WILL",
@@ -892,9 +896,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Romans 7:15–19, 24–25",
      "Knowing what is right can make defeat more painful. Paul describes the misery of approving the good and finding himself doing the opposite. His question finally changes to who can deliver him.",
+     "Romans 7 pictures the misery of recognising what is right while lacking power to accomplish it. The turning point is not another promise of self-improvement, but Paul's cry, Who shall deliver me? Read Romans 8:1–4 as the continuation. Surrender means entrusting the will to Christ while refusing the idea that believers are mere spectators. Philippians 2:12–13 joins our responsible action to God's prior work within us.",
      "Discussion question: Why does another promise to try harder leave the real difficulty untouched?",
-     "Suggested answer: I already want the good. I need the delivering power of Jesus Christ to carry out what I cannot accomplish alone.",
-     "Teacher expansion — Romans 7 pictures the misery of recognising what is right while lacking power to accomplish it. The turning point is not another promise of self-improvement, but Paul's cry, Who shall deliver me? Read Romans 8:1–4 as the continuation. Surrender means entrusting the will to Christ while refusing the idea that believers are mere spectators. Philippians 2:12–13 joins our responsible action to God's prior work within us."
+     "Suggested answer: I already want the good. I need the delivering power of Jesus Christ to carry out what I cannot accomplish alone."
     ]
    },
    {
@@ -902,6 +906,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "John 5:2–9",
      "Jesus asked a man who had been ill for thirty-eight years whether he wanted to be made whole. The man described his lack of help. Then the voice that commanded him to rise supplied the power to act.",
+     "The man at the pool illustrates surrender without passivity. He could not heal himself, but he could respond to Christ's command. Place this beside Paul's cry in Romans 7: deliverance comes through a Person, yet receiving His help involves a real decision to act on His word.",
      "Discussion question: What had the man been counting on, and what did he do when Jesus spoke?",
      "Suggested answer: He had waited for someone to put him into the pool. He responded to Christ’s word by getting up and taking his bed."
     ]
@@ -911,9 +916,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Joshua 24:14–15, 23; Philippians 2:12–13",
      "I cannot command myself to love God or manufacture a clean heart. I can choose to yield myself to Him. He works within the surrendered life, reaching even the desires from which actions spring.",
+     "Steps to Christ, especially Consecration, explains the place of the will in cooperation with divine grace. Ask learners to distinguish a passing wish for change from an actual choice to yield the cherished thing. The rich young ruler in Mark 10 provides an uncomfortable example: he desired life, yet retained control of the possession Christ named. Do not make wealth the only application; approval, resentment and private habits can hold the same place.",
      "Discussion question: How does choosing differ from wishing?",
-     "Suggested answer: I may wish to be free while keeping the door open to temptation. Choosing places that very door under Christ’s control.",
-     "Source connection — Steps to Christ, especially Consecration, explains the place of the will in cooperation with divine grace. Ask learners to distinguish a passing wish for change from an actual choice to yield the cherished thing. The rich young ruler in Mark 10 provides an uncomfortable example: he desired life, yet retained control of the possession Christ named. Do not make wealth the only application; approval, resentment and private habits can hold the same place."
+     "Suggested answer: I may wish to be free while keeping the door open to temptation. Choosing places that very door under Christ’s control."
     ]
    },
    {
@@ -930,19 +935,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 9:23; Romans 6:12–14",
      "A cutting message arrives. Before answering, notice the choice Paul describes. The same hands that could send a cruel reply can be yielded to God as instruments of righteousness.",
+     "Offer a situation in which a hurtful message has arrived. Read Luke 9:23 and Romans 6:12–14. Have students describe the immediate decision before any outward action: pause, tell Christ the truth about the anger, refuse to retaliate, then answer honestly and kindly. Explain that surrender is daily and specific. When someone fails, the next step is not despair but renewed confession and dependence on the same Saviour.",
      "Discussion question: What could surrender look like during the next five minutes?",
-     "Suggested answer: Set the reply aside, tell Jesus why it hurt and ask Him to govern your words. Choose a truthful response that seeks peace.",
-     "Guided exercise — Offer a situation in which a hurtful message has arrived. Read Luke 9:23 and Romans 6:12–14. Have students describe the immediate decision before any outward action: pause, tell Christ the truth about the anger, refuse to retaliate, then answer honestly and kindly. Explain that surrender is daily and specific. When someone fails, the next step is not despair but renewed confession and dependence on the same Saviour."
+     "Suggested answer: Set the reply aside, tell Jesus why it hurt and ask Him to govern your words. Choose a truthful response that seeks peace."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Jesus invites you to give Him the government of your life. Name one decision you have kept for yourself. Place it in His hands today and follow the light He has already given.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Jesus invites you to give Him the government of your life. Name one decision you have kept for yourself. Place it in His hands today and follow the light He has already given."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "ASSURANCE OF SALVATION AND ACCEPTANCE IN CHRIST",
@@ -955,9 +960,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "John 6:37; Matthew 11:28–30",
      "A weary sinner may read the invitation and quietly add an exception for someone with a record like his own. Read the last part of John 6:37 slowly and look for that exception.",
+     "John 6:37 is a promise about Christ's reception of the one who comes, not a reward granted after a sufficient emotional experience. Ask the class what exceptions Jesus actually lists. Then turn to 1 John 1:8–2:2: assurance does not deny sin, excuse it, or leave it unconfessed. Christ is both the One who forgives and the Advocate who draws the believer into honest fellowship with God.",
      "Discussion question: What does Jesus undertake to do for the person who comes?",
-     "Suggested answer: He gives His word that He will receive that person. The strength of the promise rests on the One who made it.",
-     "Teacher expansion — John 6:37 is a promise about Christ's reception of the one who comes, not a reward granted after a sufficient emotional experience. Ask the class what exceptions Jesus actually lists. Then turn to 1 John 1:8–2:2: assurance does not deny sin, excuse it, or leave it unconfessed. Christ is both the One who forgives and the Advocate who draws the believer into honest fellowship with God."
+     "Suggested answer: He gives His word that He will receive that person. The strength of the promise rests on the One who made it."
     ]
    },
    {
@@ -965,6 +970,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "1 John 1:8–2:2; Psalm 32:3–5",
      "David describes the exhaustion of concealing sin. When he acknowledged it, he found forgiveness. John brings confession and cleansing together and points the believer who sins to an Advocate.",
+     "The promise of welcome makes honest confession possible. Psalm 32 shows the burden of concealment and 1 John points to a faithful Advocate. Connected with John 6:37, these passages show why admitting guilt and trusting Christ's acceptance are not opposites: the Saviour who receives also cleanses.",
      "Discussion question: What can I do with a wrong I have been calling a mistake?",
      "Suggested answer: Name it honestly before God. Where another person was wronged, acknowledge it to them and seek to repair the injury."
     ]
@@ -974,9 +980,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Mark 2:1–12",
      "The paralysed man heard the words of forgiveness before anyone saw him walk. The visible healing answered the question in the minds of the scribes about Christ’s authority to forgive.",
+     "Steps to Christ, Faith and Acceptance, sets faith upon the trustworthiness of Christ's promise rather than the instability of feeling. In Mark 2 the paralysed man hears forgiveness before his healing becomes visible to the crowd. This order helps learners who wait for dramatic inward feelings. Compare Romans 5:1–2 and Galatians 4:4–7: justification and adoption are gifts that change the believer's way of approaching the Father.",
      "Discussion question: What if my feelings have scarcely changed since I prayed?",
-     "Suggested answer: Christ’s authority is as real before relief comes as afterwards. Thank Him for what He promised and act on His word.",
-     "Source connection — Steps to Christ, Faith and Acceptance, sets faith upon the trustworthiness of Christ's promise rather than the instability of feeling. In Mark 2 the paralysed man hears forgiveness before his healing becomes visible to the crowd. This order helps learners who wait for dramatic inward feelings. Compare Romans 5:1–2 and Galatians 4:4–7: justification and adoption are gifts that change the believer's way of approaching the Father."
+     "Suggested answer: Christ’s authority is as real before relief comes as afterwards. Thank Him for what He promised and act on His word."
     ]
    },
    {
@@ -993,19 +999,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "1 John 5:11–13; John 15:4–10",
      "John wanted believers to know they had eternal life. He locates that life in God’s Son. A branch lives through its continuing union with the vine and bears fruit because that union is real.",
+     "Explain the difference between assurance and presumption with John 15:4–10. Assurance rests in ongoing union with Christ; presumption claims a promise while rejecting His transforming companionship. Invite each student to write a simple response to John 6:37, then identify a next step of trust, such as confession, prayer or repairing a broken promise. Avoid making assurance depend on a teacher's judgment about someone's private spiritual state.",
      "Discussion question: How does assurance differ from presuming I may cherish sin?",
-     "Suggested answer: Assurance trusts Jesus to forgive and cleanse me. Presumption claims His promise while refusing the very cleansing He offers.",
-     "Pastoral discussion — Explain the difference between assurance and presumption with John 15:4–10. Assurance rests in ongoing union with Christ; presumption claims a promise while rejecting His transforming companionship. Invite each student to write a simple response to John 6:37, then identify a next step of trust, such as confession, prayer or repairing a broken promise. Avoid making assurance depend on a teacher's judgment about someone's private spiritual state."
+     "Suggested answer: Assurance trusts Jesus to forgive and cleanse me. Presumption claims His promise while refusing the very cleansing He offers."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Read John 6:37 again as a promise addressed to you. Respond with a prayer of thanks and take the next step of obedience in the confidence that you belong to Christ.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Read John 6:37 again as a promise addressed to you. Respond with a prayer of thanks and take the next step of obedience in the confidence that you belong to Christ."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "WHAT TO DO WITH DOUBT",
@@ -1018,9 +1024,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Mark 9:17–27",
      "The disciples had failed to help a suffering child. His father came to Jesus with hope and uncertainty in the same breath. Jesus heard the request for help with both the child and the father’s unbelief.",
+     "A sincere question is not identical with stubborn unbelief. In Mark 9:24, the father brings his incomplete faith to Jesus rather than hiding it. In Matthew 11, John the Baptist sends a question from prison and Jesus directs him to the evidence of His works and the prophetic promise. Encourage teachers to ask what the question actually is before supplying a rehearsed answer; disappointment, grief and intellectual uncertainty may require different kinds of care.",
      "Discussion question: What makes this prayer an act of faith?",
-     "Suggested answer: The father entrusted his weakness to the very One he was struggling to trust. He told Jesus the truth.",
-     "Teacher expansion — A sincere question is not identical with stubborn unbelief. In Mark 9:24, the father brings his incomplete faith to Jesus rather than hiding it. In Matthew 11, John the Baptist sends a question from prison and Jesus directs him to the evidence of His works and the prophetic promise. Encourage teachers to ask what the question actually is before supplying a rehearsed answer; disappointment, grief and intellectual uncertainty may require different kinds of care."
+     "Suggested answer: The father entrusted his weakness to the very One he was struggling to trust. He told Jesus the truth."
     ]
    },
    {
@@ -1028,6 +1034,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 11:2–6; Isaiah 35:4–6",
      "John had proclaimed the coming Messiah. From prison he sent a difficult question. Jesus directed the messengers to what they could see and hear, evidence John could compare with the promises of Scripture.",
+     "John's prison question introduces a different struggle from the father's plea in Mark 9. John had already testified of Christ, yet his circumstances challenged his expectations. Jesus pointed him back to the works foretold in Isaiah. Ask whether a difficulty arises from what God promised or from what we assumed the promise would mean.",
      "Discussion question: How might this help when an expectation has been disappointed?",
      "Suggested answer: Write down what God actually promised beside what you expected Him to do. Examine the difference before drawing conclusions about Him."
     ]
@@ -1037,9 +1044,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Deuteronomy 29:29; 2 Peter 3:15–18",
      "Peter admitted that some of Paul’s writings were difficult. The danger he identified was twisting them. His counsel was to grow in grace and in the knowledge of Christ.",
+     "Steps to Christ, What to Do With Doubt, warns against making every unanswered question a reason to disregard the light already received. Pair that theme with Deuteronomy 29:29 and 2 Peter 3:15–18. Scripture itself acknowledges difficult passages. A responsible teacher can say, I do not yet know; let us inspect the context and return to the question. Avoid claiming evidence that the approved sources cannot actually establish.",
      "Discussion question: What is a responsible answer when a student raises a passage we cannot explain?",
-     "Suggested answer: “I do not yet know. Let us read the context and look for related passages.” Record the question and return to it.",
-     "Source connection — Steps to Christ, What to Do With Doubt, warns against making every unanswered question a reason to disregard the light already received. Pair that theme with Deuteronomy 29:29 and 2 Peter 3:15–18. Scripture itself acknowledges difficult passages. A responsible teacher can say, I do not yet know; let us inspect the context and return to the question. Avoid claiming evidence that the approved sources cannot actually establish."
+     "Suggested answer: “I do not yet know. Let us read the context and look for related passages.” Record the question and return to it."
     ]
    },
    {
@@ -1056,19 +1063,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Psalm 34:8; John 4:39–42",
      "The Samaritans first listened to a woman’s testimony. They then invited Jesus to stay and heard Him for themselves. Their confidence grew through personal acquaintance.",
+     "Ask students to make three columns: what the passage plainly states, what I infer, and what remains open. Work through John 7:16–17 or Psalm 25:4–5. End with an invitation to act on one clear teaching of Jesus while continuing to investigate the unanswered point. Such action is not a substitute for evidence; it keeps inquiry joined to honest obedience and prayer.",
      "Discussion question: What could we try while one question remains open?",
-     "Suggested answer: Practise a clear teaching of Jesus this week. Record what you learn while praying for an enemy or making peace with a neighbour.",
-     "Exercise — Ask students to make three columns: what the passage plainly states, what I infer, and what remains open. Work through John 7:16–17 or Psalm 25:4–5. End with an invitation to act on one clear teaching of Jesus while continuing to investigate the unanswered point. Such action is not a substitute for evidence; it keeps inquiry joined to honest obedience and prayer."
+     "Suggested answer: Practise a clear teaching of Jesus this week. Record what you learn while praying for an enemy or making peace with a neighbour."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Give your question a definite form. Bring it to God, study what He has revealed and carry out what you understand. Make room in the next meeting to share what you have learnt.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Give your question a definite form. Bring it to God, study what He has revealed and carry out what you understand. Make room in the next meeting to share what you have learnt."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "GROWING DAILY IN CHRIST",
@@ -1081,9 +1088,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "1 Peter 2:2–3; John 3:3–8",
      "A baby needs nourishment because life has begun. Jesus describes the beginning of Christian life as a birth brought about by the Spirit. The same dependence continues as we grow.",
+     "New life and growth are related but distinct. John 3 describes the Spirit's work in giving new birth; 1 Peter 2 pictures the nourishment needed by those who have already received life. Use the image of a growing child to show why daily Scripture, prayer, fellowship and obedience are means of receiving help, not payments for acceptance. The branch in John 15 bears fruit because it remains connected to the vine.",
      "Discussion question: What does a newborn teach us about a new believer?",
-     "Suggested answer: Need is natural. Offer patient companionship, regular spiritual food and room to learn to walk.",
-     "Teacher expansion — New life and growth are related but distinct. John 3 describes the Spirit's work in giving new birth; 1 Peter 2 pictures the nourishment needed by those who have already received life. Use the image of a growing child to show why daily Scripture, prayer, fellowship and obedience are means of receiving help, not payments for acceptance. The branch in John 15 bears fruit because it remains connected to the vine."
+     "Suggested answer: Need is natural. Offer patient companionship, regular spiritual food and room to learn to walk."
     ]
    },
    {
@@ -1091,6 +1098,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "John 15:1–5, 7",
      "A branch separated from the vine may look healthy for a little while. Yesterday’s connection cannot supply today’s need. Jesus explains abiding by speaking of His words remaining in us.",
+     "The vine and branches picture makes daily devotion more than a schedule of duties. A branch lives through present union with the vine; yesterday's connection is not a substitute for today's dependence. Prayer and Scripture therefore become ways of knowing Christ, preparing the learner for the later call to serve other people.",
      "Discussion question: How can a verse remain with us after we close the Bible?",
      "Suggested answer: Carry one sentence into a decision. Let “love one another” govern the way you speak about an absent colleague."
     ]
@@ -1100,9 +1108,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Psalm 5:3; Mark 1:32–39",
      "After an evening crowded with human needs, Jesus rose early to pray. When the disciples found Him, everyone wanted Him back. He knew where His Father’s work called Him next.",
+     "Steps to Christ, Growing Up Into Christ, emphasises dependence on Christ rather than constant self-examination. In Philippians 2:12–13 and Colossians 2:6–7, growth requires active trust in the One who works within believers. Ask whether a student could describe the Christian life entirely as a list of duties without mentioning Christ. Then have the class rewrite that description with Christ as the source of life and the duties as responses.",
      "Discussion question: What could we place before God before other demands take over?",
-     "Suggested answer: Give Him the day’s plans, the interruption you fear and the person you expect to find difficult. Ask Him to redirect you.",
-     "Source connection — Steps to Christ, Growing Up Into Christ, emphasises dependence on Christ rather than constant self-examination. In Philippians 2:12–13 and Colossians 2:6–7, growth requires active trust in the One who works within believers. Ask whether a student could describe the Christian life entirely as a list of duties without mentioning Christ. Then have the class rewrite that description with Christ as the source of life and the duties as responses."
+     "Suggested answer: Give Him the day’s plans, the interruption you fear and the person you expect to find difficult. Ask Him to redirect you."
     ]
    },
    {
@@ -1119,19 +1127,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Ephesians 4:15–16; John 21:15–17",
      "Jesus gave Peter people to care for. As each member supplies something another needs, the whole body grows in love. A young believer can begin serving while still learning.",
+     "Build a realistic seven-day practice: read one short gospel passage, identify what it reveals about Jesus, respond in prayer, and choose an act of service. At the next meeting, ask not who achieved a perfect record but what was learned about Christ and where help is needed. Spiritual growth may be uneven; a setback calls for confession, encouragement and renewed dependence, not the abandonment of faith.",
      "Discussion question: Who might benefit from something you have just learnt?",
-     "Suggested answer: Visit someone who is discouraged. Listen first and offer a promise that sustained you, with time to hear their response.",
-     "Practical plan — Build a realistic seven-day practice: read one short gospel passage, identify what it reveals about Jesus, respond in prayer, and choose an act of service. At the next meeting, ask not who achieved a perfect record but what was learned about Christ and where help is needed. Spiritual growth may be uneven; a setback calls for confession, encouragement and renewed dependence, not the abandonment of faith."
+     "Suggested answer: Visit someone who is discouraged. Listen first and offer a promise that sustained you, with time to hear their response."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "For the next seven mornings, place your plans before Christ. Read a short Gospel passage and choose one way to practise His love. At week’s end, recall where you noticed His help.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "For the next seven mornings, place your plans before Christ. Read a short Gospel passage and choose one way to practise His love. At week’s end, recall where you noticed His help."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE FOUR SOILS — RECEIVING GOD’S WORD",
@@ -1144,9 +1152,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 8:4–11; Isaiah 55:10–11",
      "Begin by listing what remains the same wherever the seed falls. The sower scatters good seed across the field. Jesus identifies that seed as the Word of God.",
+     "In Matthew 13 the same sower scatters the same seed, yet the soils respond differently. This keeps the teacher from blaming the Word for every lack of fruit or assuming that teaching technique alone creates faith. Examine the path, rocky ground, thorny soil and good earth in the light of Jesus' own explanations. Ask students to distinguish hearing, initial enthusiasm, perseverance under trial and the distraction of competing loves.",
      "Discussion question: Why does Jesus call attention to the way we hear?",
-     "Suggested answer: The same message reaches several people and produces very different results. Each listener has a part in receiving it.",
-     "Teacher expansion — In Matthew 13 the same sower scatters the same seed, yet the soils respond differently. This keeps the teacher from blaming the Word for every lack of fruit or assuming that teaching technique alone creates faith. Examine the path, rocky ground, thorny soil and good earth in the light of Jesus' own explanations. Ask students to distinguish hearing, initial enthusiasm, perseverance under trial and the distraction of competing loves."
+     "Suggested answer: The same message reaches several people and produces very different results. Each listener has a part in receiving it."
     ]
    },
    {
@@ -1154,6 +1162,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:4, 19; Luke 8:12",
      "A footpath hardens with repeated traffic. A familiar passage can meet much the same surface when we have heard it so often that we finish the sentence without considering its meaning.",
+     "Do not use the hardened path to label a person hopeless. Jesus reveals how a familiar message can be heard without being considered. Slow the reading, ask the listener to explain one phrase, and show how attention to the Word can be cultivated even where distraction has become habitual.",
      "Discussion question: How can a teacher help before the seed is snatched away?",
      "Suggested answer: Pause over one phrase. Invite a listener to tell what it reveals about God and where it touches life today."
     ]
@@ -1163,9 +1172,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:5–6, 20–21; Colossians 2:6–7",
      "The stony-ground hearer responds immediately with joy. Trouble reveals how little room the word has found beneath the surface. A friend’s ridicule may expose what a warm meeting concealed.",
+     "Christ's Object Lessons, The Sower Went Forth to Sow, follows the movement from receiving the Word to allowing it to change the character. Discuss how worry and riches can choke growth without appearing openly rebellious. The parable also corrects contempt for struggling hearers: a teacher is called to sow faithfully, clarify patiently and make room for the Holy Spirit, not declare which person's heart can never change.",
      "Discussion question: How could we help a new believer who faces opposition at home?",
-     "Suggested answer: Read Christ’s promises together, pray about the actual difficulty and stay close after the first excitement has passed.",
-     "Source connection — Christ's Object Lessons, The Sower Went Forth to Sow, follows the movement from receiving the Word to allowing it to change the character. Discuss how worry and riches can choke growth without appearing openly rebellious. The parable also corrects contempt for struggling hearers: a teacher is called to sow faithfully, clarify patiently and make room for the Holy Spirit, not declare which person's heart can never change."
+     "Suggested answer: Read Christ’s promises together, pray about the actual difficulty and stay close after the first excitement has passed."
     ]
    },
    {
@@ -1182,19 +1191,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 8:15, 18; Jeremiah 4:3; James 1:22",
      "Good soil receives the seed, holds it and bears fruit with patience. Ground can be cultivated. A hard place recognised today can be opened to God and a thorn can be removed.",
+     "Read one sentence of Jesus together and ask what each soil-response might look like during an ordinary week. A student might forget it immediately, welcome it until conflict arises, lose it amid commitments, or put it into practice despite difficulty. Close by asking each person to name one obstacle and one deliberate action that will make room for the Word. Explain that fruitful hearing bears both endurance and love.",
      "Discussion question: What would fruit look like if the seed were “be ye kind one to another”?",
-     "Suggested answer: Someone at home would experience a gentler answer, practical help or a willingness to forgive, especially under pressure.",
-     "Classroom exercise — Read one sentence of Jesus together and ask what each soil-response might look like during an ordinary week. A student might forget it immediately, welcome it until conflict arises, lose it amid commitments, or put it into practice despite difficulty. Close by asking each person to name one obstacle and one deliberate action that will make room for the Word. Explain that fruitful hearing bears both endurance and love."
+     "Suggested answer: Someone at home would experience a gentler answer, practical help or a willingness to forgive, especially under pressure."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Read the parable as a description of your own hearing. Ask God to show you where the seed is being lost. Choose one teaching to keep and practise until someone else benefits from its fruit.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Read the parable as a description of your own hearing. Ask God to show you where the seed is being lost. Choose one teaching to keep and practise until someone else benefits from its fruit."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE WHEAT AND THE TARES",
@@ -1208,8 +1217,7 @@ window.TG_SUPPLEMENTARY = [
      "Matthew 13:24–27, 36–38",
      "The servants expected wheat because they knew the quality of the seed. The appearance of tares raised a question about their master. People still ask how there can be cruelty among those who profess to follow Jesus.",
      "Discussion question: Which part of Jesus’ explanation protects the character of the sower?",
-     "Suggested answer: The Son of man sowed good seed. Wrongdoing among professed believers gives a false picture of His work.",
-     "Teacher expansion — In Matthew 13:24–30, Jesus forbids the servants to perform a premature separation that could uproot wheat. His explanation in verses 36–43 makes the harvest an end-of-age work entrusted to the Son of man and His angels. Distinguish that judgment from the church's responsibility to address real harm or wrongdoing. Patient restraint against condemning hearts does not mean leaving people unprotected when abuse or dangerous conduct occurs."
+     "Suggested answer: The Son of man sowed good seed. Wrongdoing among professed believers gives a false picture of His work."
     ]
    },
    {
@@ -1217,6 +1225,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:25, 28, 39; Acts 20:28–31",
      "The enemy worked quietly in the same field. Paul warned the elders at Ephesus that damaging influences could arise from among themselves. His warning was accompanied by years of tears.",
+     "The enemy's sowing requires watchfulness without giving people authority over every hidden motive. Paul's warning to the Ephesian elders combines protection of the flock with care for those within it. This distinction prepares the class for the farmer's restraint: confront harm, but leave final judgment of hearts to Christ.",
      "Discussion question: What combination do we see in Paul’s example?",
      "Suggested answer: Watchfulness and tender concern belong together. A shepherd who loves the flock pays attention when someone is being harmed."
     ]
@@ -1226,9 +1235,10 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:28–30; 1 Samuel 16:6–7",
      "The servants were ready to pull up the tares. The owner saw what the uprooting could do to the wheat. An immature believer may be struggling in ways a confident observer completely misunderstands.",
+     "Christ's Object Lessons, Tares, connects the parable with the difficulty of judging character from appearances. Encourage learners to observe how similar the plants can look while young. The enemy's work is serious; so is the danger of servants claiming knowledge reserved for God. Compare Matthew 7:1–5 with Galatians 6:1: believers must examine themselves and seek restoration with humility.",
+     "In Matthew 13:24–30, Jesus forbids the servants to perform a premature separation that could uproot wheat. His explanation in verses 36–43 makes the harvest an end-of-age work entrusted to the Son of man and His angels. Distinguish that judgment from the church's responsibility to address real harm or wrongdoing. Patient restraint against condemning hearts does not mean leaving people unprotected when abuse or dangerous conduct occurs.",
      "Discussion question: What might we destroy by giving someone a permanent label?",
-     "Suggested answer: We may discourage a person who is responding to Christ and teach others to hide their struggles instead of seeking help.",
-     "Source connection — Christ's Object Lessons, Tares, connects the parable with the difficulty of judging character from appearances. Encourage learners to observe how similar the plants can look while young. The enemy's work is serious; so is the danger of servants claiming knowledge reserved for God. Compare Matthew 7:1–5 with Galatians 6:1: believers must examine themselves and seek restoration with humility."
+     "Suggested answer: We may discourage a person who is responding to Christ and teach others to hide their struggles instead of seeking help."
     ]
    },
    {
@@ -1245,19 +1255,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:39–43; 1 Corinthians 4:5",
      "Jesus names the harvest, the reapers and the One who sends them. At the appointed time He will bring hidden things to light. The picture ends with the righteous shining in their Father’s kingdom.",
+     "Give an example of a member who appears indifferent yet is quietly wrestling with grief, and another who looks active yet treats others cruelly. What can the congregation observe reliably, and what belongs to God's knowledge? Ask the class to propose a response that combines patient listening, appropriate accountability and hope for repentance. End with the reminder that Christ is the final Judge and also the present Saviour.",
      "Discussion question: What work is left for us today?",
-     "Suggested answer: Cultivate what Christ has sown, correct with humility and give a struggling person every opportunity to respond to grace.",
-     "Practical application — Give an example of a member who appears indifferent yet is quietly wrestling with grief, and another who looks active yet treats others cruelly. What can the congregation observe reliably, and what belongs to God's knowledge? Ask the class to propose a response that combines patient listening, appropriate accountability and hope for repentance. End with the reminder that Christ is the final Judge and also the present Saviour."
+     "Suggested answer: Cultivate what Christ has sown, correct with humility and give a struggling person every opportunity to respond to grace."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Think of someone you have been tempted to write off. What facts require action? What judgments belong to Christ alone? Pray for wisdom to protect the vulnerable and encourage repentance.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Think of someone you have been tempted to write off. What facts require action? What judgments belong to Christ alone? Pray for wisdom to protect the vulnerable and encourage repentance."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE HIDDEN TREASURE AND PEARL OF GREAT PRICE",
@@ -1270,9 +1280,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:44; John 5:39–40",
      "A man working in a field uncovers something more valuable than the field itself. Many people had walked across that ground. We can be equally familiar with Bible stories and overlook the Saviour they reveal.",
+     "Matthew 13:44–46 gives two pictures of discovery: one person encounters treasure unexpectedly, while the merchant has been seeking a pearl. Both recognise value and respond decisively. Explain that selling all in the parable describes the worth of the kingdom and the surrender of competing claims; it does not teach that salvation can be purchased. Pair Isaiah 55:1–3 with Romans 6:23 to maintain the free-gift character of the gospel.",
      "Discussion question: How could we dig deeper into a familiar story?",
-     "Suggested answer: Read it again asking what Jesus values, what He offers and what keeps the people in the story from receiving Him.",
-     "Teacher expansion — Matthew 13:44–46 gives two pictures of discovery: one person encounters treasure unexpectedly, while the merchant has been seeking a pearl. Both recognise value and respond decisively. Explain that selling all in the parable describes the worth of the kingdom and the surrender of competing claims; it does not teach that salvation can be purchased. Pair Isaiah 55:1–3 with Romans 6:23 to maintain the free-gift character of the gospel."
+     "Suggested answer: Read it again asking what Jesus values, what He offers and what keeps the people in the story from receiving Him."
     ]
    },
    {
@@ -1280,6 +1290,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:44; Philippians 3:4–9",
      "The man’s joy comes before the sale. Paul lists things that once gave him confidence and explains why their value changed when he came to know Christ.",
+     "Notice the joy before the sale. The man has already recognised an extraordinary treasure, so giving up his former possessions has a different meaning. In Philippians 3, Paul likewise values knowing Christ above former sources of confidence. The lesson moves from finding the treasure to understanding why surrender can become a joyful response.",
      "Discussion question: What did Paul find that his achievements could never supply?",
      "Suggested answer: He found righteousness through faith in Christ. His standing before God no longer depended on his ancestry or his record."
     ]
@@ -1289,9 +1300,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 13:45–46; John 1:35–42",
      "The merchant had spent time seeking good pearls. Andrew had listened to John the Baptist and followed Jesus when John pointed Him out. His search became an invitation to his brother.",
+     "Christ's Object Lessons, Hidden Treasure and The Pearl, directs attention to the incomparable worth of Christ and the search of the Scriptures. Ask what the characters would have done had they valued their old possessions more highly than the treasure. Contrast curiosity about religion with a decision to know and follow Christ. The distinction is especially important when students have accumulated biblical information but hesitate to entrust themselves to Jesus.",
      "Discussion question: How do the two discoveries encourage different kinds of Bible students?",
-     "Suggested answer: One person meets Christ unexpectedly. Another has searched for years. Both can recognise His worth and respond with their whole heart.",
-     "Source connection — Christ's Object Lessons, Hidden Treasure and The Pearl, directs attention to the incomparable worth of Christ and the search of the Scriptures. Ask what the characters would have done had they valued their old possessions more highly than the treasure. Contrast curiosity about religion with a decision to know and follow Christ. The distinction is especially important when students have accumulated biblical information but hesitate to entrust themselves to Jesus."
+     "Suggested answer: One person meets Christ unexpectedly. Another has searched for years. Both can recognise His worth and respond with their whole heart."
     ]
    },
    {
@@ -1308,19 +1319,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 19:10; 2 Corinthians 8:9; Ephesians 5:25–27",
      "Look at the search from the other side. Christ saw what fallen humanity could become through His grace. He gave Himself for the church while it still needed cleansing.",
+     "Ask learners to complete the sentence, I would follow Jesus more freely if I did not fear losing ____. Invite private reflection rather than public disclosure. Then read Philippians 3:7–9: Paul counts previous grounds for confidence as loss compared with knowing Christ. The close of the lesson should be gratitude for the One who sought us first (Luke 19:10), not admiration for our willingness to sacrifice.",
      "Discussion question: What would you say to someone who feels too worthless to be wanted?",
-     "Suggested answer: Look at the lengths Jesus went to in order to bring you home. His gift tells you how precious you are to Him.",
-     "Reflection — Ask learners to complete the sentence, I would follow Jesus more freely if I did not fear losing ____. Invite private reflection rather than public disclosure. Then read Philippians 3:7–9: Paul counts previous grounds for confidence as loss compared with knowing Christ. The close of the lesson should be gratitude for the One who sought us first (Luke 19:10), not admiration for our willingness to sacrifice."
+     "Suggested answer: Look at the lengths Jesus went to in order to bring you home. His gift tells you how precious you are to Him."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Finish this sentence privately, “I am afraid that if I follow Jesus fully, I will lose …” Bring that fear to Him and consider again what you have found in Christ.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Finish this sentence privately, “I am afraid that if I follow Jesus fully, I will lose …” Bring that fear to Him and consider again what you have found in Christ."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "FORGIVING AS WE HAVE BEEN FORGIVEN",
@@ -1334,8 +1345,7 @@ window.TG_SUPPLEMENTARY = [
      "Matthew 18:15, 21–22; Luke 17:3–4",
      "Peter wanted to know when he could stop forgiving a brother. Jesus had already spoken about gaining that brother. Counting offences can quietly change the purpose of a conversation from recovery to punishment.",
      "Discussion question: What do I hope will happen when I speak about a wrong?",
-     "Suggested answer: I can name the wrong clearly and still desire repentance, healing and the good of the person who hurt me.",
-     "Teacher expansion — The unforgiving servant in Matthew 18 has been released from an impossible debt but refuses mercy over a much smaller one. Compare the two petitions carefully: the second servant asks for the patience the first had received. Explain that forgiveness is not pretending no wrong occurred. Christ's teaching challenges the wish to retaliate while permitting truthfulness, boundaries and appropriate protection where harm continues."
+     "Suggested answer: I can name the wrong clearly and still desire repentance, healing and the good of the person who hurt me."
     ]
    },
    {
@@ -1343,6 +1353,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 18:23–27",
      "The servant owed ten thousand talents. He asked for time and promised full payment. The king saw a need far greater than an extension of time and released him from the entire debt.",
+     "The unforgiving servant in Matthew 18 has been released from an impossible debt but refuses mercy over a much smaller one. Compare the two petitions carefully: the second servant asks for the patience the first had received. Explain that forgiveness is not pretending no wrong occurred. Christ's teaching challenges the wish to retaliate while permitting truthfulness, boundaries and appropriate protection where harm continues.",
      "Discussion question: How might we repeat the servant’s promise in prayer?",
      "Suggested answer: We may offer God years of good behaviour to make up for the past. Our need is for the mercy only He can give."
     ]
@@ -1352,9 +1363,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 18:28–30",
      "Ask two readers to read verses 26 and 29 aloud. The second servant’s plea echoes the first. The smaller debt was real, but the forgiven servant seized his fellow servant by the throat.",
+     "Christ's Object Lessons, The Measure of Forgiveness, shows how mercy received should transform mercy given. The parable is addressed to people who know the language of grace but may keep score in personal relationships. Read Ephesians 4:31–32: the model is God's forgiveness in Christ. Distinguish choosing not to seek revenge from instantly restoring trust; reconciliation may require repentance, changed behaviour and safe circumstances.",
      "Discussion question: What should those familiar words have brought to mind?",
-     "Suggested answer: He had just occupied the same position at the king’s feet. Remembering the mercy he received should have changed how he used his power.",
-     "Source connection — Christ's Object Lessons, The Measure of Forgiveness, shows how mercy received should transform mercy given. The parable is addressed to people who know the language of grace but may keep score in personal relationships. Read Ephesians 4:31–32: the model is God's forgiveness in Christ. Distinguish choosing not to seek revenge from instantly restoring trust; reconciliation may require repentance, changed behaviour and safe circumstances."
+     "Suggested answer: He had just occupied the same position at the king’s feet. Remembering the mercy he received should have changed how he used his power."
     ]
    },
    {
@@ -1362,6 +1373,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 18:31–34; Ephesians 4:31–32",
      "The other servants were deeply distressed and told their lord. The king asked why the mercy he had shown had stopped with its first recipient. Our treatment of another person affects the whole household.",
+     "The impossible size of the first debt shows that the servant needed mercy, not merely more time. That makes his later treatment of the second servant especially revealing. Read their requests side by side: the mercy he received should have changed the way he heard another person's plea.",
      "Discussion question: Did reporting the cruelty show a lack of forgiveness?",
      "Suggested answer: No. The servants brought the wrong to someone able to act. Mercy for an offender and protection for the injured can go together."
     ]
@@ -1371,19 +1383,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 18:35; Romans 12:17–21; Colossians 3:13",
      "Forgiveness reaches the desire to make someone suffer as we have suffered. We can entrust justice to God while speaking truthfully about the injury. Restoring trust may take time and evidence of change.",
+     "Ask students why the observing servants were distressed and reported the injustice. Their response helps clarify that identifying cruelty is not an act of unforgiveness. Invite each learner to name privately a resentment that repeatedly returns, and pray for freedom from the desire to repay evil. Where abuse has occurred, encourage safe support and accountability rather than pressuring the injured person into immediate contact.",
      "Discussion question: Where can I begin when the hurt returns each day?",
-     "Suggested answer: Tell God exactly what happened. Ask Him to take the desire for revenge and help you choose a safe response that refuses to return evil.",
-     "Guided discussion — Ask students why the observing servants were distressed and reported the injustice. Their response helps clarify that identifying cruelty is not an act of unforgiveness. Invite each learner to name privately a resentment that repeatedly returns, and pray for freedom from the desire to repay evil. Where abuse has occurred, encourage safe support and accountability rather than pressuring the injured person into immediate contact."
+     "Suggested answer: Tell God exactly what happened. Ask Him to take the desire for revenge and help you choose a safe response that refuses to return evil."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Begin at the feet of the King. Remember a debt He has forgiven you. Ask Him to extend that mercy through you, even if today’s first step is a private prayer rather than a meeting.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Begin at the feet of the King. Remember a debt He has forgiven you. Ask Him to extend that mercy through you, even if today’s first step is a private prayer rather than a meeting."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE LOST SHEEP, LOST COIN AND PRODIGAL SON",
@@ -1396,9 +1408,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 15:1–3; 19:5–7",
      "People with damaged reputations drew near to hear Jesus. Others saw His willingness to eat with them as grounds for complaint. Keep both groups in mind as the three stories unfold.",
+     "Luke 15 consists of three stories told in response to the complaint that Jesus welcomes sinners. Keep that setting visible throughout. In the first story the shepherd goes after a wandering sheep; in the second the woman searches inside a home; in the third the father receives a returning son and also goes out to plead with the resentful elder brother. Ask who is lost in each scene and who takes the initiative.",
      "Discussion question: What might a shared meal communicate to someone afraid to come to God?",
-     "Suggested answer: There is room for you here. Jesus was willing to come close enough for people to hear His call and respond.",
-     "Teacher expansion — Luke 15 consists of three stories told in response to the complaint that Jesus welcomes sinners. Keep that setting visible throughout. In the first story the shepherd goes after a wandering sheep; in the second the woman searches inside a home; in the third the father receives a returning son and also goes out to plead with the resentful elder brother. Ask who is lost in each scene and who takes the initiative."
+     "Suggested answer: There is room for you here. Jesus was willing to come close enough for people to hear His call and respond."
     ]
    },
    {
@@ -1406,6 +1418,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 15:4–7; Isaiah 53:6",
      "The sheep has wandered away. When the shepherd finds it, he takes its weight upon his own shoulders. His joy begins out in the wilderness while the journey home still lies ahead.",
+     "The shepherd does more than show the sheep a route home: he carries it. This portrays the initiative of God's searching love toward someone too weak to return unaided. The next story moves that search inside a home, reminding the class that a person may be overlooked even among familiar faces.",
      "Discussion question: How can we help someone who wants to return but feels unable to come alone?",
      "Suggested answer: Offer to visit, travel with them or sit beside them. Let your welcome begin where you find them."
     ]
@@ -1415,9 +1428,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 15:8–10; Psalm 139:23–24",
      "The coin remains valuable even though it lies unnoticed in the dust. The woman lights a lamp and searches her own house. Someone may be present at family worship each day and feel completely forgotten.",
+     "Christ's Object Lessons treats these stories in The Lost Sheep, The Lost Piece of Silver and Lost, and Is Found. Their shared emphasis is the searching love of God, not merely the human effort of finding a way home. The coin cannot lift itself from the dust; the son can decide to arise but discovers the father already watching. Explain why the elder brother's refusal to rejoice is also a spiritual problem.",
      "Discussion question: Where could the search begin in our own home?",
-     "Suggested answer: Ask who seldom gets heard. Make time to listen without interruption and be willing to change something in the household.",
-     "Source connection — Christ's Object Lessons treats these stories in The Lost Sheep, The Lost Piece of Silver and Lost, and Is Found. Their shared emphasis is the searching love of God, not merely the human effort of finding a way home. The coin cannot lift itself from the dust; the son can decide to arise but discovers the father already watching. Explain why the elder brother's refusal to rejoice is also a spiritual problem."
+     "Suggested answer: Ask who seldom gets heard. Make time to listen without interruption and be willing to change something in the household."
     ]
    },
    {
@@ -1434,19 +1447,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 15:25–32",
      "The elder son measures his years of service against the feast. He speaks of “this thy son”. The father comes outside to plead with him too and answers with “this thy brother”.",
+     "Invite the class to plan one concrete welcome for someone who fears returning to fellowship. Avoid discussing identifiable people's failures. Ask how the home might notice a person overlooked within it and how leaders might respond without shaming them. Close with Luke 15:7, 10 and 32: the repeated sound is joy at restoration, inviting every hearer to share the Father's gladness.",
      "Discussion question: Why might Jesus leave us without the elder brother’s reply?",
-     "Suggested answer: The listeners who complained about His welcome must decide whether they will join the celebration. We face the same invitation.",
-     "Practical application — Invite the class to plan one concrete welcome for someone who fears returning to fellowship. Avoid discussing identifiable people's failures. Ask how the home might notice a person overlooked within it and how leaders might respond without shaming them. Close with Luke 15:7, 10 and 32: the repeated sound is joy at restoration, inviting every hearer to share the Father's gladness."
+     "Suggested answer: The listeners who complained about His welcome must decide whether they will join the celebration. We face the same invitation."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Which place in the story seems familiar today? Ask the Father to help you come home, search within your household or welcome a brother or sister whose restoration has been hard for you to celebrate.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Which place in the story seems familiar today? Ask the Father to help you come home, search within your household or welcome a brother or sister whose restoration has been hard for you to celebrate."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "WHO IS MY NEIGHBOUR?",
@@ -1460,8 +1473,7 @@ window.TG_SUPPLEMENTARY = [
      "Luke 10:25–28; Deuteronomy 6:5; Leviticus 19:18",
      "The lawyer knew how to bring two passages together. Jesus affirmed his answer and then turned the conversation towards the life described by those words.",
      "Discussion question: How could someone answer correctly and still miss the point?",
-     "Suggested answer: I can explain the command to love while arranging my day so that another person’s need never inconveniences me.",
-     "Teacher expansion — In Luke 10, the lawyer asks for a boundary: who counts as my neighbour? Jesus reverses his question by asking who became a neighbour to the wounded traveller. Follow the Samaritan's actions in sequence: he noticed, approached, treated the wounds, carried the traveller, paid for care and promised further help. Mercy begins in the heart but becomes observable through costly action."
+     "Suggested answer: I can explain the command to love while arranging my day so that another person’s need never inconveniences me."
     ]
    },
    {
@@ -1469,6 +1481,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 10:29–32",
      "The lawyer wanted to justify himself. The wounded man had been stripped and left half dead. Jesus gives us no history by which to decide whether the traveller deserved help.",
+     "Jesus does not replace the command to love with a new definition. He shows what the command demands when a stranger's suffering interrupts a journey. The priest and Levite possess religious knowledge, but the Samaritan acts on mercy. This contrast prepares the learner to ask what obedience looks like in an inconvenient moment.",
      "Discussion question: What do the priest and Levite know before they pass by?",
      "Suggested answer: They see a person in distress. Jesus leaves their reasons unstated, allowing us to consider the excuses we supply ourselves."
     ]
@@ -1478,9 +1491,10 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 10:33–34; John 4:9",
      "The Samaritan crossed a long-standing division. Follow the verbs in the passage. He came near, dressed the wounds, provided transport and cared for the stranger at the inn.",
+     "Christ's Object Lessons, Who Is My Neighbour?, sets the parable against religious prejudice and incomplete love. The priest and Levite possessed religious knowledge, yet the despised outsider met the immediate need. Ask the class how a person might master Bible arguments and still be trained to walk past suffering. Link James 2:14–17 with 1 John 3:16–18 to show that compassion cannot remain only verbal.",
+     "In Luke 10, the lawyer asks for a boundary: who counts as my neighbour? Jesus reverses his question by asking who became a neighbour to the wounded traveller. Follow the Samaritan's actions in sequence: he noticed, approached, treated the wounds, carried the traveller, paid for care and promised further help. Mercy begins in the heart but becomes observable through costly action.",
      "Discussion question: At what point did compassion become visible?",
-     "Suggested answer: He changed his direction and approached the man. Feeling sorry became help that the injured traveller could actually receive.",
-     "Source connection — Christ's Object Lessons, Who Is My Neighbour?, sets the parable against religious prejudice and incomplete love. The priest and Levite possessed religious knowledge, yet the despised outsider met the immediate need. Ask the class how a person might master Bible arguments and still be trained to walk past suffering. Link James 2:14–17 with 1 John 3:16–18 to show that compassion cannot remain only verbal."
+     "Suggested answer: He changed his direction and approached the man. Feeling sorry became help that the injured traveller could actually receive."
     ]
    },
    {
@@ -1497,19 +1511,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 10:36–37; Romans 5:6–8; 1 John 3:16–18",
      "The lawyer asked whom he must include. Jesus asked which traveller became a neighbour. Christ Himself came to us when we were helpless and bore the cost of our rescue.",
+     "Present a case of someone facing illness, hunger or unexpected unemployment. Rather than prescribing a grand gesture, ask learners to identify the first safe, practical step they could offer and how to follow up. The Samaritan enlisted the innkeeper; helping well may include involving others. End with Luke 10:37, Go, and do thou likewise, as a response to the mercy we have first received in Christ.",
      "Discussion question: Whose need might I notice if I stopped deciding who qualifies?",
-     "Suggested answer: Think of someone outside your usual circle, perhaps a person you find difficult. Identify one kindness that would matter to them.",
-     "Application — Present a case of someone facing illness, hunger or unexpected unemployment. Rather than prescribing a grand gesture, ask learners to identify the first safe, practical step they could offer and how to follow up. The Samaritan enlisted the innkeeper; helping well may include involving others. End with Luke 10:37, Go, and do thou likewise, as a response to the mercy we have first received in Christ."
+     "Suggested answer: Think of someone outside your usual circle, perhaps a person you find difficult. Identify one kindness that would matter to them."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Name one person whose path crosses yours this week. Ask what would genuinely help, decide what you can give and follow through. Let the mercy you have received determine the neighbour you become.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Name one person whose path crosses yours this week. Ask what would genuinely help, decide what you can give and follow through. Let the mercy you have received determine the neighbour you become."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE PHARISEE AND THE PUBLICAN",
@@ -1523,8 +1537,7 @@ window.TG_SUPPLEMENTARY = [
      "Luke 18:9–10; Isaiah 57:15",
      "Before describing the two worshippers, Jesus identifies two habits that grow together. Some trusted in their own righteousness and looked down on others. Both men went to the same temple to pray.",
      "Discussion question: Why does the way I think about others belong in a study about prayer?",
-     "Suggested answer: Contempt can reveal where my confidence lies. I may be using another person’s failures to reassure myself about my standing with God.",
-     "Teacher expansion — Luke 18 explicitly tells us why Jesus spoke the parable: some trusted in their own righteousness and despised others. Read the Pharisee's prayer slowly and ask what he requests of God. He reports his achievements, compares himself favourably and asks for nothing. The publican, by contrast, has no claim to present and pleads for mercy. Jesus announces that the penitent man goes home justified."
+     "Suggested answer: Contempt can reveal where my confidence lies. I may be using another person’s failures to reassure myself about my standing with God."
     ]
    },
    {
@@ -1532,6 +1545,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 18:11–12; 2 Corinthians 10:12",
      "The Pharisee begins with thanks. Listen to what follows. He names sins he avoids, duties he performs and a man nearby whose life makes his own look especially good.",
+     "Luke 18 explicitly tells us why Jesus spoke the parable: some trusted in their own righteousness and despised others. Read the Pharisee's prayer slowly and ask what he requests of God. He reports his achievements, compares himself favourably and asks for nothing. The publican, by contrast, has no claim to present and pleads for mercy. Jesus announces that the penitent man goes home justified.",
      "Discussion question: What request does he make of God?",
      "Suggested answer: He asks for nothing. His account leaves no place for a need only God can meet."
     ]
@@ -1541,9 +1555,9 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 18:13; Psalm 51:1–4, 16–17",
      "The publican has no list to present. His eyes are lowered and his brief prayer directs attention to God’s mercy and his own sin. He leaves the other worshipper entirely out of it.",
+     "Christ's Object Lessons, Two Worshipers, turns the hearer's eye from outward religious status to the attitude of the heart. Connect Luke 18 with Philippians 3:8–9 and Romans 3:21–26. Paul is not opposed to obedience; he is opposed to making one's religious performance the ground of acceptance before God. The justifying verdict belongs to God and rests upon Christ, not upon comparison with a more visible sinner.",
      "Discussion question: Would adopting his posture and repeating his words guarantee the same result?",
-     "Suggested answer: Even humility can become a performance. God receives the heart that knows its need and genuinely seeks His mercy.",
-     "Source connection — Christ's Object Lessons, Two Worshipers, turns the hearer's eye from outward religious status to the attitude of the heart. Connect Luke 18 with Philippians 3:8–9 and Romans 3:21–26. Paul is not opposed to obedience; he is opposed to making one's religious performance the ground of acceptance before God. The justifying verdict belongs to God and rests upon Christ, not upon comparison with a more visible sinner."
+     "Suggested answer: Even humility can become a performance. God receives the heart that knows its need and genuinely seeks His mercy."
     ]
    },
    {
@@ -1551,6 +1565,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Luke 18:14; Romans 3:22–26",
      "Jesus gives the verdict neither man could give himself. The publican went home justified. Paul explains how God can be just while justifying the sinner who believes in Jesus.",
+     "The Pharisee's practices were not all wrong in themselves. His danger lay in using them to rank himself above another worshiper and to avoid acknowledging his own need. Read his prayer beside the publican's few words. One looks sideways to compare people; the other appeals to God for mercy.",
      "Discussion question: On what grounds could a guilty man go home right with God?",
      "Suggested answer: Christ gave His life for sinners. The publican came empty-handed and trusted himself to God’s mercy."
     ]
@@ -1560,19 +1575,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Galatians 6:1–4; 1 Corinthians 15:9–10",
      "It is easy to finish the parable grateful that we are unlike the Pharisee. Paul could speak honestly of hard work while acknowledging the grace that made every part of it possible.",
+     "Warn against finishing the lesson with the thought, I am thankful I am not like that Pharisee. That would repeat the very comparison Jesus condemns. Invite students to pray without mentioning anybody else's failures, confess a personal need, and thank Christ for His mercy. Then ask how the forgiven person might speak to someone struggling with a public failure. Humility changes both prayer and relationships.",
      "Discussion question: How could I speak about spiritual growth without putting someone else down?",
-     "Suggested answer: Name the help God gave you and thank Him for it. Remember your own weakness when you offer help to someone who has fallen.",
-     "Discussion — Warn against finishing the lesson with the thought, I am thankful I am not like that Pharisee. That would repeat the very comparison Jesus condemns. Invite students to pray without mentioning anybody else's failures, confess a personal need, and thank Christ for His mercy. Then ask how the forgiven person might speak to someone struggling with a public failure. Humility changes both prayer and relationships."
+     "Suggested answer: Name the help God gave you and thank Him for it. Remember your own weakness when you offer help to someone who has fallen."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "Pray without mentioning another person’s faults. Tell God what you need from Him today. Then consider how the mercy that sends you home justified will shape your welcome of the other worshipper.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "Pray without mentioning another person’s faults. Tell God what you need from Him today. Then consider how the mercy that sends you home justified will shape your welcome of the other worshipper."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "THE WEDDING GARMENT",
@@ -1586,8 +1601,7 @@ window.TG_SUPPLEMENTARY = [
      "Matthew 22:1–5; Revelation 19:6–9",
      "The king has prepared the meal and sent his servants to announce that everything is ready. Some guests return to the farm or business. Ordinary interests become their reason for missing the celebration.",
      "Discussion question: What does their response reveal about their regard for the king?",
-     "Suggested answer: Their priorities show how little they value the honour of sharing his joy in his son. A person can decline by simply staying occupied.",
-     "Teacher expansion — Matthew 22 presents the wedding invitation as a gift from the king, yet the guest's garment also matters. Explain the distinction between accepting a place at the feast and accepting what the king supplies for it. Read Isaiah 61:10 and Zechariah 3:1–5: God removes filthy garments and clothes the person anew. The lesson is neither self-produced goodness nor permission to remain unchanged; Christ supplies the righteousness that the guest cannot create."
+     "Suggested answer: Their priorities show how little they value the honour of sharing his joy in his son. A person can decline by simply staying occupied."
     ]
    },
    {
@@ -1595,6 +1609,7 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 22:6–10; Luke 14:21–23",
      "The invitation reaches people who could never have expected a place at a royal wedding. The servants gather both bad and good. Picture the variety of people now seated together.",
+     "The invitation reached people with very different reputations. None gained entry because they deserved a place; the king had called them. This prepares the meaning of the garment: the same king who opens the celebration also provides what the guest cannot supply. Grace welcomes and grace clothes, without turning either gift into human merit.",
      "Discussion question: What qualification had these guests supplied for themselves?",
      "Suggested answer: The king’s invitation gave them their opportunity. No guest could claim a place by pointing to a better history than someone else’s."
     ]
@@ -1604,9 +1619,10 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Matthew 22:11–14; Zechariah 3:1–5",
      "The king examines the guests before the celebration proceeds. One man wears his own clothing. In Zechariah’s vision the Lord orders Joshua’s filthy garments removed, takes away his iniquity and provides a change of raiment.",
+     "Christ's Object Lessons, Without a Wedding Garment, links the garment to Christ's character and to the practical fruit of His grace. Read Revelation 19:7–8 alongside Philippians 3:9. Students should notice both God's gift and the life that answers it. Avoid making the garment a badge of superiority over other guests; all entered because of the invitation and every acceptable garment came through the king's provision.",
+     "Matthew 22 presents the wedding invitation as a gift from the king, yet the guest's garment also matters. Explain the distinction between accepting a place at the feast and accepting what the king supplies for it. Read Isaiah 61:10 and Zechariah 3:1–5: God removes filthy garments and clothes the person anew. The lesson is neither self-produced goodness nor permission to remain unchanged; Christ supplies the righteousness that the guest cannot create.",
      "Discussion question: Why is the guest speechless when questioned?",
-     "Suggested answer: The king had provided what the occasion required. The guest accepted a place at the feast while refusing the garment offered to him.",
-     "Source connection — Christ's Object Lessons, Without a Wedding Garment, links the garment to Christ's character and to the practical fruit of His grace. Read Revelation 19:7–8 alongside Philippians 3:9. Students should notice both God's gift and the life that answers it. Avoid making the garment a badge of superiority over other guests; all entered because of the invitation and every acceptable garment came through the king's provision."
+     "Suggested answer: The king had provided what the occasion required. The guest accepted a place at the feast while refusing the garment offered to him."
     ]
    },
    {
@@ -1623,19 +1639,19 @@ window.TG_SUPPLEMENTARY = [
     "paragraphs": [
      "Galatians 3:27; Colossians 3:8–14; 1 John 4:17",
      "Paul describes what comes off and what goes on. Anger, abusive speech and lying give way to compassion, humility, patience and love. The judgment brings to light whether our profession has become a living union with Jesus.",
+     "Colossians 3:8–14 names changes that can be recognised at home: putting away lying, harshness and malice, and putting on kindness, humility and love. Ask for a specific example of a changed conversation rather than a general claim of holiness. Close with a prayer asking Christ to cover past sin and transform present habits. The same Saviour who welcomes the guest also prepares the guest.",
      "Discussion question: Where might my household first notice that I have put on Christ?",
-     "Suggested answer: Perhaps in the words I choose when contradicted, my willingness to admit wrong or my patience with someone who needs repeated help.",
-     "Application — Colossians 3:8–14 names changes that can be recognised at home: putting away lying, harshness and malice, and putting on kindness, humility and love. Ask for a specific example of a changed conversation rather than a general claim of holiness. Close with a prayer asking Christ to cover past sin and transform present habits. The same Saviour who welcomes the guest also prepares the guest."
+     "Suggested answer: Perhaps in the words I choose when contradicted, my willingness to admit wrong or my patience with someone who needs repeated help."
     ]
    },
    {
     "title": "Overall Summary",
     "paragraphs": [
-     "The King who calls us also provides the garment. Bring Christ every claim to righteousness of your own and every habit you have wanted to keep. Ask Him to clothe you and reveal His character in you today.",
-     "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
+     "The King who calls us also provides the garment. Bring Christ every claim to righteousness of your own and every habit you have wanted to keep. Ask Him to clothe you and reveal His character in you today."
     ]
    }
-  ]
+  ],
+  "editorial_source_notes": "SOURCE AND EDITORIAL NOTES: Bible passages cited above are the primary teaching authority. Relevant approved collection: Original Sources/EGW/en_SC.pdf (Steps to Christ); Original Sources/EGW/en_COL.pdf (Christ's Object Lessons); Original Sources/Transcriptions/1. A Lamp in the Dark.txt and 2. Tares Among the Wheat Sequel to A Lamp in the Dark.txt for historical teaching illustrations. Historical documentary narration is treated as an illustration, not as independent proof. No new external sources introduced."
  },
  {
   "title": "RIGHTEOUSNESS BY FAITH",
