@@ -1,6 +1,5 @@
-<!doctype html>
-<html lang="en-AU">
-<head>
+<!DOCTYPE html>
+<html lang="en-AU"><head>
 <link rel="icon" type="image/png" href="/etbs-official-header-icon.png?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="/etbs-official-header-icon.png?v=2">
 <link rel="canonical" href="https://endtimebiblestudies.org/links/">
@@ -122,7 +121,299 @@
   .links-share button:focus-visible { outline:2px solid currentColor; outline-offset:3px; border-radius:4px; }
   .links-share [role="status"]:not(:empty) { display:block; font-size:.84rem; }
 </style>
-</head>
+<script type="application/json" data-graphical-editor-overrides="">[{"selector":"html > body:nth-of-type(1) > main:nth-of-type(1) > footer:nth-of-type(1) > p:nth-of-type(1)","tag":"p","original":"Please only share this page to Seventh-day Adventists. Share the Creation, Get to Know Jesus and Bible Answers sites individually.","style":{"display":"block","box-sizing":"border-box","max-width":"100%","margin-inline-start":"auto","margin-inline-end":"auto","width":"fit-content","position":"static","transform":"none","translate":"none","text-decoration-line":"none"},"attributes":{},"text":"The Top Collection is intended for those with an established understanding of biblical teachings. \nWhen sharing with new believers or those exploring Christianity, please share the bottom Three - Creation, Get to Know Jesus and Bible Answers websites only.","route":""}]</script><script data-graphical-editor-runner="" data-graphical-editor-depth="0">(() => {
+  function paintBoxBackground(node, settings, imageUrl, preview = false) {
+  const slot = Symbol.for('graphical-html-editor.background');
+  if (preview && settings?.reset) {
+    const installed = node[slot];
+    installed?.();
+    return () => installed?.resume();
+  }
+  if (!preview) node[slot]?.();
+  if (!settings) return () => {};
+
+  const size = preview ? '--ghe-preview-size' : '--ghe-image-size';
+  const names = ['background-image', 'background-size', 'background-repeat',
+    'background-position', 'background-origin', 'background-attachment', 'background-blend-mode', size];
+  const before = names.map(name => [name, node.style.getPropertyValue(name), node.style.getPropertyPriority(name)]);
+  const set = (name, value) => node.style.setProperty(name, value, 'important');
+  let observer;
+  if (settings.removed) {
+    set('background-image', 'none');
+  } else if (imageUrl) {
+    const layers = [];
+    const withOpacity = (hex, strength) => hex + Math.round(strength * 255 / 100).toString(16).padStart(2, '0');
+    if (settings.tintStrength) {
+      const tint = withOpacity(settings.tint, settings.tintStrength);
+      layers.push('linear-gradient(' + tint + ', ' + tint + ')');
+    }
+    if (settings.fadeStrength) {
+      const fade = withOpacity(settings.fade, settings.fadeStrength);
+      layers.push('linear-gradient(' + settings.direction + ', ' + fade + ', ' + settings.fade + '00 78%)');
+    }
+    const full = layers.map(() => '100% 100%');
+    const repeats = layers.map(() => 'no-repeat');
+    const positions = layers.map(() => 'center');
+    const tile = settings.mode === 'tile';
+    set('background-image', [...layers, 'url(' + JSON.stringify(imageUrl) + ')'].join(', '));
+    set('background-size', [...full, 'var(' + size + ', ' + (tile ? 'auto' : settings.mode) + ')'].join(', '));
+    set('background-repeat', [...repeats, tile ? 'repeat' : 'no-repeat'].join(', '));
+    set('background-position', [...positions, settings.x + '% ' + settings.y + '%'].join(', '));
+    set('background-origin', 'padding-box');
+    set('background-attachment', 'scroll');
+    set('background-blend-mode', 'normal');
+
+    if (tile || settings.zoom !== 100) {
+      const resize = () => {
+        const ratio = settings.width / settings.height;
+        const boxWidth = node.clientWidth || node.offsetWidth;
+        const boxHeight = node.clientHeight || node.offsetHeight;
+        const base = tile ? 160 : settings.mode === 'contain'
+          ? Math.min(boxWidth, boxHeight * ratio) : Math.max(boxWidth, boxHeight * ratio);
+        set(size, Math.max(1, base * settings.zoom / 100) + 'px auto');
+      };
+      resize();
+      observer = new ResizeObserver(resize);
+      observer.observe(node);
+    }
+  }
+
+  let active = true;
+  const restore = () => {
+    if (!active) return;
+    active = false;
+    observer?.disconnect();
+    for (const [name, value, priority] of before) node.style.setProperty(name, value, priority);
+    if (!preview && node[slot] === restore) delete node[slot];
+  };
+  if (!preview) {
+    restore.resume = () => paintBoxBackground(node, settings, imageUrl);
+    node[slot] = restore;
+  }
+  return restore;
+}
+  const depth = Number(document.currentScript.getAttribute('data-graphical-editor-depth'));
+  const backgroundNodes = new Map();
+  const patches = JSON.parse(document.querySelector('script[data-graphical-editor-overrides]').textContent);
+  const insertions = patches.filter(patch => patch.insert);
+  let activeRoute;
+  let placedMoves = new WeakMap();
+  const originalNodes = new Map();
+  const originalSlot = Symbol.for('graphical-html-editor.original-path');
+  function captureOriginalNodes() {
+    function path(node) {
+      if (node.id && document.querySelectorAll('#'+CSS.escape(node.id)).length===1) return '#'+CSS.escape(node.id);
+      if (!node.parentElement) return node.localName;
+      const peers=[...node.parentElement.children].filter(peer=>peer.localName===node.localName);
+      return path(node.parentElement)+' > '+node.localName+':nth-of-type('+(peers.indexOf(node)+1)+')';
+    }
+    for (const node of document.body?.querySelectorAll('*') || []) {
+      if (node.closest('[data-editor-handles],[data-editor-placement],visual-editor-item') || node.matches('script,style')) continue;
+      if (!node[originalSlot]) node[originalSlot]=path(node);
+      const before=originalNodes.get(node[originalSlot]);
+      if (!before?.isConnected) originalNodes.set(node[originalSlot],node);
+    }
+  }
+  const undoRoute = [];
+  const seen = new WeakMap();
+  function remember(node, key, restore) {
+    let keys = seen.get(node);
+    if (!keys) { keys = new Map(); seen.set(node, keys); }
+    if (keys.get(key) === undoRoute) return;
+    keys.set(key, undoRoute);
+    undoRoute.push(() => { restore(); keys.delete(key); });
+  }
+  function setStyle(node, name, value, scoped) {
+    const before = node.style.getPropertyValue(name);
+    const priority = node.style.getPropertyPriority(name);
+    if (before === value && priority === 'important') return;
+    if (scoped) remember(node,'style:'+name,() => {
+      if (node.style.getPropertyValue(name) === value) node.style.setProperty(name,before,priority);
+    });
+    node.style.setProperty(name,value,'important');
+  }
+  function placeCopy(copy, id, target, position, scoped) {
+    const ids = new Map();
+    if (copy.id) ids.set(copy.id,id);
+    copy.id = id;
+    let suffix = 0;
+    for (const child of copy.querySelectorAll('[id]')) {
+      const oldId = child.id;
+      child.id = id + '-' + (++suffix);
+      if (!ids.has(oldId)) ids.set(oldId,child.id);
+    }
+    for (const node of [copy,...copy.querySelectorAll('*')]) {
+      for (const name of ['for','headers','aria-labelledby','aria-describedby','aria-controls','aria-owns','aria-activedescendant','aria-details','aria-errormessage']) {
+        const value = node.getAttribute(name);
+        if (value) node.setAttribute(name,value.split(/\s+/).map(part => ids.get(part) || part).join(' '));
+      }
+      for (const name of ['href','xlink:href']) {
+        const value = node.getAttribute(name);
+        if (value?.startsWith('#') && ids.has(value.slice(1))) node.setAttribute(name,'#'+ids.get(value.slice(1)));
+      }
+    }
+    const wrapper = position === 'inside' && ['ul','ol'].includes(target.localName) && copy.localName !== 'li' ? document.createElement('li') : copy;
+    if (wrapper !== copy) wrapper.append(copy);
+    if (position === 'inside' || position === 'end') target.append(wrapper);
+    else (target.parentElement?.localName === 'visual-editor-item' ? target.parentElement : target)[position](wrapper);
+    if (scoped) undoRoute.push(() => wrapper.remove());
+  }
+  const apply = () => {
+    const route = location.search + location.hash;
+    if (route !== activeRoute) {
+      for (const node of backgroundNodes.keys()) paintBoxBackground(node, null);
+      backgroundNodes.clear();
+      while (undoRoute.length) undoRoute.pop()();
+      activeRoute = route;
+      placedMoves = new WeakMap();
+    }
+    captureOriginalNodes();
+    for (const patch of insertions) {
+      if (patch.route !== undefined && patch.route !== route) continue;
+      const {id, anchor, position, tag, text, attributes, title} = patch.insert;
+      if (document.getElementById(id)) continue;
+      const target = position === 'end' ? document.body : document.querySelector(anchor);
+      if (!target) continue;
+      const element = document.createElement(tag);
+      element.id = id;
+      if (tag === 'ul' || tag === 'ol') {
+        for (const line of text.split('\n').filter(line => line.trim())) {
+          const item = document.createElement('li');
+          item.textContent = line.trim();
+          element.append(item);
+        }
+      } else if (tag === 'details') {
+        const summary = document.createElement('summary');
+        summary.textContent = title;
+        const content = document.createElement('p');
+        content.textContent = text;
+        content.style.whiteSpace = 'pre-wrap';
+        element.append(summary,content);
+      } else if (text && tag !== 'img' && tag !== 'hr') element.textContent = text;
+      for (const [key,value] of Object.entries(attributes)) element.setAttribute(key,value);
+      const wrapper = position === 'inside' && ['ul','ol'].includes(target.localName) && tag !== 'li' ? document.createElement('li') : element;
+      if (wrapper !== element) wrapper.append(element);
+      if (patch.route !== undefined) undoRoute.push(() => wrapper.remove());
+      if (position === 'inside' || position === 'end') target.append(wrapper);
+      else (target.closest('visual-editor-item') || target)[position](wrapper);
+    }
+    const backgrounds = new Map();
+    for (const patch of patches) {
+      if (patch.route !== undefined && patch.route !== route) continue;
+      if (patch.duplicate) {
+        const {id,anchor,tag} = patch.duplicate;
+        const original = document.querySelector(anchor);
+        if (!document.getElementById(id) && original?.localName === tag)
+          placeCopy(original.cloneNode(true),id,original,'after',patch.route !== undefined);
+      }
+      if (patch.paste) {
+        const {items,anchor,position} = patch.paste;
+        const target = position === 'end' ? document.body : document.querySelector(anchor);
+        if (target) {
+          for (const item of position === 'after' ? [...items].reverse() : items) {
+            if (document.getElementById(item.id)) continue;
+            const template = document.createElement('template');
+            template.innerHTML = item.html;
+            const copy = template.content.firstElementChild;
+            if (copy?.localName === item.tag) placeCopy(copy,item.id,target,position,patch.route !== undefined);
+          }
+        }
+        continue;
+      }
+      const node = document.querySelector(patch.selector);
+      if (!node || node.localName !== patch.tag) continue;
+      if ('background' in patch) backgrounds.set(node, patch.background);
+      if (patch.deleted) {
+        const target = node.parentElement?.localName === 'visual-editor-item' ? node.parentElement : node;
+        setStyle(target,'display','none',patch.route !== undefined);
+        continue;
+      }
+      if (patch.text !== undefined && [...node.children].every(child => child.localName === 'br')) {
+        const text = [...node.childNodes].map(child => child.nodeName === 'BR' ? '\n' : child.textContent).join('');
+        if (text !== patch.text && (text === patch.original || text.trim() === patch.original)) {
+          if (patch.route !== undefined) {
+            const before = [...node.childNodes];
+            remember(node,'text',() => {
+              const current = [...node.childNodes].map(child => child.nodeName === 'BR' ? '\n' : child.textContent).join('');
+              if (current === patch.text) node.replaceChildren(...before);
+            });
+          }
+          node.replaceChildren(...patch.text.split('\n').flatMap((line,index) => index ? [document.createElement('br'), line] : [line]));
+        }
+      }
+      for (const [name, value] of Object.entries(patch.attributes || {})) {
+        const before = node.getAttribute(name);
+        if (before === value) continue;
+        if (patch.route !== undefined) remember(node,'attribute:'+name,() => {
+          if (node.getAttribute(name) !== value) return;
+          if (before === null) node.removeAttribute(name);
+          else node.setAttribute(name,before);
+        });
+        node.setAttribute(name, value);
+      }
+      for (const [name, value] of Object.entries(patch.style || {})) {
+        setStyle(node,name,value,patch.route !== undefined);
+      }
+    }
+    for (const patch of patches) {
+      if (!patch.move || (patch.route !== undefined && patch.route !== route)) continue;
+      const move = patch.move;
+      const stable = '[data-ghe-key="' + move.key + '"]';
+      const original = originalNodes.get(patch.selector);
+      const node = document.querySelector(stable) || (original?.isConnected ? original : document.querySelector(patch.selector));
+      if (node && placedMoves.get(node) === move) continue;
+      const oldTarget=originalNodes.get(move.anchorOriginal || move.anchor);
+      const target = oldTarget?.isConnected ? oldTarget : document.querySelector(move.anchor);
+      if (!node || node.localName !== patch.tag || !target || node === target || node.contains(target)) continue;
+      const moving = node.parentElement?.localName === 'visual-editor-item' ? node.parentElement : node;
+      const targetNode = target.parentElement?.localName === 'visual-editor-item' && move.position !== 'inside' ? target.parentElement : target;
+      if (patch.route !== undefined) {
+        const parent = moving.parentNode, next = moving.nextSibling;
+        remember(node,'move:'+move.key,() => {
+          if (parent?.isConnected && moving.parentNode) parent.insertBefore(moving,next?.parentNode === parent ? next : null);
+        });
+      }
+      placedMoves.set(node,move);
+      const oldKey = node.getAttribute('data-ghe-key');
+      if (patch.route !== undefined) remember(node,'move-key',() => {
+        if (oldKey === null) node.removeAttribute('data-ghe-key'); else node.setAttribute('data-ghe-key',oldKey);
+      });
+      node.setAttribute('data-ghe-key',move.key);
+      if (oldKey !== move.key) requestAnimationFrame(apply);
+      if (move.position === 'inside') { if (moving.parentNode !== targetNode || moving.nextSibling) targetNode.append(moving); }
+      else if (move.position === 'before') { if (moving.nextSibling !== targetNode) targetNode.before(moving); }
+      else if (move.position === 'after') { if (targetNode.nextSibling !== moving) targetNode.after(moving); }
+      const computed = typeof getComputedStyle === 'function' ? getComputedStyle(node) : null;
+      if (['absolute','fixed'].includes(computed?.position)) setStyle(node,'position','static',patch.route !== undefined);
+      if (computed?.order && computed.order !== '0') setStyle(node,'order','0',patch.route !== undefined);
+      if (computed?.gridArea && computed.gridArea !== 'auto' && computed.gridArea !== 'auto / auto / auto / auto') setStyle(node,'grid-area','auto',patch.route !== undefined);
+      for (const key of ['transform','translate','position','top','right','bottom','left']) {
+        if (key === 'position' && !['absolute','fixed'].includes(node.style.getPropertyValue(key))) continue;
+        if (node.style.getPropertyValue(key)) setStyle(node,key,key === 'position' ? 'static' : key === 'transform' || key === 'translate' ? 'none' : 'auto',patch.route !== undefined);
+      }
+    }
+    for (const node of backgroundNodes.keys()) {
+      if (backgrounds.has(node)) continue;
+      paintBoxBackground(node, null);
+      backgroundNodes.delete(node);
+    }
+    for (const [node, settings] of backgrounds) {
+      if (backgroundNodes.has(node) && backgroundNodes.get(node) === settings) continue;
+      const url = settings?.path ? new URL('../'.repeat(depth) + settings.path, location.href).href : '';
+      paintBoxBackground(node, settings, url);
+      backgroundNodes.set(node, settings);
+    }
+  };
+  let queued = false;
+  new MutationObserver(() => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; apply(); });
+  }).observe(document.documentElement, {childList: true, subtree: true, characterData: true});
+  window.addEventListener('hashchange', apply);
+  window.addEventListener('popstate', apply);
+  apply();
+})();</script></head>
 <body>
 <main>
   <header>
@@ -188,13 +479,13 @@
 <div class="links-help-head"><h2 id="links-help-title">Connect / Get Help</h2><button aria-label="Close Help" id="links-help-close" type="button">×</button></div>
 <p>Ask a question, request prayer or get in touch about the End Time Bible Studies websites. Your email address, country and postcode are required. Your name and phone number are optional.</p>
 <form id="links-help-form" method="post" target="links-help-response">
-<input id="links-help-nonce" name="nonce" type="hidden"/>
-<input id="links-help-started" name="startedAt" type="hidden"/>
-<input name="study" type="hidden" value="Links"/>
-<div aria-hidden="true" class="links-help-hp"><label>Website<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
-<label>Email address<input autocomplete="email" maxlength="250" name="email" placeholder="your@email.com" required="" type="email"/></label>
-<label>Name (optional)<input autocomplete="name" maxlength="150" name="name" placeholder="Your name"/></label>
-<label>Phone (optional)<input autocomplete="tel" maxlength="100" name="phone" placeholder="Phone number" type="tel"/></label>
+<input id="links-help-nonce" name="nonce" type="hidden">
+<input id="links-help-started" name="startedAt" type="hidden">
+<input name="study" type="hidden" value="Links">
+<div aria-hidden="true" class="links-help-hp"><label>Website<input autocomplete="off" name="website" tabindex="-1" type="text"></label></div>
+<label>Email address<input autocomplete="email" maxlength="250" name="email" placeholder="your@email.com" required="" type="email"></label>
+<label>Name (optional)<input autocomplete="name" maxlength="150" name="name" placeholder="Your name"></label>
+<label>Phone (optional)<input autocomplete="tel" maxlength="100" name="phone" placeholder="Phone number" type="tel"></label>
 <label>Country (required)<select autocomplete="country" id="links-help-country" name="country" required=""><option value="">Select a country</option><option value="AF">Afghanistan</option>
 <option value="AL">Albania</option>
 <option value="DZ">Algeria</option>
@@ -444,7 +735,7 @@
 <option value="ZM">Zambia</option>
 <option value="ZW">Zimbabwe</option>
 <option value="AX">Åland Islands</option></select></label>
-<label>Postcode (required)<input autocomplete="postal-code" maxlength="50" name="postcode" pattern=".*\S.*" required=""/></label>
+<label>Postcode (required)<input autocomplete="postal-code" maxlength="50" name="postcode" pattern=".*\S.*" required=""></label>
 <label>How can we help?<select name="helpType"><option value="General question">General question</option><option value="Prayer request">Prayer request</option><option value="Bible study help">Bible study help</option><option value="Want to talk">I would like someone to contact me</option></select></label>
 <label>Message<textarea maxlength="5000" name="message" placeholder="Tell us whatever you would like us to know." required="" rows="5"></textarea></label>
 <div class="links-help-actions"><button type="submit">Send message</button><button id="links-help-cancel" type="button">Cancel</button></div>
@@ -529,5 +820,6 @@
   });
 })();
 </script>
-</body>
-</html>
+
+
+</body></html>
