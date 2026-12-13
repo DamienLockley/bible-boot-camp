@@ -758,12 +758,13 @@ body:has(#tg-library[open]){overflow:hidden}
     const reference=/\d\s*:\s*\d/.test(raw);
     const tokens=[...new Set(q.split(' ').filter(w=>!stop.has(w)))].slice(0,16);
     const route=q.length<220 && routes.find(([re])=>re.test(q));
-    const guide=guideTopics.find(([test])=>test.test(q));
+    const moralDilemma=!reference && (/\b(?:lie|lies|lying|lied|deception|dishonesty|false witness|magsinungaling|pagsisinungaling|kasinungalingan|sinungaling)\b/.test(q) && /\b(?:life|lives|survival|protect|save|saving|death|danger|buhay|iligtas|ligtas|kamatayan|panganib)\b/.test(q) || /\b(?:rahab|ethical hierarchicalism|ethical hierarchalism|moral dilemmas?|corrie ten boom)\b/.test(q));
+    const guide=moralDilemma?null:guideTopics.find(([test])=>test.test(q));
     const intent=guide?[guide[2]]:route?(topics[route[1].split(' ')[0]]||'').split(' '):[];
     const unrelated=/\b(keys?|wallet|phone|car|password|susi|pitaka|cellphone)\b/.test(q)&&!/\b(god|jesus|faith|diyos|hesus)\b/.test(q);
     const broad=new Set(['god','jesus','christ','diyos','hesus','cristo','lord','panginoon','bible','bibliya','hindi']);
     const terms=[...new Set([...tokens,...intent])].map(w=>{
-      const variants=new Set(concepts.get(w)||[]);
+      const variants=new Set(moralDilemma && /^(save|saving|saved|saves|iligtas|ligtas|maligtas)$/.test(w)?[]:concepts.get(w)||[]);
       if(w.length>=3 && !vocabulary.has(w) && !/^\d+$/.test(w)){
         for(const v of vocabulary){
           if(v.startsWith(w) || (w.length>=5&&v.length>=5&&typo(w,v)))variants.add(v);
@@ -808,6 +809,7 @@ body:has(#tg-library[open]){overflow:hidden}
       if(all)score+=30;
       if(guide?.[1]==='sabbath' && d.topic==='sabbath' && /\b(sabbath|sabado)\b/.test(d.clean) && /\b(day|araw)\b/.test(d.clean))score+=14;
       if(d.clean===phrase)score+=100;
+      if(moralDilemma && /\b(?:rahab|moral dilemmas?|ethical hierarchalism|ethical hierarchicalism|principled obedience|corrie ten boom|pagsisinungaling|kasinungalingan)\b/.test(d.clean))score+=60;
       if(d.heading)score+=6;
       if(d.text.includes('?'))score+=2;
       rows.push({...d,score,exact,marks:exact&&d.text.toLowerCase().includes(raw.trim().toLowerCase())?[raw.trim()]:marks});
