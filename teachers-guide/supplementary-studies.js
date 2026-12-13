@@ -4,10 +4,13 @@
     const header=document.querySelector('.head-actions');
     if(!header || document.getElementById('tg-supplement-button')) return;
     const tl=/(?:^|\/)tl(?:\/|$)/.test(location.pathname);
-    const label=tl?'Mga Karagdagang Pag-aaral':'Supplementary Studies';
+    let activeCollection="supplementary";
+    let label=tl?'Mga Karagdagang Pag-aaral':'Supplementary Studies';
     const button=document.createElement('button');
     button.id='tg-supplement-button'; button.type='button'; button.textContent=label; button.className='nav-link'; button.style.gridColumn='1/-1'; button.style.gridRow='3';
     header.prepend(button);
+    button.hidden=true;
+    button.style.display="none";
     // Only suppress the known unfinished template when its replacement is present.
     const source=window.TG_SUPPLEMENTARY||[];
     const full=source.find(s=>/^righteousness by faith$/i.test(s.title.trim())&&s.sections.length>2);
@@ -39,6 +42,33 @@ body:has(#tg-library[open]){overflow:hidden}
 #tg-library .tg-card{display:flex;align-items:center;gap:12px;text-align:left;line-height:1.32;min-height:62px;font-size:15px;font-weight:650;padding:10px 14px;background:white;color:#173b56;border:1px solid #d7e4ec;border-radius:11px;box-shadow:0 2px 3px #16395606;white-space:normal;overflow-wrap:anywhere}
 #tg-library .tg-card:hover,#tg-library .tg-card:focus-visible{background:#f1fcfa;border-color:#318a88}
 #tg-library .tg-num{flex:none;font-variant-numeric:tabular-nums;display:grid;place-items:center;width:33px;height:33px;font-size:13px;background:#e3f4f1;color:#116864;border-radius:9px}
+#tg-library .tg-related-list{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;margin-top:16px}
+#tg-library .tg-related-list .tg-card{width:100%;min-height:52px}
+#tg-library .tg-topics{padding:0 16px 16px}
+#tg-library .tg-topics[hidden]{display:none!important}
+#tg-library .tg-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#tg-library .tg-topic{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;white-space:normal;color:#173b56;background:white;border:1px solid #d7e4ec;border-left:5px solid var(--topic-accent);border-radius:13px;padding:22px;min-height:132px;box-shadow:0 3px 12px #1639560a}
+#tg-library .tg-topic strong{font-size:18px;line-height:1.3}
+#tg-library .tg-topic span{font-size:14px;font-weight:400;color:#526d7d}
+#tg-library .tg-topic small{font-size:12px;color:#526d7d;margin-top:auto}
+#tg-library .tg-topic:hover,#tg-library .tg-topic:focus-visible{background:#f1fcfa}
+#tg-library .tg-topic-all{display:block;width:100%;margin-top:14px;padding:14px;border:1px solid #c9dce6;border-radius:10px;background:white;color:#173b56;font-weight:650}
+#tg-library .tg-topic-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:#173b56}
+#tg-library .tg-topic-back{padding:9px 12px;border:1px solid #c9dce6;border-radius:8px;background:white;color:#173b56}
+@media(max-width:700px){#tg-library .tg-topic-grid{grid-template-columns:1fr}#tg-library .tg-topic{min-height:100px;padding:16px}}
+#tg-library .tg-quick{max-width:960px;margin:auto;padding:22px 24px 30px}
+#tg-library .tg-quick h2{color:#12635c}
+#tg-library .tg-quick-note{color:#526d7d;margin:10px 0 18px}
+#tg-library .tg-quick-list{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:16px 0}
+#tg-library .tg-quick-list .tg-card{width:100%;min-height:56px}
+#tg-library .tg-quick-answer{background:white;border:1px solid #d7e4ec;border-radius:12px;padding:18px;margin:16px 0;font-size:17px;line-height:1.65;overflow-wrap:anywhere}
+#tg-library .tg-quick-controls button,#tg-library .tg-quick-full{background:white;border:1px solid #a9c5ce;border-radius:10px;color:#175977;padding:14px;font-weight:650}
+#tg-library .tg-quick-full{width:100%;margin-top:14px}
+#tg-library .tg-quick-related summary{cursor:pointer;padding:12px;font-weight:650}
+#tg-library .tg-quick-related .tg-card{margin-top:8px}
+@media(max-width:700px){#tg-library .tg-quick{padding:16px 12px 24px}#tg-library .tg-quick-answer{padding:14px;font-size:16px}}
+#tg-library .tg-result-body{display:grid;gap:5px;min-width:0}
+#tg-library .tg-result-excerpt{font-size:12px;font-weight:400;color:#526d7d;line-height:1.45}
 #tg-library .tg-card svg{flex:none;color:#53829a;margin-left:auto}
 #tg-library .tg-actions{display:flex;flex-wrap:wrap;gap:8px;padding:14px 22px 0}
 #tg-library .tg-actions button{font-size:14px;padding:8px 12px}
@@ -90,6 +120,7 @@ body:has(#tg-library[open]){overflow:hidden}
       });
     }
     function displayTitle(title){
+      title=title.replace(/^G\d{2}\s*[:.\-–—]?\s*/i,'');
       if(title!==title.toUpperCase())return title;
       return title.toLowerCase().replace(/\b[a-z]+\b/g,(word,i,s)=>{
         if(i&&!/[—:–]\s*$/.test(s.slice(0,i))&&/^(a|an|and|as|at|by|for|from|in|of|on|or|the|to|with|ang|ng|sa|na|mga|ay|ni|at)$/.test(word))return word;
@@ -114,38 +145,193 @@ body:has(#tg-library[open]){overflow:hidden}
       close.title=tl?'Isara':'Close';close.setAttribute('aria-label',close.title);
       close.innerHTML=icon('M6 6l12 12M18 6 6 18');
     }
+    let streetCategory=null;
+    const streetTopics=[
+      {en:'The Gospel & Salvation',fil:'Ang Ebanghelyo at Kaligtasan',desc:'Grace, righteousness, repentance and assurance',descFil:'Biyaya, katuwiran, pagsisisi at katiyakan',ids:[1,2,3,4,10],color:'#168575'},
+      {en:'God’s Law & the Sabbath',fil:'Ang Kautusan ng Diyos at ang Sabbath',desc:'Obedience, commandments and the new covenant',descFil:'Pagsunod, mga utos at ang bagong tipan',ids:[5,6,7],color:'#387baa'},
+      {en:'The Holy Spirit & Christian Living',fil:'Ang Banal na Espiritu at Pamumuhay Cristiano',desc:'Spiritual growth, freedom, health and stewardship',descFil:'Espirituwal na paglago, kalayaan, kalusugan at pangangasiwa',ids:[8,9,11,19],color:'#ac7934'},
+      {en:'Christ & the Sanctuary',fil:'Si Cristo at ang Santuwaryo',desc:'The cross, heavenly ministry and judgment',descFil:'Ang krus, makalangit na ministeryo at paghuhukom',ids:[12,13,14,15,16],color:'#8465a8'},
+      {en:'Prophecy & the Last Days',fil:'Propesiya at ang mga Huling Araw',desc:'The Great Controversy, death and Christ’s return',descFil:'Ang dakilang tunggalian, kamatayan at pagbabalik ni Cristo',ids:[17,18,20,21,22],color:'#527e9c'},
+      {en:'Atheism, Evidence & Difficult Questions',fil:'Ateismo, Katibayan at Mahihirap na Tanong',desc:'Creation, science, suffering and scepticism',descFil:'Paglikha, agham, pagdurusa at pag-aalinlangan',ids:[23,24,25,26,27,28,29],color:'#a46752'}
+    ];
+    function streetNumber(s){return Number((s.id||s.title).match(/^G(\d{2})\b/i)?.[1]);}
     function menu(value='',selected=null,scroll=0){
-      reset(label);
+      reset(label,activeCollection==='street'&&streetCategory!==null?()=>{streetCategory=null;menu();}:null);
       const tools=el('div','tg-tools',dialog),filter=el('div','tg-filter',tools);
       filter.innerHTML=icon('M16 16l5 5M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 1 0 15 0');
       const input=el('input','',filter);input.type='search';input.value=value;
-      input.placeholder=tl?'Salain ang mga pamagat':'Filter study titles';
+      input.placeholder=tl?'Magtanong o maghanap ng paksa o talata…':'Ask a question or search a topic or verse…';
       input.setAttribute('aria-label',input.placeholder);
       const count=el('span','tg-count',tools);count.setAttribute('role','status');
+      const categories=el('div','tg-topics',dialog);
       const list=el('div','tg-list',dialog);
       const normal=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
       function draw(){
-        const words=normal(input.value).split(' ');
         list.replaceChildren();let n=0;
-        studies.forEach((study,i)=>{
-          if(!words.every(w=>normal(study.title).includes(w)))return;
+        const visible=studies.filter(s=>(s.collection||"supplementary")===activeCollection);
+        const query=input.value.trim();
+        const hits=query&&window.tgRankCollection?window.tgRankCollection(query,activeCollection):[];
+        categories.replaceChildren();
+        categories.hidden=true;
+        if(activeCollection==='street'&&!query){
+          categories.hidden=false;
+          if(streetCategory===null){
+            const grid=el('div','tg-topic-grid',categories);
+            streetTopics.forEach((topic,index)=>{
+              const b=makeButton('',()=>{streetCategory=index;menu();},grid);
+              b.className='tg-topic';b.style.setProperty('--topic-accent',topic.color);
+              el('strong','',b,tl?topic.fil:topic.en);
+              el('span','',b,tl?topic.descFil:topic.desc);
+              el('small','',b,visible.filter(s=>topic.ids.includes(streetNumber(s))).length+' '+(tl?'pag-aaral':'studies'));
+            });
+            const all=makeButton((tl?'Tingnan ang lahat ng ':'View all ')+visible.length+(tl?' pag-aaral':' studies'),()=>{streetCategory='all';menu();},categories);
+            all.className='tg-topic-all';
+            count.textContent=visible.length+' '+(tl?'pag-aaral':'studies');
+            return;
+          }
+          const bar=el('div','tg-topic-bar',categories);
+          const back=makeButton(tl?'← Lahat ng paksa':'← All topics',()=>{streetCategory=null;menu();},bar);
+          back.className='tg-topic-back';
+          el('strong','',bar,streetCategory==='all'?(tl?'Lahat ng pag-aaral':'All studies'):(tl?streetTopics[streetCategory].fil:streetTopics[streetCategory].en));
+        }
+        const filtered=activeCollection==='street'&&typeof streetCategory==='number'?visible.filter(s=>streetTopics[streetCategory].ids.includes(streetNumber(s))):visible;
+        const entries=query?hits.map(hit=>({study:studies[hit.supp],hit})):filtered.map(study=>({study}));
+        entries.forEach(({study,hit})=>{
+          if(!study||!visible.includes(study))return;
+          const i=visible.indexOf(study);
           n++;
-          const b=makeButton('',()=>openStudy(study,input.value,dialog.scrollTop),list);
+          const b=makeButton('',()=>{
+            const searchValue=input.value, y=dialog.scrollTop;
+            const q=(study.question_targets||[]).findIndex(t=>hit&&t.section===hit.section&&t.line===hit.line);
+            if(study.collection==='street'&&q>=0){questionView(study,searchValue,y,null,q);return;}
+            const showFull=!!(hit&&hit.section>=0&&!editorialSection(study.sections[hit.section]));
+            openStudy(study,searchValue,y,null,showFull);
+            if(showFull){
+              dialog.querySelector('nav').children[hit.section]?.click();
+              const target=dialog.querySelector('.tg-read section')?.querySelectorAll(':scope > p')[hit.line];
+              if(target){target.classList.add('search-target');target.scrollIntoView({block:'center'});}
+            }
+          },list);
           b.className='tg-card';
           el('span','tg-num',b,String(i+1).padStart(2,'0'));
-          el('span','',b,displayTitle(study.title));
+          const body=el('span','tg-result-body',b);
+          el('span','',body,displayTitle(study.title));
+          if(hit&&hit.text&&normal(hit.text)!==normal(study.title))el('small','tg-result-excerpt',body,hit.text.slice(0,230)+(hit.text.length>230?'…':''));
           b.insertAdjacentHTML('beforeend',icon('M9 6l6 6-6 6',17));
           if(study===selected)b.focus({preventScroll:true});
         });
-        count.textContent=(n===studies.length?n:n+' / '+studies.length)+' '+(tl?'pag-aaral':studies.length===1?'study':'studies');
+        count.textContent=(n===visible.length?n:n+' / '+visible.length)+' '+(tl?'pag-aaral':studies.length===1?'study':'studies');
         if(!n)el('p','tg-empty',list,tl?'Walang nahanap na pag-aaral.':'No studies found.');
       }
       input.oninput=draw;
       input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)list.querySelector('button')?.click();};
       draw();dialog.scrollTop=scroll;
     }
-    function openStudy(study,value='',scroll=0){
-      reset(displayTitle(study.title),()=>menu(value,study,scroll));
+    const editorialSection=section=>/^(search questions and related terms|mga tanong sa paghahanap at kaugnay na mga salita)$/i.test(section.title.trim());
+    // Keep the original answer in study data and remove only the repeated
+    // opening question in the quick reader. Teacher guidance remains intact.
+    function quickAnswerText(question,answer){
+      const normalize=t=>t.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+      const heading=normalize(question);
+      if(!heading)return answer;
+      // Indexed questions may contain several question sentences.
+      for(const match of answer.matchAll(/\?/g)){
+        const end=match.index+1;
+        const prefix=answer.slice(0,end);
+        if(normalize(prefix)===heading){
+          const body=answer.slice(end).replace(/^[\s:–—-]+/,'');
+          return body||answer;
+        }
+        if(normalize(prefix).length>heading.length+20)break;
+      }
+      // Some translated indexed questions differ from the corresponding
+      // opening question. Only suppress a leading question when the heading
+      // and the mapped question have substantial shared vocabulary.
+      const first=answer.match(/^([^?]{1,240}\?)\s+/u);
+      if(first&&!/[.!]\s/u.test(first[1])){
+        const words=new Set(normalize(first[1]).split(' '));
+        const query=new Set(heading.split(' '));
+        const overlap=[...query].filter(w=>words.has(w)).length;
+        if(query.size>=4&&overlap/Math.max(query.size,words.size)>=0.65){
+          const body=answer.slice(first[0].length).trim();
+          if(body)return body;
+        }
+      }
+      return answer;
+    }
+    function questionView(study,value,scroll,returnTo,selected=null){
+      const back=returnTo||(()=>menu(value,study,scroll));
+      const questions=study.questions||[];
+      const targets=study.question_targets||[];
+      const valid=i=>targets[i]&&typeof study.sections[targets[i].section]?.paragraphs[targets[i].line]==='string';
+      const showQuestions=()=>questionView(study,value,scroll,returnTo);
+      reset(displayTitle(study.title),selected===null?back:showQuestions);
+      const main=el('div','tg-quick',dialog);
+      if(selected===null){
+        heading(tl?'Ano ang tanong ng iyong kausap?':'What is the person asking?',main);
+        el('p','tg-quick-note',main,tl?'Pumili ng tanong upang makita ang sagot at mga talata.':'Choose a question to open its biblical answer and references.');
+        const list=el('div','tg-quick-list',main);
+        questions.forEach((question,i)=>{
+          if(!valid(i))return;
+          const b=makeButton('',()=>questionView(study,value,scroll,returnTo,i),list);
+          b.className='tg-card';el('span','',b,question);
+          b.insertAdjacentHTML('beforeend',icon('M9 6l6 6-6 6',17));
+        });
+      }else{
+        heading(questions[selected],main);
+        const target=targets[selected];
+        const answer=study.sections[target.section].paragraphs[target.line];
+        const card=el('section','tg-quick-answer',main);
+        paragraphs([quickAnswerText(questions[selected],answer)],card);
+        const other=el('div','tg-quick-controls',main);
+        makeButton(tl?'Iba pang tanong':'Other questions',showQuestions,other);
+        const pair=study.public_handout?.answers?.[selected];
+        if(pair)makeButton(tl?'Ibahagi ang sagot':'Share this answer',async()=>{
+          const text=pair.question+'\n\n'+pair.answer+'\n\n'+study.public_handout.url;
+          try{
+            if(navigator.share){await navigator.share({title:pair.question,text});return;}
+            if(navigator.clipboard){await navigator.clipboard.writeText(text);return;}
+          }catch(e){if(e.name==='AbortError')return;}
+          window.prompt(tl?'Kopyahin ang sagot':'Copy answer',text);
+        },other);
+      }
+      const related=study.sections.find(s=>/related studies|kaugnay.*pag-aaral/i.test(s.title));
+      if(related){
+        const links=el('div','tg-quick-list',main);
+        const details=el('details','tg-quick-related',links);
+        el('summary','',details,tl?'Mga kaugnay na pag-aaral':'Related studies');
+        const ids=[...new Set(related.paragraphs.flatMap(t=>t.match(/\bG\d{2}\b/gi)||[]).map(t=>t.toUpperCase()))];
+        for(const id of ids){
+          const item=studies.find(s=>s.collection==='street'&&(s.id||s.title.split(/\s+/)[0]).toUpperCase()===id);
+          if(!item)continue;
+          const b=makeButton(displayTitle(item.title),()=>openStudy(item,'',0,()=>questionView(study,value,scroll,returnTo,selected)),details);
+          b.className='tg-card';
+        }
+      }
+      const full=makeButton(tl?'Basahin ang buong pag-aaral / PDF':'Read complete study / PDF',()=>openStudy(study,value,scroll,()=>questionView(study,value,scroll,returnTo,selected),true),main);
+      full.className='tg-quick-full';
+      if(study.pdf&&study.pdf.startsWith('study-pdfs/Supplement_public_')){
+        const share=makeButton(tl?'Ibahagi ang buong pag-aaral (PDF)':'Share full study (PDF)',async()=>{
+          const url=new URL(study.pdf,document.baseURI).href;
+          try{
+            if(navigator.share&&navigator.canShare){
+              const res=await fetch(url);
+              if(!res.ok)throw Error();
+              const file=new File([await res.blob()],displayTitle(study.title)+'.pdf',{type:'application/pdf'});
+              if(navigator.canShare({files:[file]})){await navigator.share({files:[file]});return;}
+            }
+            if(navigator.share&&location.protocol!=='file:'){await navigator.share({title:displayTitle(study.title),url});return;}
+          }catch(e){if(e.name==='AbortError')return;}
+          window.open(url,'_blank','noopener');
+        },main);
+        share.className='tg-quick-full';
+      }
+    }
+    function openStudy(study,value='',scroll=0,returnTo=null,full=false){
+      if(study.collection==='street'&&!full&&(study.questions||[]).length){
+        questionView(study,value,scroll,returnTo);return;
+      }
+      reset(displayTitle(study.title),returnTo||(()=>menu(value,study,scroll)));
       const actions=el('div','tg-actions',dialog);
       if(study.pdf){
         const url=new URL(study.pdf, document.baseURI).href;
@@ -186,23 +372,49 @@ body:has(#tg-library[open]){overflow:hidden}
           if(i===j)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
         });
         pick.selectedIndex=i;
-        content.replaceChildren();heading(section.title,content);paragraphs(section.paragraphs,content);
+        content.replaceChildren();heading(section.title,content);
+        if(study.collection==='street' && /related studies|kaugnay.*pag-aaral/i.test(section.title)){
+          const ids=[...new Set(section.paragraphs.flatMap(t=>t.match(/\bG\d{2}\b/gi)||[]).map(t=>t.toUpperCase()))];
+          const links=el('div','tg-related-list',content);
+          for(const id of ids){
+            const related=studies.find(s=>s.collection==='street' && (s.id||s.title.split(/\s+/)[0]).toUpperCase()===id);
+            if(!related)continue;
+            const b=makeButton('',()=>openStudy(related,'',0,()=>{openStudy(study,value,scroll,returnTo,true);dialog.querySelector('nav')?.children[i]?.click();}),links);
+            b.className='tg-card';
+            el('span','',b,displayTitle(related.title.replace(/^G\d{2}\s*[:.\-–—]?\s*/i,'')));
+            b.insertAdjacentHTML('beforeend',icon('M9 6l6 6-6 6',17));
+          }
+          if(!links.children.length){
+            el('p','',content,tl?'Walang makaugnay na pag-aaral.':'No related studies available.');
+          }
+        }else paragraphs(section.paragraphs,content);
       }
       study.sections.forEach((section,i)=>{
-        makeButton(section.title,()=>{choose(i);dialog.scrollTop=0;},nav);
-        el('option','',pick,section.title);
+        const b=makeButton(section.title,()=>{choose(i);dialog.scrollTop=0;},nav);
+        const option=el('option','',pick,section.title);
+        if(study.collection==='street'&&editorialSection(section)){b.hidden=true;b.style.display='none';option.hidden=true;option.disabled=true;}
       });
       pick.onchange=()=>choose(pick.selectedIndex);
-      choose(0);
+      choose(Math.max(0,study.sections.findIndex(s=>study.collection!=='street'||!editorialSection(s))));
       if(dialog.open)dialog.querySelector('.tg-head button').focus({preventScroll:true});
     }
     window.tgOpenSupplement=hit=>{
-      openStudy(window.TG_SUPPLEMENTARY[hit.supp]);
-      dialog.showModal();
+      const item=window.TG_SUPPLEMENTARY[hit.supp];
+      selectCollection(item.collection||"supplementary");
+      const questionIndex=(item.question_targets||[]).findIndex(t=>t.section===hit.section&&t.line===hit.line);
+      if(item.collection==='street'&&questionIndex>=0){
+        questionView(item,'',0,null,questionIndex);
+        if(!dialog.open)dialog.showModal();
+        return;
+      }
+      openStudy(item,'',0,null,hit.section>=0);
+      if(!dialog.open)dialog.showModal();
       dialog.scrollTop=0;
       let root=dialog;
       if(hit.section>=0){
-        dialog.querySelector('nav').children[hit.section].click();
+        const nav=dialog.querySelector('nav');
+        if(!nav||editorialSection(item.sections[hit.section]))return;
+        nav.children[hit.section]?.click();
         root=dialog.querySelector('section');
       }
       const target=hit.line<0?root.querySelector('h2'):root.querySelectorAll(':scope > p')[hit.line];
@@ -211,7 +423,67 @@ body:has(#tg-library[open]){overflow:hidden}
         requestAnimationFrame(()=>target.scrollIntoView({block:'center'}));
       }
     };
-    button.addEventListener('click',()=>{menu();dialog.showModal();});
+    function selectCollection(kind){
+      activeCollection=kind;
+      streetCategory=null;
+      label=kind==='street'?(tl?'Pagpapatotoo sa Lansangan':'Street Witnessing'):(tl?'Mga Karagdagang Pag-aaral':'Supplementary Studies');
+    }
+    const home=document.createElement('section');
+    home.id='tg-home';home.className='panel';
+    const homeTitle=el('h1','heading',home,tl?'Gabay ng Guro':'Teachers’ Guide');
+    el('p','intro',home,tl?'Pumili ng koleksiyon o maghanap ng tanong sa Biblia.':'Choose a collection or search for a Bible question.');
+    const cards=el('div','tg-home-cards',home);
+    const library=document.getElementById('library');
+    library.before(home);
+    const originalLibrary=showLibrary;
+    let doctrinal=false;
+    function homeView(){
+      doctrinal=false;
+      originalLibrary();
+      library.classList.add('hidden');
+      home.classList.remove('hidden');
+    }
+    showLibrary=function(){if(doctrinal){originalLibrary();home.classList.add('hidden');}else homeView();};
+    // Original study reader is global; its internal navigation remains unchanged.
+    const originalGlobalOpen=window.openStudy;
+    if(typeof originalGlobalOpen==='function')window.openStudy=function(...args){home.classList.add('hidden');return originalGlobalOpen(...args);};
+    const collections=[
+      ['doctrinal',tl?'Doktrinal':'Doctrinal',tl?'28 pangunahing pag-aaral':'28 foundational Bible studies'],
+      ['supplementary',tl?'Karagdagang Pag-aaral':'Supplementary',tl?'Mas malalim na pag-aaral':'Explore Scripture in greater depth'],
+      ['street',tl?'Pagpapatotoo sa Lansangan':'Street Witnessing',tl?'Mga tanong at hamon tungkol sa Ebanghelyo':'Gospel questions and challenges']
+    ];
+    collections.forEach(([kind,title,desc])=>{
+      const card=makeButton('',()=>{
+        if(kind==='doctrinal'){doctrinal=true;home.classList.add('hidden');originalLibrary();return;}
+        selectCollection(kind);menu();dialog.showModal();
+      },cards);
+      el('strong','',card,title);el('span','',card,desc);
+    });
+    const homeButton=document.getElementById('home');
+    if(homeButton)homeButton.onclick=()=>{closeSearch();homeView();};
+    const back=makeButton(tl?'Mga koleksiyon':'All collections',homeView,library.firstElementChild);
+    back.className='nav-link';
+    const styleHome=document.createElement('style');
+    styleHome.textContent=`
+      .tg-home-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+      .tg-home-cards button{white-space:normal;text-align:left;background:#fff;color:#173b56;border:1px solid #c9dce6;border-radius:16px;padding:26px;min-height:150px;box-shadow:0 5px 18px #1639560c}
+      .tg-home-cards button:hover,.tg-home-cards button:focus-visible{border-color:#218981;background:#f0faf8}
+      .tg-home-cards strong,.tg-home-cards span{display:block}.tg-home-cards strong{font-size:21px;margin-bottom:9px}.tg-home-cards span{font-size:15px;line-height:1.5}
+      @media(min-width:1000px){main,.top-inner{max-width:1540px!important;width:calc(100% - 64px)}#tg-library{width:min(94vw,1320px)}}
+      @media(max-width:700px){.tg-home-cards{grid-template-columns:1fr;gap:10px}.tg-home-cards button{min-height:90px;padding:18px}}
+      #tg-home.hidden{display:none!important}
+    `;
+    document.head.append(styleHome);
+    const syncHome=()=>{if(!document.getElementById('study').classList.contains('hidden'))home.classList.add('hidden');};
+    new MutationObserver(syncHome).observe(document.getElementById('study'),{attributes:true,attributeFilter:['class']});
+    const removeStart=()=>{for(const node of library.querySelectorAll('button,span,div'))if(node.children.length===0&&/^\s*(START HERE|MAGSIMULA DITO)\s*$/i.test(node.textContent))node.style.display='none';};
+    new MutationObserver(removeStart).observe(library,{childList:true,subtree:true});removeStart();
+    if(!library.classList.contains('hidden') && typeof studyData!=='undefined' && studyData && teachMap)homeView();
+    else home.classList.add('hidden');
+    button.addEventListener('click',()=>{selectCollection('supplementary');menu();dialog.showModal();});
+    const directId=new URLSearchParams(location.search).get('street');
+    const directStudy=studies.find(s=>s.collection==='street'&&s.id===directId);
+    if(directStudy){selectCollection('street');openStudy(directStudy);if(!dialog.open)dialog.showModal();}
     // Existing verse overlay is outside the dialog; temporarily close the
     // supplementary dialog so the site's original scripture reader can open.
     dialog.addEventListener('click',e=>{
@@ -236,11 +508,11 @@ body:has(#tg-library[open]){overflow:hidden}
 // Teacher's Guide question search v1. Runs locally in the existing guide shell.
 (function(){
   const input=document.getElementById('search'), panel=document.getElementById('search-results');
-  if(!input || !panel || typeof openMatch!=='function')return;
+  // Collection search is independent of the main search UI.
   const tl=/\/tl(?:\/|$)/.test(location.pathname);
   const label=(en,fil)=>tl?fil:en;
-  input.placeholder=label('Ask a question or search…','Magtanong o maghanap…');
-  input.setAttribute('aria-label',label('Search all studies by question, topic or verse','Maghanap sa lahat ng pag-aaral ayon sa tanong, paksa o talata'));
+  if(input)input.placeholder=label('Ask a question or search…','Magtanong o maghanap…');
+  if(input)input.setAttribute('aria-label',label('Search all studies by question, topic or verse','Maghanap sa lahat ng pag-aaral ayon sa tanong, paksa o talata'));
   // Bilingual concepts and question patterns adapted from Bible Answers.
   const cfg={
   "stop": "a an the i me my myself we us our you your he him his she her it its they them their who what which where when why how is am are was were be been being do does did can could should would will shall may might must have has had of to in on at for by from with as about and or if then that this these those really just still all any every some much many not no ba ang ng mga sa si ni kay ako ko akin aking ikaw ka mo iyong tayo natin kami namin sila nila siya niya kanyang ito iyon ano anong paano bakit saan kailan sino alin ay na at o para kung kapag kahit lamang lang din rin pa po nga naman lahat tunay talaga maaari puwede pwede dapat kailangan kong bang nang will after before happen happens happen hinahanap nangyayari nangyari",
@@ -288,6 +560,11 @@ body:has(#tg-library[open]){overflow:hidden}
     "mark tatak tanda",
     "father ama",
     "god diyos",
+    "exist exists existence real proof evidence creator creation design universe origin origins atheism atheist atheists sceptic skeptic scepticism skepticism umiiral pagiral paglikha manlilikha lumikha katibayan ebidensya ebidensiya patunay ateista ateismo sansinukob",
+    "evolution evolutionary evolve evolved darwin darwinism naturalism abiogenesis macroevolution microevolution ebolusyon evolusyon darwinismo",
+    "pentecost pentecostes outpouring pagbuhos",
+    "suffering suffer evil pain injustice pagdurusa kasamaan sakit kawalang katarungan",
+    "science scientific agham siyensya siyensiya reason reasoning katuwiran rason",
     "john juan",
     "romans roma",
     "matthew mateo",
@@ -430,7 +707,10 @@ body:has(#tg-library[open]){overflow:hidden}
     [/\b(health|diet|eat|food|pagkain|kalusugan)\b/,'health','health']
   ];
   let docs, vocabulary;
+  let indexedCore=false,indexedSupp=null;
   function index(){
+    indexedCore=typeof studyData!=='undefined'&&!!studyData&&typeof teachMap!=='undefined'&&!!teachMap;
+    indexedSupp=window.TG_SUPPLEMENTARY;
     docs=[];vocabulary=new Set();
     function add(meta,text,heading=false){
       const clean=norm(text);
@@ -439,15 +719,19 @@ body:has(#tg-library[open]){overflow:hidden}
       for(const w of words)vocabulary.add(w);
       docs.push({...meta,text,clean,words,heading});
     }
-    for(const s of teachMap.studies){
-      const topic=relatedResources.items.find(r=>r.teacher_study_id===s.id)?.gtk_source_id;
+    for(const s of indexedCore?teachMap.studies:[]){
+      const topic=(typeof relatedResources!=='undefined'?relatedResources?.items||[]:[]).find(r=>r.teacher_study_id===s.id)?.gtk_source_id;
       const meta={id:'m'+s.id,study:s.id,title:s.title,topic};
-      studyData[s.id].units.forEach((u,index)=>add({...meta,index},u.text,u.kind==='heading'));
+      (studyData[s.id]?.units||[]).forEach((u,index)=>add({...meta,index},u.text,u.kind==='heading'));
     }
     (window.TG_SUPPLEMENTARY||[]).forEach((s,supp)=>{
-      const meta={id:'s'+supp,supp,title:s.title,section:-1,line:-1};
+      const meta={id:'s'+supp,supp,title:s.collection==='street'?s.title.replace(/^G\d{2}\s*[:.\-–—]?\s*/i,''):s.title,collection:s.collection,section:-1,line:-1};
       add(meta,s.title,true);
       s.intro.forEach((t,line)=>add({...meta,line},t));
+      (s.questions||[]).forEach((q,i)=>{
+        const target=s.question_targets?.[i];
+        if(target) add({...meta,...target},q,true);
+      });
       s.sections.forEach((sec,section)=>{
         add({...meta,section},sec.title,true);
         sec.paragraphs.forEach((t,line)=>add({...meta,section,line},t));
@@ -463,10 +747,10 @@ body:has(#tg-library[open]){overflow:hidden}
     return a.slice(i+1)===b.slice(i+1) ||
       (a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
   }
-  function rank(raw){
+  function rank(raw,collection=null){
     const phrase=norm(raw);
     if(!phrase)return [];
-    if(!docs)index();
+    if(!docs||indexedSupp!==window.TG_SUPPLEMENTARY||(!indexedCore&&typeof studyData!=='undefined'&&studyData&&typeof teachMap!=='undefined'&&teachMap))index();
     const q=phrase.split(' ').map(w=>Object.hasOwn(aliases,w)?aliases[w]:w).join(' ');
     const literal=' '+phrase+' ', expanded=' '+q+' ';
     const verseAliases={juan:'john',roma:'romans',mateo:'matthew',apocalipsis:'revelation',pahayag:'revelation'};
@@ -489,7 +773,16 @@ body:has(#tg-library[open]){overflow:hidden}
       return {w,variants:[...variants],weak:broad.has(w)&&tokens.length>1,boost:intent.includes(w)};
     });
     const rows=[];
-    for(const d of docs){
+    const topicIntent=[
+      [/\b(evolution|evolutionary|evolve|evolved|darwin|darwinism|abiogenesis|macroevolution|microevolution|ebolusyon|evolusyon|darwinismo|natural selection|pinagmulan ng buhay)\b/,[24,28]],
+      [/\b(big bang|age of the earth|origin of life|intelligent design|creationism|creation|paglikha|manlilikha|creator)\b/,[24,28]],
+      [/\b(god|diyos)\b.*\b(exist|exists|existence|real|proof|evidence|prove|totoo|umiiral|patunay|katibayan)\b|\b(may|totoo|umiiral)\b.*\b(diyos)\b/,[24,23]],
+      [/\b(atheism|atheist|atheists|scepticism|skepticism|ateismo|ateista)\b/,[23,24,26]],
+      [/\b(science|scientific|agham|siyensya|siyensiya)\b/,[28,24]],
+      [/\b(suffering|evil|pagdurusa|kasamaan)\b/,[25,17]]
+    ].find(([re])=>re.test(q));
+    const source=collection===null?docs:docs.filter(d=>d.supp!==undefined&&(d.collection||"supplementary")===collection);
+    for(const d of source){
       const text=' '+d.clean+' ';
       const exact=text.includes(literal);
       const all=text.includes(expanded)||(reference&&text.includes(' '+verse+' '));
@@ -519,18 +812,36 @@ body:has(#tg-library[open]){overflow:hidden}
       if(d.text.includes('?'))score+=2;
       rows.push({...d,score,exact,marks:exact&&d.text.toLowerCase().includes(raw.trim().toLowerCase())?[raw.trim()]:marks});
     }
+    // Related-study suggestions are titles, not invented answer passages.
+    if(topicIntent&&!reference&&!unrelated){
+      for(const [i,num] of topicIntent[1].entries()){
+        const sid='G'+String(num).padStart(2,'0');
+        const supp=(window.TG_SUPPLEMENTARY||[]).findIndex(s=>s.id===sid||s.title.startsWith(sid+' '));
+        if(supp<0)continue;
+        const title=source.find(d=>d.supp===supp&&d.section===-1&&d.line===-1&&d.heading);
+        if(!title)continue;
+        const prior=rows.filter(r=>r.supp===supp);
+        if(prior.length)for(const r of prior)r.score+=30-i*5;
+        else rows.push({...title,text:title.title,score:35-i*5,exact:false,marks:[],relatedOnly:true});
+      }
+    }
     rows.sort((a,b)=>Number(b.exact)-Number(a.exact)||b.score-a.score||a.text.length-b.text.length);
     const best=rows.find(r=>!r.exact);
     // Keep every literal match. Limit loosely related passages per study.
     const counts=new Map();
     return rows.filter(r=>{
       if(r.exact)return true;
-      if(r.score<best.score*.42)return false;
+      if(!r.relatedOnly&&r.score<best.score*.42)return false;
       const n=(counts.get(r.id)||0)+1;
       counts.set(r.id,n);
       return n<=5;
     });
   }
+  window.tgRankCollection=(raw,collection)=>{
+    const seen=new Set();
+    return rank(raw,collection).filter(h=>{if(seen.has(h.supp))return false;seen.add(h.supp);return true;});
+  };
+  if(!input||!panel||typeof openMatch!=='function')return;
   function go(hit){
     if(!hit)return;
     closeSearch();
@@ -582,7 +893,7 @@ body:has(#tg-library[open]){overflow:hidden}
       }
       const section=document.createElement('section');section.className='search-study';
       const h=document.createElement('h3');
-      h.textContent=first.title+(first.supp===undefined?'':label(' · Supplementary',' · Karagdagan'));
+      h.textContent=first.title+(first.supp===undefined?'':(first.collection==='street'?label(' · Street Witnessing',' · Pagpapatotoo sa Lansangan'):label(' · Supplementary',' · Karagdagan')));
       section.append(h);panel.append(section);
       function snippet(hit){
         const b=button(section,'snippet','',()=>go(hit));
