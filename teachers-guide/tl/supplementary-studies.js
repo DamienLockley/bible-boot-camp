@@ -154,9 +154,21 @@ body:has(#tg-library[open]){overflow:hidden}
       {en:'Prophecy & the Last Days',fil:'Propesiya at ang mga Huling Araw',desc:'The Great Controversy, death and Christ’s return',descFil:'Ang dakilang tunggalian, kamatayan at pagbabalik ni Cristo',ids:[17,18,20,21,22],color:'#527e9c'},
       {en:'Atheism, Evidence & Difficult Questions',fil:'Ateismo, Katibayan at Mahihirap na Tanong',desc:'Creation, science, suffering and scepticism',descFil:'Paglikha, agham, pagdurusa at pag-aalinlangan',ids:[23,24,25,26,27,28,29],color:'#a46752'}
     ];
+    const supplementTopics=[
+      {en:'Faith, Grace & Salvation',fil:'Pananampalataya, Biyaya at Kaligtasan',desc:'Righteousness, repentance and assurance',descFil:'Katuwiran, pagsisisi at katiyakan',match:/^(sin no more|huwag nang magkasala|the goodness|ang kabutihan|assurance|katiyakan|righteousness|katuwiran)/i,color:'#168575'},
+      {en:'Scripture & Church History',fil:'Kasulatan at Kasaysayan ng Iglesia',desc:'The Bible, manuscripts and Reformation',descFil:'Biblia, mga manuskrito at Repormasyon',match:/^(the bible|ang biblia|bible manuscripts|mga manuskrito|the reformation|ang repormasyon)/i,color:'#387baa'},
+      {en:'Christian Living & Faithfulness',fil:'Pamumuhay at Katapatang Cristiano',desc:'Surrender, doubt, growth and moral choices',descFil:'Pagsuko, pag-aalinlangan, paglago at mga pasiyang moral',match:/^(the surrender|ang pagsuko|what to do|ano ang gagawin|growing daily|araw-araw|would you lie|magsisinungaling|forgiving|pagpapatawad|who is my neighbour|sino ang aking kapwa)/i,color:'#ac7934'},
+      {en:'Parables of Jesus',fil:'Mga Talinghaga ni Hesus',desc:'Lessons of the kingdom and the heart',descFil:'Mga aral tungkol sa kaharian at puso',match:/^(the four soils|ang apat na uri|the wheat|ang trigo|the hidden treasure|ang nakatagong|the lost sheep|ang nawawalang|the pharisee|ang pariseo|the wedding|ang damit)/i,color:'#8465a8'},
+      {en:'Israel & Other Bible Topics',fil:'Israel at Iba Pang Paksa sa Biblia',desc:'God’s people and further studies',descFil:'Bayan ng Diyos at iba pang pag-aaral',color:'#527e9c'}
+    ];
+    const activeTopics=()=>activeCollection==='street'?streetTopics:supplementTopics;
+    function inTopic(study,topic){
+      if(activeCollection==='street')return topic.ids.includes(streetNumber(study));
+      return topic.match?topic.match.test(study.title):!supplementTopics.some(t=>t.match&&t.match.test(study.title));
+    }
     function streetNumber(s){return Number((s.id||s.title).match(/^G(\d{2})\b/i)?.[1]);}
     function menu(value='',selected=null,scroll=0){
-      reset(label,activeCollection==='street'&&streetCategory!==null?()=>{streetCategory=null;menu();}:null);
+      reset(label,streetCategory!==null?()=>{streetCategory=null;menu();}:null);
       const tools=el('div','tg-tools',dialog),filter=el('div','tg-filter',tools);
       filter.innerHTML=icon('M16 16l5 5M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 1 0 15 0');
       const input=el('input','',filter);input.type='search';input.value=value;
@@ -173,16 +185,16 @@ body:has(#tg-library[open]){overflow:hidden}
         const hits=query&&window.tgRankCollection?window.tgRankCollection(query,activeCollection):[];
         categories.replaceChildren();
         categories.hidden=true;
-        if(activeCollection==='street'&&!query){
+        if(!query){
           categories.hidden=false;
           if(streetCategory===null){
             const grid=el('div','tg-topic-grid',categories);
-            streetTopics.forEach((topic,index)=>{
+            activeTopics().forEach((topic,index)=>{
               const b=makeButton('',()=>{streetCategory=index;menu();},grid);
               b.className='tg-topic';b.style.setProperty('--topic-accent',topic.color);
               el('strong','',b,tl?topic.fil:topic.en);
               el('span','',b,tl?topic.descFil:topic.desc);
-              el('small','',b,visible.filter(s=>topic.ids.includes(streetNumber(s))).length+' '+(tl?'pag-aaral':'studies'));
+              el('small','',b,visible.filter(s=>inTopic(s,topic)).length+' '+(tl?'pag-aaral':'studies'));
             });
             const all=makeButton((tl?'Tingnan ang lahat ng ':'View all ')+visible.length+(tl?' pag-aaral':' studies'),()=>{streetCategory='all';menu();},categories);
             all.className='tg-topic-all';
@@ -192,9 +204,9 @@ body:has(#tg-library[open]){overflow:hidden}
           const bar=el('div','tg-topic-bar',categories);
           const back=makeButton(tl?'← Lahat ng paksa':'← All topics',()=>{streetCategory=null;menu();},bar);
           back.className='tg-topic-back';
-          el('strong','',bar,streetCategory==='all'?(tl?'Lahat ng pag-aaral':'All studies'):(tl?streetTopics[streetCategory].fil:streetTopics[streetCategory].en));
+          el('strong','',bar,streetCategory==='all'?(tl?'Lahat ng pag-aaral':'All studies'):(tl?activeTopics()[streetCategory].fil:activeTopics()[streetCategory].en));
         }
-        const filtered=activeCollection==='street'&&typeof streetCategory==='number'?visible.filter(s=>streetTopics[streetCategory].ids.includes(streetNumber(s))):visible;
+        const filtered=typeof streetCategory==='number'?visible.filter(s=>inTopic(s,activeTopics()[streetCategory])):visible;
         const entries=query?hits.map(hit=>({study:studies[hit.supp],hit})):filtered.map(study=>({study}));
         entries.forEach(({study,hit})=>{
           if(!study||!visible.includes(study))return;
