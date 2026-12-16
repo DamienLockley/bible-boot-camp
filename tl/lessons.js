@@ -533,7 +533,7 @@ const STUDIES = [
       ],
       [
         "Huwag gawing kalupitan ang mga prinsipyo",
-        "Hindi natin dapat sukatin ang espirituwal na halaga ng tao sa damit, yaman o hitsura. Ang tunay na pagbabago ay nagmumula sa pakikipag-ugnayan kay Hesus.",
+        "Hindi natin dapat sukatin ang espirituwal na halaga ng tao sa damit, yaman o hitsura. Ang tunay na pagbabago ay nagmumula sa pakikipag-ugnayan kay Hesus. Isipin mo ang isang taong madali mong mahalin, at pagkatapos ay ang isang taong mahirap mahalin. Nais ni Hesus na magmahal tayo gaya ng pagmamahal Niya sa atin (John 13:34–35). Habang higit natin Siyang nakikilala at hinihiling sa Kanyang Espiritu na baguhin tayo, natututo tayong magmalasakit kahit hindi mabuti ang pakikitungo sa atin ng iba. Ang mahinahong sagot, isang salitang nagpapalakas ng loob, o pagpansin sa isang taong nakadarama na siya ay nakalimutan ay maaaring magpakita ng Kanyang ginagawa sa ating puso. Hindi natin ginagawa ang mga ito upang makamit ang Kanyang pag-ibig, kundi dahil Siya ang unang nagmahal sa atin (1 John 4:19).",
         "Romans 12:1–2"
       ]
     ],

@@ -138,7 +138,7 @@
     {
       "id": 2,
       "title": "The Work of the Holy Spirit",
-      "source_unit_count": 61,
+      "source_unit_count": 62,
       "purpose": "To show how the spirit works on you & in you to bring about conversion.",
       "central_truth": "The work of the Holy Spirit",
       "intro_origin": "source",
@@ -146,25 +146,25 @@
         {
           "kind": "core",
           "start": 3,
-          "end": 15,
+          "end": 16,
           "label": "The Spirit convicts and guides"
         },
         {
           "kind": "core",
-          "start": 16,
-          "end": 31,
+          "start": 17,
+          "end": 32,
           "label": "The Spirit and God's Word"
         },
         {
           "kind": "core",
-          "start": 32,
-          "end": 48,
+          "start": 33,
+          "end": 49,
           "label": "New life in Christ"
         },
         {
           "kind": "core",
-          "start": 49,
-          "end": 60,
+          "start": 50,
+          "end": 61,
           "label": "The Spirit changes the heart"
         }
       ],
@@ -1158,7 +1158,7 @@
     {
       "id": 21,
       "title": "Christian living",
-      "source_unit_count": 68,
+      "source_unit_count": 81,
       "purpose": "To explore the topic of adornment and to find out how much is too much.",
       "central_truth": "Jewellery and other associated material.",
       "intro_origin": "source",
@@ -1166,25 +1166,25 @@
         {
           "kind": "core",
           "start": 3,
-          "end": 16,
+          "end": 29,
           "label": "Identity and inner change"
         },
         {
           "kind": "core",
-          "start": 17,
-          "end": 36,
+          "start": 30,
+          "end": 49,
           "label": "Adornment and priorities"
         },
         {
           "kind": "core",
-          "start": 37,
-          "end": 61,
+          "start": 50,
+          "end": 74,
           "label": "Humility and witness"
         },
         {
           "kind": "core",
-          "start": 62,
-          "end": 67,
+          "start": 75,
+          "end": 80,
           "label": "Christ our example"
         }
       ],

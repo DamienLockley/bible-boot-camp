@@ -139,7 +139,7 @@ function renderStartHere(){
 function renderBasics(){
   const basics=START_HERE.basics||[];
   const items=basics.map(item=>`<details class="basics-question"><summary>${esc(item.question)}</summary><div class="basics-answers">${(item.answers||[]).map(answer=>`<p>${bibleRef(esc(answer))}</p>`).join('')}</div></details>`).join('');
-  main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Bumalik sa mga Aralin</a><span class="kicker">MGA PANGUNAHING TANONG</span><h1>Mga Pangunahing Tanong</h1><p class="lead">Mga panimulang tanong tungkol kay Hesus, sa Biblia, sa propesiya at sa pananampalataya.</p></header><div class="detail-main"><section class="basics-list" aria-label="Mga Pangunahing Tanong">${items}</section><div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Simulan ang Aralin 1 →</a></div></div>`;
+  main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Bumalik sa mga Aralin</a><span class="kicker">MGA PANGUNAHING TANONG</span><h1>Mga Pangunahing Tanong</h1><p class="lead">Mga panimulang tanong tungkol kay Hesus, sa Biblia, sa propesiya at sa pananampalataya.</p></header><div class="detail-main"><section class="basics-list" aria-label="Mga Pangunahing Tanong">${items}</section>${(START_HERE.basicsClosing||[]).map(text=>`<p class="basics-closing">${esc(text)}</p>`).join('')}<div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Simulan ang Aralin 1 →</a></div></div>`;
 }
 
 function renderHome(){

@@ -64,5 +64,6 @@ const START_HERE = {
         "— Damien Lockley"
       ]
     }
-  ]
+  ],
+  "basicsClosing": []
 };

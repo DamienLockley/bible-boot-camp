@@ -139,7 +139,7 @@ function renderStartHere(){
 function renderBasics(){
   const basics=START_HERE.basics||[];
   const items=basics.map(item=>`<details class="basics-question"><summary>${esc(item.question)}</summary><div class="basics-answers">${(item.answers||[]).map(answer=>`<p>${bibleRef(esc(answer))}</p>`).join('')}</div></details>`).join('');
-  main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Back to studies</a><span class="kicker">THE BASICS</span><h1>The Basics</h1><p class="lead">Starting questions about Jesus, the Bible, prophecy and faith.</p></header><div class="detail-main"><section class="basics-list" aria-label="The Basics questions">${items}</section><div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Begin Study 1 →</a></div></div>`;
+  main.innerHTML=`<header class="detail-head"><a class="back-button" href="#">← Back to studies</a><span class="kicker">THE BASICS</span><h1>The Basics</h1><p class="lead">Starting questions about Jesus, the Bible, prophecy and faith.</p></header><div class="detail-main"><section class="basics-list" aria-label="The Basics questions">${items}</section>${(START_HERE.basicsClosing||[]).map(text=>`<p class="basics-closing">${esc(text)}</p>`).join('')}<div class="foot-actions"><a class="btn btn-primary" href="#study=${esc(ORDER[0].id)}">Begin Study 1 →</a></div></div>`;
 }
 
 function renderHome(){

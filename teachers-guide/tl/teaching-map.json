@@ -138,7 +138,7 @@
     {
       "id": 2,
       "title": "Ang Gawain ng Banal na Espiritu",
-      "source_unit_count": 61,
+      "source_unit_count": 62,
       "purpose": "Layunin: Ipakita kung paano kumikilos ang Banal na Espiritu sa iyo at sa iyong kalooban upang akayin ka sa pagbabalik-loob.",
       "central_truth": "Pangunahing diwa: Ang gawain ng Banal na Espiritu.",
       "intro_origin": "source",
@@ -146,25 +146,25 @@
         {
           "kind": "core",
           "start": 3,
-          "end": 15,
+          "end": 16,
           "label": "Ang Espiritu ay kumukumbinsi at gumagabay"
         },
         {
           "kind": "core",
-          "start": 16,
-          "end": 31,
+          "start": 17,
+          "end": 32,
           "label": "Ang Espiritu at ang Salita ng Diyos"
         },
         {
           "kind": "core",
-          "start": 32,
-          "end": 48,
+          "start": 33,
+          "end": 49,
           "label": "Bagong buhay kay Cristo"
         },
         {
           "kind": "core",
-          "start": 49,
-          "end": 60,
+          "start": 50,
+          "end": 61,
           "label": "Binabago ng Espiritu ang puso"
         }
       ],
@@ -1158,7 +1158,7 @@
     {
       "id": 21,
       "title": "Pamumuhay Cristiano",
-      "source_unit_count": 68,
+      "source_unit_count": 81,
       "purpose": "Layunin: Suriin ang paksa ng palamuti at alamin kung kailan ito nagiging labis.",
       "central_truth": "Nakasentro sa: Alahas at iba pang kaugnay na materyal na bagay.",
       "intro_origin": "source",
@@ -1166,25 +1166,25 @@
         {
           "kind": "core",
           "start": 3,
-          "end": 16,
+          "end": 29,
           "label": "Pagkakakilanlan at panloob na pagbabago"
         },
         {
           "kind": "core",
-          "start": 17,
-          "end": 36,
+          "start": 30,
+          "end": 49,
           "label": "Pagpapalamuti at mga inuuna"
         },
         {
           "kind": "core",
-          "start": 37,
-          "end": 61,
+          "start": 50,
+          "end": 74,
           "label": "Pagpapakumbaba at pagpapatotoo"
         },
         {
           "kind": "core",
-          "start": 62,
-          "end": 67,
+          "start": 75,
+          "end": 80,
           "label": "Si Cristo ang ating halimbawa"
         }
       ],

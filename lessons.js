@@ -542,7 +542,7 @@ const STUDIES = [
       ],
       [
         "Do not turn principles into cruelty",
-        "We should not measure someone’s spiritual worth by clothes, wealth or appearance. Real transformation comes from a relationship with Jesus.",
+        "We should not measure someone’s spiritual worth by clothes, wealth or appearance. Real transformation comes from a relationship with Jesus. Think of someone who is easy to love, then someone who is not. Jesus asks us to love as He loves us (John 13:34–35). As we get to know Him and ask His Spirit to change us, we can learn to care for people even when they do not treat us kindly. A patient answer, a word of encouragement or noticing someone who feels forgotten can reveal what He is doing in our hearts. We do not do these things to earn His love; we do them because He has loved us first (1 John 4:19).",
         "Romans 12:1–2"
       ]
     ],
