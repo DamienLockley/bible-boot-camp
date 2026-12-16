@@ -24,6 +24,11 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Prepare public analytics files
+        run: |
+          node ministry-analytics/install.mjs
+          rm -rf ministry-analytics/functions ministry-analytics/.firebase
+          find ministry-analytics -type f \( -name '.env*' -o -name 'firebase-debug*.log' \) -delete
       - name: Upload static website
         uses: actions/upload-pages-artifact@v3
         with:
