@@ -192,3 +192,6 @@ button:disabled{cursor:not-allowed;opacity:.5}
 .learning-quiz .gtk-quiz-choice span{min-width:0;overflow-wrap:anywhere}
 /* GTKJ-EN-TL-HEADER-UNIFIED-END */
 .basics-list{display:grid;gap:12px}.basics-question{border:1px solid var(--line,#dce5dc);border-radius:16px;background:var(--card,#fff);padding:16px 20px}.basics-question summary{cursor:pointer;font-weight:750;color:var(--ink,#244437)}.basics-answers{padding-top:8px}.basics-answers p{margin:9px 0}
+
+/* Home study card summaries: keep the opening question and allow the card to grow. */
+.card-summary{font-size:.88rem;color:var(--muted);line-height:1.55;margin:10px 0 0;overflow-wrap:break-word}
