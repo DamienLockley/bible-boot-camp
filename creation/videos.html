@@ -333,6 +333,58 @@ html,body{overflow-x:clip}
 .creation-series-card.origins-one{background-image:linear-gradient(0deg,rgba(3,22,42,.88),transparent 64%),url("/creation/assets/video-thumbnails/origins-1.jpg"),url("/creation/assets/cards/creation-week.jpg")!important}
 .creation-series-card.origins-two{background-image:linear-gradient(0deg,rgba(3,22,42,.88),transparent 64%),url("/creation/assets/video-thumbnails/origins-2.jpg"),url("/creation/assets/cards/destruction.jpg")!important}
 .creation-series-card.theistic{background-image:linear-gradient(0deg,rgba(3,22,42,.88),transparent 64%),url("/creation/assets/video-thumbnails/theistic-evolution.jpg"),url("/creation/assets/cards/redemption.jpg")!important}
+</style><style id="creation-video-image-only-fix">
+/* The artwork already contains its own title. Do not print a second title on top. */
+.video-choice.has-video-thumb{
+ display:block!important;position:relative!important;
+ aspect-ratio:16/9!important;height:auto!important;min-height:0!important;
+ padding:0!important;background:#091f32!important;overflow:hidden!important;
+ border-radius:16px!important;isolation:isolate;
+}
+.video-choice.has-video-thumb .creation-video-thumb{
+ position:absolute!important;inset:0!important;display:block!important;
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ object-position:center!important;border-radius:inherit!important;
+}
+.video-choice.has-video-thumb::after{display:none!important;content:none!important}
+.video-choice.has-video-thumb>span:last-child{
+ position:absolute!important;width:1px!important;height:1px!important;
+ overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;
+ padding:0!important;margin:-1px!important;border:0!important;
+}
+.video-choice.has-video-thumb .video-play-icon{
+ position:absolute!important;bottom:12px!important;left:12px!important;top:auto!important;
+ z-index:3!important;display:grid!important;place-items:center!important;
+ width:38px!important;height:38px!important;border-radius:50%!important;
+ background:#0c3048b8!important;border:2px solid #ffffffcc!important;
+ color:#fff!important;backdrop-filter:blur(3px);font-size:15px!important;
+}
+.creation-series-card{
+ aspect-ratio:16/9!important;min-height:0!important;height:auto!important;
+ padding:0!important;border:1px solid #c7e2ef!important;
+ background-color:#081e31!important;
+ background-size:contain!important;background-position:center!important;
+ background-repeat:no-repeat!important;
+}
+.creation-series-card.origins-one{background-image:url("/creation/assets/video-thumbnails/origins-1.jpg")!important}
+.creation-series-card.origins-two{background-image:url("/creation/assets/video-thumbnails/origins-2.jpg")!important}
+.creation-series-card.theistic{background-image:url("/creation/assets/video-thumbnails/theistic-evolution.jpg")!important}
+.creation-series-card .series-number,
+.creation-series-card .series-body{
+ position:absolute!important;width:1px!important;height:1px!important;
+ overflow:hidden!important;clip:rect(0,0,0,0)!important;
+ white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;
+}
+.creation-series-card .series-arrow{
+ position:absolute!important;top:auto!important;right:auto!important;
+ bottom:12px!important;left:12px!important;z-index:2!important;
+ width:37px!important;height:37px!important;
+ border:2px solid #ffffffc9!important;background:#09283cb8!important;
+ color:white!important;backdrop-filter:blur(3px);
+}
+@media(max-width:800px){
+ .creation-series-card{min-height:0!important;aspect-ratio:16/9!important}
+}
 </style></head><body><header class="top"><div class="top-inner"><a class="brand" href="index.html">CREATION</a><nav class="top-links" aria-label="Main navigation"><a class="creation-gtkj" href="/">Get to Know Jesus</a><a class="creation-gtkj beginner-crosslink" href="/bible-answers/">Bible Answers</a><a class="creation-home" href="index.html">Home</a><button id="creationContactOpen" type="button" class="creation-help">Help / Connect</button><a class="creation-language" href="/creation/tl/videos.html" hreflang="tl" lang="tl"><img class="creation-flag-image" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2060%2030%22%20aria-hidden%3D%22true%22%3E%3Cpath%20fill%3D%22%230038a8%22%20d%3D%22M0%200h60v15H0z%22%2F%3E%3Cpath%20fill%3D%22%23ce1126%22%20d%3D%22M0%2015h60v15H0z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M0%200%2026%2015%200%2030z%22%2F%3E%3Ccircle%20cx%3D%2210.5%22%20cy%3D%2215%22%20r%3D%223%22%20fill%3D%22%23fcd116%22%2F%3E%3Cg%20stroke%3D%22%23fcd116%22%20stroke-width%3D%221.2%22%3E%3Cpath%20d%3D%22M10.5%209V6m0%2018v-3M4.5%2015h3m6%200h3M6.4%2010.9l2.1%202.1m4%204%202.1%202.1m0-8.2-2.1%202.1m-4%204-2.1%202.1%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23fcd116%22%3E%3Cpath%20d%3D%22m2.9%203.2%201%201.7%202-.1-1%201.7.9%201.7-2-.5-1.4%201.4-.1-2-1.8-.8%201.8-.8z%22%2F%3E%3Cpath%20d%3D%22m2.9%2021%201%201.7%202-.1-1%201.7.9%201.7-2-.5-1.4%201.4-.1-2-1.8-.8%201.8-.8z%22%2F%3E%3Cpath%20d%3D%22m21%2013%201%201.7%202-.1-1%201.7.9%201.7-2-.5-1.4%201.4-.1-2-1.8-.8%201.8-.8z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="" aria-hidden="true"><span>Tagalog</span></a></nav></div></header><section class="video-intro"><div class="eyebrow">VIDEO SERIES · CREATION VS EVOLUTION</div><h1>Creation Video Studies</h1><p>Choose a series below. Videos play within the Creation website without opening Dropbox or YouTube.</p></section><main class="video-library" id="video-library"><div class="creation-series-grid"><a class="creation-series-card origins-one" href="series-1.html"><span class="series-number">01</span><span class="series-body"><strong>Origins 1 — Creation vs Evolution</strong><span>A rational evaluation · 7 videos</span></span><span class="series-arrow" aria-hidden="true">▶</span></a><a class="creation-series-card origins-two" href="series-2.html"><span class="series-number">02</span><span class="series-body"><strong>Origins 2 — Is Evolution Really Possible?</strong><span>Second series · 5 videos</span></span><span class="series-arrow" aria-hidden="true">▶</span></a><a class="creation-series-card theistic" href="theistic-evolution.html"><span class="series-number">03</span><span class="series-body"><strong>Theistic Evolution</strong><span>Third series · 5 videos</span></span><span class="series-arrow" aria-hidden="true">▶</span></a></div></main><footer class="footer"><div>Creation to Re-creation</div><div class="credit">Study material adapted for review from the educational Q&amp;A resource compiled by Nicolene Filmalter.</div><div class="creation-credit-link"><a href="https://www.creation-skepping.co.za/">Creation by God</a></div></footer><!-- CREATION-CONTACT-BEGIN --><div id="creationContactModal" class="creation-contact-modal" hidden role="presentation">
 <div class="creation-contact-panel" role="dialog" aria-modal="true" aria-labelledby="creationContactTitle">
 <div class="creation-contact-head"><h2 id="creationContactTitle">Connect / Get Help</h2><button id="creationContactClose" type="button" aria-label="Close">×</button></div>
