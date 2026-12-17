@@ -70,6 +70,14 @@ items.forEach(([id,name,part])=>{
  const label=document.createElement('span');label.className='video-label';label.textContent=name;
  const small=document.createElement('span');small.className='video-part';
  small.textContent=part+' · '+(valid?(isTl?'Panoorin':'Watch video'):(isTl?'Inihahanda ang video':'Video being prepared'));
+ const photo=document.createElement('img');
+ photo.className='creation-video-thumb';
+ photo.src='/creation/assets/video-thumbnails/'+id+'.jpg';
+ photo.alt='';
+ photo.loading='lazy';
+ photo.addEventListener('error',()=>{photo.remove();button.classList.remove('has-video-thumb')});
+ photo.addEventListener('load',()=>button.classList.add('has-video-thumb'));
+ button.append(photo);
  info.append(label,small);button.append(ico,info);
  button.addEventListener('click',()=>{
   const url=mediaURL(data.mp4);if(!url)return;
