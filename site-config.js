@@ -22,3 +22,14 @@ if (location.pathname.startsWith('/creation/')) {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadCreationReader);
   else loadCreationReader();
 }
+
+
+/* Load shared iOS installed-web-app pull-to-refresh exactly once. */
+(function(){
+ if(window.__etbsPullRefreshRequested)return;
+ window.__etbsPullRefreshRequested=true;
+ var s=document.createElement('script');
+ s.src='/pull-refresh.js?v=20261217';
+ s.async=true;
+ (document.head||document.documentElement).appendChild(s);
+})();
