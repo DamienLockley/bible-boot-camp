@@ -35,3 +35,62 @@
  .day-top{min-height:190px;padding:30px 0}
  .day-top,.study-top{background-position:center,53% center}
 }
+
+/* Creation homepage video library: illustrated fourth card, EN + TL.
+   This shared rule deliberately overrides the old plain blue inline card.
+   Use the existing artwork already published by Creation so no new image
+   upload is required, and keep the link to videos.html unchanged. */
+.large-image-card.creation-video-home-card{
+  display:flex!important;
+  justify-content:flex-start!important;
+  align-items:flex-end!important;
+  min-height:190px!important;
+  aspect-ratio:2.35/1!important;
+  isolation:isolate;
+  background-color:#072c50!important;
+  background-image:
+    linear-gradient(90deg,rgba(2,21,45,.87),rgba(2,34,63,.40) 61%,rgba(3,36,60,.14)),
+    url('../editor-backgrounds/e31b17effcb14509ddeafadf9ca41413b0464c89cad59097a7c6ad27fddc32d3.png')!important;
+  background-size:cover!important;
+  background-position:center 54%!important;
+  border:3px solid #e5f6ff!important;
+}
+.large-image-card.creation-video-home-card::before{
+  background:linear-gradient(0deg,rgba(2,15,34,.62),transparent 68%)!important;
+}
+.large-image-card.creation-video-home-card::after{
+  content:"3 SERIES · 17 VIDEOS";
+  position:absolute;
+  top:19px;left:20px;z-index:2;
+  font:800 clamp(.6rem,1vw,.78rem)/1.2 system-ui,sans-serif;
+  color:#fff1b0;letter-spacing:.12em;
+  text-shadow:0 2px 5px #001c30;
+}
+.large-image-card.creation-video-home-card .creation-video-home-icon{
+  position:absolute!important;top:13px!important;right:18px!important;
+  display:grid!important;place-items:center!important;
+  margin:0!important;width:55px!important;height:55px!important;
+  border:2px solid #ffe0a2!important;
+  border-radius:50%!important;
+  background:rgba(6,42,70,.48)!important;
+  box-shadow:0 0 0 5px #e9b65a23,0 2px 13px #0005!important;
+  color:#ffe0a2!important;font-size:24px!important;
+  z-index:3;
+}
+.large-image-card.creation-video-home-card strong{
+  position:relative!important;inset:auto!important;bottom:auto!important;
+  display:block!important;
+  width:auto!important;max-width:100%!important;
+  padding:18px 20px!important;
+  margin:0!important;
+  text-align:left!important;
+  color:#fff!important;
+  font:700 clamp(1.55rem,3vw,2.35rem)/1.1 Georgia,serif!important;
+  text-shadow:0 3px 7px #00152f!important;
+  z-index:3;
+}
+@media(max-width:700px){
+  .large-image-card.creation-video-home-card{min-height:164px!important}
+  .large-image-card.creation-video-home-card .creation-video-home-icon{width:44px!important;height:44px!important;font-size:21px!important}
+  .large-image-card.creation-video-home-card strong{font-size:clamp(1.35rem,5.8vw,2.1rem)!important}
+}
