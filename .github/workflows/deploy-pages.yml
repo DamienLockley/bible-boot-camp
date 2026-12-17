@@ -22,6 +22,14 @@ jobs:
     steps:
       - name: Checkout website
         uses: actions/checkout@v4
+      - name: Verify Sites Agent instructions are present
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s AGENTS.md || { echo "::error::AGENTS.md missing or empty"; exit 1; }
+          grep -q 'Mandatory pre-commit procedure' AGENTS.md || { echo "::error::Required Sites Agent instructions missing"; exit 1; }
+          echo "Sites Agent instructions loaded:"
+          sed -n '1,12p' AGENTS.md
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Prepare public analytics files
