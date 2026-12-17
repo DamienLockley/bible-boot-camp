@@ -65,6 +65,7 @@ items.forEach(([id,name,part])=>{
  button.type='button';
  button.className='video-choice';
  button.disabled=!valid;
+ button.setAttribute('aria-label',(isTl?'Panoorin: ':'Play: ')+name);
  const ico=document.createElement('span');ico.className='video-play-icon';ico.setAttribute('aria-hidden','true');ico.textContent='▶';
  const info=document.createElement('span');
  const label=document.createElement('span');label.className='video-label';label.textContent=name;
@@ -72,7 +73,7 @@ items.forEach(([id,name,part])=>{
  small.textContent=part+' · '+(valid?(isTl?'Panoorin':'Watch video'):(isTl?'Inihahanda ang video':'Video being prepared'));
  const photo=document.createElement('img');
  photo.className='creation-video-thumb';
- photo.src='/creation/assets/video-thumbnails/'+id+'.jpg';
+ photo.src='/creation/assets/video-thumbnails/'+id+'.jpg?v=clean2';
  photo.alt='';
  photo.loading='lazy';
  photo.addEventListener('error',()=>{photo.remove();button.classList.remove('has-video-thumb')});
