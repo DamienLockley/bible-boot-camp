@@ -22,19 +22,26 @@ function init(){
   const p=document.createElement('p');
   p.textContent=lang==='tl'?'Payagan ang opsyonal na estadistika upang mapabuti ang mga pag-aaral? Walang pangalan o detalye ng account na kinokolekta.':'May we collect optional usage statistics to improve our Bible studies? No names or account details are collected.';
   box.append(p);
+  const info=document.createElement('small');
+  info.textContent=lang==='tl'?'Maaari mong baguhin ang iyong pinili anumang oras sa endtimebiblestudies.org/?privacy=analytics.':'Change your choice anytime at endtimebiblestudies.org/?privacy=analytics.';
+  info.style.cssText='display:block;margin-bottom:8px;overflow-wrap:anywhere;';box.append(info);
   for(const [v,label] of [['yes',lang==='tl'?'Payagan':'Allow'],['no',preference()==='yes'?(lang==='tl'?'Huwag payagan':'Turn off analytics'):(lang==='tl'?'Hindi ngayon':'No thanks')]]){
    const btn=document.createElement('button');btn.type='button';btn.textContent=label;btn.style.cssText='padding:8px 12px;margin:4px';
-   btn.onclick=()=>{const before=preference();choose(v);box.remove();box=null;if(v==='yes'&&before!=='yes')track('visit')};box.append(btn);
+   btn.onclick=()=>{const before=preference();choose(v);box.remove();box=null;updateSettings();if(v==='yes'&&before!=='yes')track('visit')};box.append(btn);
   }
   document.body.append(box);
  }
- // Keep consent reversible via an ordinary footer control, never a floating button.
+ // Offer the footer control only to visitors who declined. Accepted visitors can revisit the privacy URL above.
  const footer=document.querySelector('footer')||document.body;
  const settings=document.createElement('div');settings.style.cssText='position:static;display:block;text-align:center;padding:8px 12px;';
  const b=document.createElement('button');b.type='button';b.textContent=lang==='tl'?'Mga setting ng privacy':'Privacy settings';
  b.style.cssText='position:static;display:inline-block;background:transparent;border:0;color:inherit;font:inherit;font-size:12px;text-decoration:underline;cursor:pointer;padding:4px;';
- b.onclick=showChoices;settings.append(b);footer.append(settings);
- if(preference()==='yes')track('visit');else if(preference()===null)showChoices();
+ b.onclick=showChoices;settings.append(b);
+ function updateSettings(){if(preference()==='no'){if(!settings.parentNode)footer.append(settings)}else settings.remove()}
+ updateSettings();
+ const privacyRequested=new URLSearchParams(location.search).get('privacy')==='analytics';
+ if(preference()==='yes'&&!privacyRequested)track('visit');
+ if(preference()===null||privacyRequested)showChoices();
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 for(const e of ['pointerdown','keydown','scroll'])addEventListener(e,()=>last=Date.now(),{passive:true});
