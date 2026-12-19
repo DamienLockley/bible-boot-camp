@@ -30,7 +30,7 @@
 .daniel-lightbox-close{background:#e7edf1;border:0;border-radius:8px;padding:7px 14px;cursor:pointer;color:#12364d}
 @media(max-width:860px){.daniel-masthead img{max-height:360px}.daniel-brand-icon{width:40px;height:40px}.daniel-figure-button img{max-height:350px}}
 @media print{.daniel-diagram>summary{border-bottom:0}.daniel-masthead img{max-height:320px}.daniel-lightbox{display:none!important}}
-</style><script data-graphical-editor-overrides="" type="application/json">[{"selector":"#pagetop","tag":"header","original":"Daniel · The Kingdom That Will Never Pass AwayComprehensive section-by-section reference · King James VersionBook overviewAbout & sources","style":{},"attributes":{},"background":{"mode":"cover","x":50,"y":50,"zoom":100,"fade":"#ffffff","fadeStrength":0,"direction":"to right","tint":"#000000","tintStrength":0,"removed":false,"path":"editor-backgrounds/9938bb3078a016e00086687ed1dfae86d704fe111b49c7d4648e90ad934a25c3.png","name":"Daniel Prays in the Lions' Den_reduced.png","width":1664,"height":2496}}]</script><script data-graphical-editor-depth="0" data-graphical-editor-runner="">(() => {
+</style><script data-graphical-editor-overrides="" type="application/json">[{"selector":"#pagetop","tag":"header","original":"Daniel · The Kingdom That Will Never Pass AwayComprehensive section-by-section reference · King James VersionBook overviewAbout & sources","style":{},"attributes":{},"background":{"mode":"cover","x":50,"y":50,"zoom":100,"fade":"#ffffff","fadeStrength":0,"direction":"to right","tint":"#000000","tintStrength":0,"removed":false,"path":"editor-backgrounds/9938bb3078a016e00086687ed1dfae86d704fe111b49c7d4648e90ad934a25c3.png","name":"Daniel Prays in the Lions' Den_reduced.png","width":1664,"height":2496}},{"selector":"#main > div:nth-of-type(1) > p:nth-of-type(15)","tag":"p","original":"Where SISS and Uriah Smith differ, SISS is followed. These resources supplement rather than replace Scripture.","style":{},"attributes":{},"text":"","route":"#about"},{"selector":"#main > div:nth-of-type(1) > p:nth-of-type(8)","tag":"p","deleted":true,"route":"#about"},{"selector":"#main > div:nth-of-type(1) > p:nth-of-type(9)","tag":"p","deleted":true,"route":"#about"},{"selector":"#main > div:nth-of-type(1) > p:nth-of-type(10)","tag":"p","deleted":true,"route":"#about"},{"selector":"#main > div:nth-of-type(1) > p:nth-of-type(11)","tag":"p","deleted":true,"route":"#about"},{"selector":"#main > div:nth-of-type(1) > h5:nth-of-type(2)","tag":"h5","deleted":true,"route":"#about"}]</script><script data-graphical-editor-depth="1" data-graphical-editor-runner="">(() => {
   function paintBoxBackground(node, settings, imageUrl, preview = false) {
   const slot = Symbol.for('graphical-html-editor.background');
   if (preview && settings?.reset) {
@@ -106,6 +106,23 @@
   const patches = JSON.parse(document.querySelector('script[data-graphical-editor-overrides]').textContent);
   const insertions = patches.filter(patch => patch.insert);
   let activeRoute;
+  let placedMoves = new WeakMap();
+  const originalNodes = new Map();
+  const originalSlot = Symbol.for('graphical-html-editor.original-path');
+  function captureOriginalNodes() {
+    function path(node) {
+      if (node.id && document.querySelectorAll('#'+CSS.escape(node.id)).length===1) return '#'+CSS.escape(node.id);
+      if (!node.parentElement) return node.localName;
+      const peers=[...node.parentElement.children].filter(peer=>peer.localName===node.localName);
+      return path(node.parentElement)+' > '+node.localName+':nth-of-type('+(peers.indexOf(node)+1)+')';
+    }
+    for (const node of document.body?.querySelectorAll('*') || []) {
+      if (node.closest('[data-editor-handles],[data-editor-placement],visual-editor-item') || node.matches('script,style')) continue;
+      if (!node[originalSlot]) node[originalSlot]=path(node);
+      const before=originalNodes.get(node[originalSlot]);
+      if (!before?.isConnected) originalNodes.set(node[originalSlot],node);
+    }
+  }
   const undoRoute = [];
   const seen = new WeakMap();
   function remember(node, key, restore) {
@@ -144,9 +161,8 @@
         if (value?.startsWith('#') && ids.has(value.slice(1))) node.setAttribute(name,'#'+ids.get(value.slice(1)));
       }
     }
-    const wrapper = document.createElement('visual-editor-item');
-    wrapper.style.display = 'contents';
-    wrapper.append(copy);
+    const wrapper = position === 'inside' && ['ul','ol'].includes(target.localName) && copy.localName !== 'li' ? document.createElement('li') : copy;
+    if (wrapper !== copy) wrapper.append(copy);
     if (position === 'inside' || position === 'end') target.append(wrapper);
     else (target.parentElement?.localName === 'visual-editor-item' ? target.parentElement : target)[position](wrapper);
     if (scoped) undoRoute.push(() => wrapper.remove());
@@ -158,15 +174,15 @@
       backgroundNodes.clear();
       while (undoRoute.length) undoRoute.pop()();
       activeRoute = route;
+      placedMoves = new WeakMap();
     }
+    captureOriginalNodes();
     for (const patch of insertions) {
       if (patch.route !== undefined && patch.route !== route) continue;
       const {id, anchor, position, tag, text, attributes, title} = patch.insert;
       if (document.getElementById(id)) continue;
       const target = position === 'end' ? document.body : document.querySelector(anchor);
       if (!target) continue;
-      const wrapper = document.createElement('visual-editor-item');
-      wrapper.style.display = ['span','a'].includes(tag) ? 'inline-block' : 'block';
       const element = document.createElement(tag);
       element.id = id;
       if (tag === 'ul' || tag === 'ol') {
@@ -184,7 +200,8 @@
         element.append(summary,content);
       } else if (text && tag !== 'img' && tag !== 'hr') element.textContent = text;
       for (const [key,value] of Object.entries(attributes)) element.setAttribute(key,value);
-      wrapper.append(element);
+      const wrapper = position === 'inside' && ['ul','ol'].includes(target.localName) && tag !== 'li' ? document.createElement('li') : element;
+      if (wrapper !== element) wrapper.append(element);
       if (patch.route !== undefined) undoRoute.push(() => wrapper.remove());
       if (position === 'inside' || position === 'end') target.append(wrapper);
       else (target.closest('visual-editor-item') || target)[position](wrapper);
@@ -199,7 +216,30 @@
           placeCopy(original.cloneNode(true),id,original,'after',patch.route !== undefined);
       }
       if (patch.paste) {
-        const {items,anchor,position} = patch.paste;
+        const {items,anchor,position,targetTag} = patch.paste;
+        if (position === 'replace') {
+          // A replay must never replace the replacement or its next sibling.
+          if (!items.length || items.some(item=>document.getElementById(item.id))) continue;
+          const target = document.querySelector(anchor);
+          if (!target || (targetTag && target.localName!==targetTag) ||
+              ['html','head','body','main','script','style'].includes(target.localName)) continue;
+          const original = target.parentElement?.localName === 'visual-editor-item' ? target.parentElement : target;
+          const parent=original.parentNode, next=original.nextSibling;
+          if (!parent) continue;
+          const copies=items.map(item=>{
+            const template=document.createElement('template');
+            template.innerHTML=item.html;
+            return template.content.firstElementChild;
+          });
+          if (copies.some((copy,i)=>!copy || copy.localName!==items[i].tag)) continue;
+          copies.forEach((copy,i)=>placeCopy(copy,items[i].id,target,'before',patch.route!==undefined));
+          original.remove();
+          if (patch.route!==undefined) undoRoute.push(()=> {
+            if (!original.isConnected && parent.isConnected)
+              parent.insertBefore(original,next?.parentNode===parent ? next : null);
+          });
+          continue;
+        }
         const target = position === 'end' ? document.body : document.querySelector(anchor);
         if (target) {
           for (const item of position === 'after' ? [...items].reverse() : items) {
@@ -245,6 +285,43 @@
       }
       for (const [name, value] of Object.entries(patch.style || {})) {
         setStyle(node,name,value,patch.route !== undefined);
+      }
+    }
+    for (const patch of patches) {
+      if (!patch.move || (patch.route !== undefined && patch.route !== route)) continue;
+      const move = patch.move;
+      const stable = '[data-ghe-key="' + move.key + '"]';
+      const original = originalNodes.get(patch.selector);
+      const node = document.querySelector(stable) || (original?.isConnected ? original : document.querySelector(patch.selector));
+      if (node && placedMoves.get(node) === move) continue;
+      const oldTarget=originalNodes.get(move.anchorOriginal || move.anchor);
+      const target = oldTarget?.isConnected ? oldTarget : document.querySelector(move.anchor);
+      if (!node || node.localName !== patch.tag || !target || node === target || node.contains(target)) continue;
+      const moving = node.parentElement?.localName === 'visual-editor-item' ? node.parentElement : node;
+      const targetNode = target.parentElement?.localName === 'visual-editor-item' && move.position !== 'inside' ? target.parentElement : target;
+      if (patch.route !== undefined) {
+        const parent = moving.parentNode, next = moving.nextSibling;
+        remember(node,'move:'+move.key,() => {
+          if (parent?.isConnected && moving.parentNode) parent.insertBefore(moving,next?.parentNode === parent ? next : null);
+        });
+      }
+      placedMoves.set(node,move);
+      const oldKey = node.getAttribute('data-ghe-key');
+      if (patch.route !== undefined) remember(node,'move-key',() => {
+        if (oldKey === null) node.removeAttribute('data-ghe-key'); else node.setAttribute('data-ghe-key',oldKey);
+      });
+      node.setAttribute('data-ghe-key',move.key);
+      if (oldKey !== move.key) requestAnimationFrame(apply);
+      if (move.position === 'inside') { if (moving.parentNode !== targetNode || moving.nextSibling) targetNode.append(moving); }
+      else if (move.position === 'before') { if (moving.nextSibling !== targetNode) targetNode.before(moving); }
+      else if (move.position === 'after') { if (targetNode.nextSibling !== moving) targetNode.after(moving); }
+      const computed = typeof getComputedStyle === 'function' ? getComputedStyle(node) : null;
+      if (['absolute','fixed'].includes(computed?.position)) setStyle(node,'position','static',patch.route !== undefined);
+      if (computed?.order && computed.order !== '0') setStyle(node,'order','0',patch.route !== undefined);
+      if (computed?.gridArea && computed.gridArea !== 'auto' && computed.gridArea !== 'auto / auto / auto / auto') setStyle(node,'grid-area','auto',patch.route !== undefined);
+      for (const key of ['transform','translate','position','top','right','bottom','left']) {
+        if (key === 'position' && !['absolute','fixed'].includes(node.style.getPropertyValue(key))) continue;
+        if (node.style.getPropertyValue(key)) setStyle(node,key,key === 'position' ? 'static' : key === 'transform' || key === 'translate' ? 'none' : 'auto',patch.route !== undefined);
       }
     }
     for (const node of backgroundNodes.keys()) {
