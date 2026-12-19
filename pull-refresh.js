@@ -36,10 +36,10 @@ function hasScrollableParent(node){
  }return false;
 }
 document.addEventListener('input',e=>{
- if(e.target&&e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))dirty=true;
+ if(e.target&&e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]')&&!e.target.closest('[data-refresh-readonly]'))dirty=true;
 },true);
 document.addEventListener('change',e=>{
- if(e.target&&e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]'))dirty=true;
+ if(e.target&&e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]')&&!e.target.closest('[data-refresh-readonly]'))dirty=true;
 },true);
 document.addEventListener('submit',()=>{dirty=false},true);
 window.addEventListener('touchstart',e=>{

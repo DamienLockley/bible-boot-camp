@@ -1,1 +1,1 @@
-window.MINISTRY_ANALYTICS_CONFIG={enabled:false,project:'getting-to-know-jesus'};
+window.MINISTRY_ANALYTICS_CONFIG={enabled:true,project:'getting-to-know-jesus'};
