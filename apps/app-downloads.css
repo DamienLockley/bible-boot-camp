@@ -1,0 +1,35 @@
+/* Shared, deliberately scoped styles. Not applied to any study content. */
+.etbs-app-downloads { box-sizing: border-box; margin: 12px auto; padding: 10px 16px; width: min(100% - 24px, 1080px); background:#f0f5f1; color:#18382f; border:1px solid #d7e4da; border-radius:14px; font: 15px/1.45 system-ui,-apple-system,sans-serif; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.etbs-app-downloads[hidden] { display:none!important; }
+.etbs-app-downloads .app-download-edition { display:flex; align-items:center; flex:1 1 auto; gap:10px; flex-wrap:wrap; }
+.etbs-app-downloads .app-download-title { display:flex; align-items:center; gap:8px; font-weight:700; }
+.etbs-app-downloads .app-download-title img { width:34px; height:34px; object-fit:contain; }
+.etbs-app-downloads .app-download-link, .etbs-app-portal .portal-download { display:inline-flex; align-items:center; justify-content:center; gap:8px; box-sizing:border-box; min-height:44px; padding:10px 15px; background:#21483e; color:#fff; border-radius:10px; font:600 14px/1.2 system-ui,-apple-system,sans-serif; text-decoration:none; white-space:normal; }
+.etbs-app-downloads .app-download-link:hover,.etbs-app-portal .portal-download:hover { background:#356452; }
+.etbs-app-downloads .app-download-link:focus-visible,.etbs-app-portal a:focus-visible { outline:3px solid #b58c39; outline-offset:3px; }
+.etbs-app-downloads .app-platform-icon,.etbs-app-portal .app-platform-icon { box-sizing:border-box; display:inline-block; width:12px; height:18px; border:1.7px solid currentColor; border-radius:3px; position:relative; flex:none; }
+.etbs-app-downloads .app-platform-icon::after,.etbs-app-portal .app-platform-icon::after { content:""; display:block; position:absolute; bottom:2px; left:3px; right:3px; height:1px; background:currentColor; }
+.etbs-app-portal { margin:0; min-height:100vh; background:#f2f5f2; color:#172922; font:16px/1.55 system-ui,-apple-system,sans-serif; }
+.etbs-app-portal * { box-sizing:border-box; }
+.etbs-app-portal .portal-wrap { width:min(100% - 32px, 840px); margin:auto; }
+.etbs-app-portal .portal-header { background:#21483e; color:#fff; border-bottom:3px solid #c4a565; }
+.etbs-app-portal .portal-top { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:14px 0; }
+.etbs-app-portal .portal-brand { display:flex; align-items:center; gap:9px; color:#fff; font-weight:750; font-size:clamp(16px,4vw,23px); text-decoration:none; }
+.etbs-app-portal .portal-brand img { width:46px; height:46px; object-fit:contain; }
+.etbs-app-portal .portal-languages { display:flex; gap:5px; }
+.etbs-app-portal .portal-languages a { color:white; border:1px solid #81a094; border-radius:8px; padding:7px 10px; text-decoration:none; font-size:14px; }
+.etbs-app-portal .portal-languages a[aria-current] { background:white; color:#21483e; border-color:white; font-weight:700; }
+.etbs-app-portal main { padding:24px 0 40px; }
+.etbs-app-portal h1 { font-size:clamp(28px,6vw,39px); line-height:1.15; margin:10px 0; letter-spacing:-.025em; }
+.etbs-app-portal #apps-intro { color:#53645d; margin:0 0 24px; }
+.etbs-app-portal #apps-list { display:grid; grid-template-columns:1fr; gap:16px; }
+.etbs-app-portal .portal-card { background:white; border:1px solid #dce5dd; border-radius:18px; padding:20px; box-shadow:0 4px 16px #18382a08; }
+.etbs-app-portal .portal-card h2 { margin:0; font-size:22px; line-height:1.25; color:#21483e; }
+.etbs-app-portal .portal-card p { margin:5px 0 16px; color:#52645d; }
+.etbs-app-portal .portal-platforms { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); }
+.etbs-app-portal .portal-platform { border:1px solid #e1e7e2; background:#f8faf8; border-radius:12px; padding:14px; }
+.etbs-app-portal .portal-platform h3 { margin:0 0 7px; font-size:17px; }
+.etbs-app-portal .portal-platform p { margin:3px 0 10px; font-size:14px; }
+.etbs-app-portal .portal-download { width:100%; }
+.etbs-app-portal .portal-back { color:#21483e; display:inline-block; margin-top:22px; font-weight:650; }
+@media(max-width:520px){.etbs-app-downloads .app-download-title{width:100%}.etbs-app-downloads .app-download-link{flex:1}.etbs-app-portal .portal-card{padding:16px}}
