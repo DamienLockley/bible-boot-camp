@@ -53,4 +53,15 @@ public release record includes its size, SHA-256 and public signing
 certificate fingerprint. Do not change the signer for future releases:
 existing installations depend on the same signing certificate. Keep the
 private key only with the owner. Privacy and support information is visible
-on the GTKJ download page. iOS and ETBS-Library remain pending.
+on the GTKJ download page. iOS remains pending.
+
+## First public ETBS-Library Android release
+
+V0.1.0 (production application ID `org.endtimebiblestudies.library`, build 1).
+The owner supplied the locally signed production APK following the signing and
+phone-testing handoff. The APK's v2 and v3 cryptographic signatures and content
+digests were independently verified, and every application file matches the
+unsigned production candidate. The public release record includes the size,
+SHA-256 and public signing certificate fingerprint. Future ETBS-Library updates
+must use the same dedicated library signing key; do not use the GTKJ key.
+The iOS release remains pending.

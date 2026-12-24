@@ -21,6 +21,7 @@ for(const edition of Object.keys(actual)){
   assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),release.sha256,'Published APK checksum');
   assert.match(release.signerSha256,/^[a-f0-9]{64}$/,'Missing publisher certificate fingerprint');
   if(edition==='gtkj')assert.equal(release.signerSha256,'f20cb4fec0b67ad05a4ee43964f510cb580b884505e47f7b650473706db395f4','GTKJ signing certificate must remain compatible with existing installations');
+  if(edition==='library')assert.equal(release.signerSha256,'33126bcfe666c009652d7a9961ca9a71bcf6c7a24bfebf217e2fe0e7ec57f27d','ETBS-Library signing certificate must remain compatible with existing installations');
 }
 const none={status:'pending'};const pending=readManifest({schemaVersion:1,apps:{gtkj:{android:none,ios:none},library:{android:none,ios:none}}});assert.equal(pending.gtkj.android,null);assert.equal(pending.library.ios,null);
 const ready={status:'released',version:'1.0.0',build:10,url:site+'/apps/downloads/gtkj-1.0.0.apk'};
