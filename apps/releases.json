@@ -20,14 +20,14 @@
     "library": {
       "android": {
         "status": "released",
-        "version": "0.1.0",
-        "build": 1,
-        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.0.apk",
+        "version": "0.1.1",
+        "build": 2,
+        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.1.apk",
         "sizeBytes": 988440,
-        "sha256": "73a54163a8b7e037a316ca5098c91dd938e980cdf2a6afd3d96f749b64fb9bd0",
+        "sha256": "33e7268f0dd84c7e899e94139f4f5e733e18f50cb6cc1300f1e3ab238245f143",
         "signerSha256": "33126bcfe666c009652d7a9961ca9a71bcf6c7a24bfebf217e2fe0e7ec57f27d",
-        "notesEN": "First public Android release. Includes seven study websites in English and Tagalog, verified account sign-in, saved pages and manual update checks.",
-        "notesTL": "Unang pampublikong bersyon para sa Android. May pitong website ng pag-aaral sa Ingles at Tagalog, beripikadong pag-sign in, mga naka-save na pahina, at manu-manong pagsuri ng mga update."
+        "notesEN": "Fixed the brief sign-in screen flash when returning to Home. Improved navigation stability.",
+        "notesTL": "Inayos ang panandaliang paglitaw ng sign-in screen kapag bumabalik sa Home. Pinahusay ang katatagan ng nabigasyon."
       },
       "ios": {
         "status": "pending"
