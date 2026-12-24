@@ -46,3 +46,52 @@ assert.equal(languagePath('/',true),'/tl/');
 assert.equal(languagePath('/creation/',true),'/creation/tl/');
 assert.equal(homeEdition(new URL(site+'/daniel/?_refresh=123')),'library');
 console.log('PASS: all 16 home routes, study-only exclusions, embedded-reader detection, pending-release and trusted-download validation.');
+
+/* Execute the actual browser renderer and the delegated Links share handler in
+   a minimal DOM harness. The production native share sheet is OS-managed. */
+const vm=require('node:vm');
+async function testQrSharing(tl){
+  class Node{
+    constructor(tag){this.tagName=tag;this.children=[];this.dataset={};this.className='';this.attributes={};this.textContent='';this.isConnected=true;this.classList={add(){},remove(){}};}
+    append(...nodes){this.children.push(...nodes);for(const node of nodes)node.parentNode=this;}
+    setAttribute(key,value){this.attributes[key]=value;}
+    remove(){if(this.parentNode)this.parentNode.children=this.parentNode.children.filter(n=>n!==this);this.isConnected=false;}
+    closest(selector){return selector.includes('.app-qr-share')&&this.className==='app-qr-share'?this:null;}
+  }
+  const listeners={},head=new Node('head'),header=new Node('header'),main=new Node('main'),body=new Node('body');
+  body.append(main);main.append(header);main.querySelector=selector=>selector==='header'?header:null;
+  const doc={head,body,createElement:tag=>new Node(tag),createTextNode:text=>Object.assign(new Node('#text'),{textContent:text}),
+    querySelector:selector=>selector==='main'?main:selector==='header'?header:null,
+    getElementById:id=>head.children.find(n=>n.id===id)||null,
+    addEventListener:(type,fn)=>(listeners[type]??=[]).push(fn)};
+  const shared=[],copied=[],prompts=[];let mode='native';
+  const navigator={userAgent:'Mobile Safari',share:async data=>{shared.push(data);if(mode==='cancel')throw Object.assign(Error('cancelled'),{name:'AbortError'});if(mode==='fallback')throw Error('unavailable');},
+    clipboard:{writeText:async url=>copied.push(url)}};
+  const pathname=tl?'/links/tl/':'/links/';
+  const win={document:doc,navigator,location:{pathname,href:site+pathname},addEventListener(){},setTimeout(){},isSecureContext:true,prompt:(label,url)=>prompts.push(url)};
+  const context=vm.createContext({window:win,document:doc,navigator,URL,fetch:async()=>({ok:false}),setTimeout(){}});
+  const html=fs.readFileSync(path.join(__dirname,'..','links',...(tl?['tl']:[]),'index.html'),'utf8');
+  const shareScript=Array.from(html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g),match=>match[1]).find(source=>source.includes('async function copyLink(url)'));
+  assert(shareScript,'Links share handler must be present');
+  vm.runInContext(shareScript,context);
+  vm.runInContext(fs.readFileSync(path.join(__dirname,'app-downloads.js'),'utf8'),context);
+  const panel=header.children.find(node=>node.className.includes('app-qr-panel'));
+  assert(panel&&panel.children.length===2);
+  for(const [i,id] of ['gtkj','library'].entries()){
+    const card=panel.children[i],open=card.children[0],actions=card.children[1],button=actions.children[1];
+    const expected=site+'/apps/'+id+'/?lang='+(tl?'tl':'en');
+    assert.equal(open.tagName,'a');assert.equal(open.href,expected);
+    assert.equal(button.tagName,'button');assert.equal(button.type,'button');
+    assert.equal(button.dataset.shareUrl,expected);
+    assert.equal(button.textContent,tl?'Ibahagi':'Share');
+    const click=()=>listeners.click[0]({target:button,preventDefault(){},stopPropagation(){}});
+    mode='native';await click();assert.equal(shared.at(-1).url,expected);
+    mode='fallback';await click();assert.equal(copied.at(-1),expected);
+    assert.equal(button.textContent,tl?'Nakopya!':'Copied!');
+    const count=copied.length;mode='cancel';await click();assert.equal(copied.length,count);
+  }
+}
+(async()=>{
+  await testQrSharing(false);await testQrSharing(true);
+  console.log('PASS: both QR cards share the matching language-specific portal, use clipboard fallback, and respect cancellation.');
+})().catch(error=>{console.error(error);process.exitCode=1;});

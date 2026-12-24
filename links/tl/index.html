@@ -477,8 +477,10 @@
     try{copied=document.execCommand('copy')}catch(e){}
     textarea.remove();return copied;
   }
-  document.querySelectorAll('.share-site').forEach(button=>{
-    button.addEventListener('click',async event=>{
+  // Delegate so dynamically rendered app QR cards use the very same share flow.
+  document.addEventListener('click',async event=>{
+      const button=event.target.closest?.('.share-site,.app-qr-share');
+      if(!button)return;
       event.preventDefault();event.stopPropagation();
       const url=button.dataset.shareUrl,title=button.dataset.shareTitle;
       if(!url)return;
@@ -493,7 +495,6 @@
       }else{
         window.prompt('Kopyahin ang link ng '+title+':',url);
       }
-    });
   });
 })();
 </script>
@@ -846,4 +847,4 @@
 </script>
 
 
-<script id="etbs-app-downloads-loader" defer src="/apps/app-downloads.js?v=3"></script></body></html>
+<script id="etbs-app-downloads-loader" defer src="/apps/app-downloads.js?v=4"></script></body></html>

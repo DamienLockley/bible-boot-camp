@@ -87,7 +87,7 @@
   }
   function injectCss(){
     if(doc.getElementById('etbs-app-downloads-css'))return;
-    const link=el('link');link.id='etbs-app-downloads-css';link.rel='stylesheet';link.href='/apps/app-downloads.css?v=3';doc.head.append(link);
+    const link=el('link');link.id='etbs-app-downloads-css';link.rel='stylesheet';link.href='/apps/app-downloads.css?v=4';doc.head.append(link);
   }
   function titleFor(id,tl){return id==='library'?'Daniel & Revelation':text(tl,'New Believers','Mga Bagong Mananampalataya')}
   function home(){
@@ -111,13 +111,20 @@
       if(edition==='all'){
         // QR images are local and contain the exact bilingual portal URL.
         for(const id of ['gtkj','library']){
-          const card=el('a','app-qr-card');
-          card.href=getPortalURL(id,null,tl);
+          const card=el('div','app-qr-card');
+          const url=getPortalURL(id,null,tl);
+          const open=el('a','app-qr-open');open.href=url;
+          open.setAttribute('aria-label',text(tl,'Open ','Buksan ang ')+EDITIONS[id].name+' '+text(tl,'app download page','download page ng app'));
           const img=el('img','app-qr-image');img.src='/apps/qr-'+id+'-'+(tl?'tl':'en')+'.png';img.width=112;img.height=112;img.alt='';
           const copy=el('div','app-qr-copy');
-          copy.append(el('strong',null,titleFor(id,tl)),el('span',null,EDITIONS[id].name),
-            el('span','app-qr-action',text(tl,'Scan or tap to open','I-scan o pindutin upang buksan')+' ›'));
-          card.append(img,copy);panel.append(card);
+          copy.append(el('strong',null,titleFor(id,tl)),el('span',null,EDITIONS[id].name));
+          open.append(img,copy);
+          const actions=el('div','app-qr-actions');
+          const share=el('button','app-qr-share',text(tl,'Share','Ibahagi'));
+          share.type='button';share.dataset.shareUrl=url;share.dataset.shareTitle=EDITIONS[id].name+' | EndTimeBibleStudies';
+          share.setAttribute('aria-label',text(tl,'Share ','Ibahagi ang ')+EDITIONS[id].name+' '+text(tl,'app download page','download page ng app'));
+          actions.append(el('span','app-qr-action',text(tl,'Open','Buksan')+' ›'),share);
+          card.append(open,actions);panel.append(card);
         }
       } else {
         const group=el('div','app-download-edition'),title=el('span','app-download-title');
