@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const {homeEdition,isApp,safeRelease,readManifest,getPortalURL}=require('./app-downloads.js');
+const {homeEdition,isApp,safeRelease,readManifest,getPortalURL,portalEdition,sourceStudy,languagePath}=require('./app-downloads.js');
 const site='https://endtimebiblestudies.org';
 for(const path of ['/','/tl/','/creation/','/creation/tl/index.html','/bible-answers/','/bible-answers/tl/','/steps-to-christ/','/steps-to-christ/tl/'])assert.equal(homeEdition(new URL(site+path)),'gtkj');
 for(const path of ['/daniel/','/daniel/tl/','/revelation/','/teachers-guide/tl/'])assert.equal(homeEdition(new URL(site+path)),'library');
@@ -17,5 +17,18 @@ for(const url of ['http://endtimebiblestudies.org/apps/downloads/app.apk','https
 assert(!safeRelease({...ready,build:-1},'gtkj','android'));
 assert(!safeRelease({...ready,version:'0.1.3-preview'},'gtkj','android'));
 assert.throws(()=>readManifest({schemaVersion:1,apps:{gtkj:{android:ready,ios:{status:'pending'}}}}));
-assert.equal(getPortalURL('gtkj','android',true),site+'/apps/?edition=gtkj&platform=android&lang=tl');
+assert.equal(getPortalURL('gtkj','android',true),site+'/apps/gtkj/?platform=android&lang=tl');
+assert.equal(getPortalURL('library',null,false),site+'/apps/library/?lang=en');
+assert.equal(getPortalURL('gtkj',null,true,'creation'),site+'/apps/gtkj/?lang=tl&from=creation');
+assert.equal(getPortalURL('gtkj',null,false,'https://evil.test'),site+'/apps/gtkj/?lang=en');
+assert.equal(portalEdition(new URL(site+'/apps/?edition=library')),'library');
+assert.equal(portalEdition(new URL(site+'/apps/gtkj/?edition=library')),'gtkj');
+assert.equal(portalEdition(new URL(site+'/apps/library/')),'library');
+assert.equal(sourceStudy('gtkj','/creation/tl/index.html'),'creation');
+assert.equal(sourceStudy('gtkj','/tl/'),'gtkj');
+assert.equal(sourceStudy('library','/daniel/index.html'),'daniel');
+assert.equal(sourceStudy('library','/creation/'),null);
+assert.equal(languagePath('/',true),'/tl/');
+assert.equal(languagePath('/creation/',true),'/creation/tl/');
+assert.equal(homeEdition(new URL(site+'/daniel/?_refresh=123')),'library');
 console.log('PASS: all 16 home routes, study-only exclusions, embedded-reader detection, pending-release and trusted-download validation.');

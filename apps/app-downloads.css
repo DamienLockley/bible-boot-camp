@@ -33,3 +33,26 @@
 .etbs-app-portal .portal-download { width:100%; }
 .etbs-app-portal .portal-back { color:#21483e; display:inline-block; margin-top:22px; font-weight:650; }
 @media(max-width:520px){.etbs-app-downloads .app-download-title{width:100%}.etbs-app-downloads .app-download-link{flex:1}.etbs-app-portal .portal-card{padding:16px}}
+
+/* Always-visible website choice (even before production releases). */
+.etbs-app-downloads .app-download-edition { justify-content:space-between; width:100%; }
+.etbs-app-downloads .app-download-name { display:flex; flex-direction:column; gap:1px; }
+.etbs-app-downloads .app-download-name small { color:#53645d; font-size:12px; font-weight:400; }
+.etbs-app-downloads .app-download-actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.etbs-app-downloads .app-download-status { font-size:12px; color:#53645d; }
+.etbs-app-downloads .app-continue { box-sizing:border-box; min-height:44px; border:1px solid #21483e; background:#fff; color:#21483e; border-radius:10px; padding:10px 15px; font:600 14px/1.2 system-ui,-apple-system,sans-serif; cursor:pointer; }
+.etbs-app-downloads .app-download-other { color:#21483e; font-weight:600; }
+.etbs-app-downloads.app-qr-panel { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); max-width:880px; padding:10px; gap:10px; }
+.etbs-app-downloads .app-qr-card { display:flex; align-items:center; gap:12px; background:#fff; color:#21483e; border:1px solid #d7e4da; border-radius:11px; padding:10px; text-decoration:none; min-width:0; }
+.etbs-app-downloads .app-qr-card:hover { border-color:#b58c39; }
+.etbs-app-downloads .app-qr-image { display:block; width:112px; height:112px; max-width:100%; object-fit:contain; flex:none; image-rendering:pixelated; }
+.etbs-app-downloads .app-qr-copy { display:flex; flex-direction:column; gap:3px; min-width:0; }
+.etbs-app-downloads .app-qr-copy strong { font-size:17px; line-height:1.2; }
+.etbs-app-downloads .app-qr-copy span { font-size:12px; color:#53645d; }
+.etbs-app-downloads .app-qr-copy .app-qr-action { color:#21483e; font-weight:700; }
+.etbs-app-portal .portal-continue { display:flex; align-items:center; justify-content:center; padding:13px 18px; min-height:48px; border:2px solid #21483e; background:#fff; color:#21483e; text-decoration:none; border-radius:11px; margin:0 0 18px; font-weight:750; text-align:center; }
+.etbs-app-portal .portal-study-section { margin:22px 0 0; }
+.etbs-app-portal .portal-study-section h2 { font-size:20px; margin:0 0 10px; }
+.etbs-app-portal .portal-study-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:8px; }
+.etbs-app-portal .portal-study-link { background:#fff; border:1px solid #d7e4da; border-radius:9px; padding:12px; text-decoration:none; color:#21483e; font-weight:650; }
+@media(max-width:520px) { .etbs-app-downloads .app-download-actions{width:100%}.etbs-app-downloads .app-continue { flex:1 }.etbs-app-downloads .app-qr-card { flex-direction:column; text-align:center; gap:4px; padding:7px 4px; }.etbs-app-downloads .app-qr-copy strong { font-size:15px }.etbs-app-downloads .app-qr-image { width:106px;height:106px; } }

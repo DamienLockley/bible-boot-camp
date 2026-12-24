@@ -1,12 +1,13 @@
 # EndTimeBibleStudies app distribution
 
-The existing GitHub Pages deployment hosts the official download portal at
-`/apps/`. No Render service is required. The private mobile source lives in
+The existing GitHub Pages deployment hosts two official download pages at
+`/apps/gtkj/` (Get to Know Jesus / new believers) and
+`/apps/library/` (Daniel & Revelation / ETBS-Library). The original
+`/apps/?edition=...` URLs still work for earlier app builds. No Render service is required. The private mobile source lives in
 `ETBS-Mobile-Apps`, and must remain private. Never publish debug/preview APKs,
 signing credentials, private keys, Firebase secrets or unsigned iOS archives.
 
-`apps/releases.json` is the single public catalogue. A pending record hides its
-platform's download button on the associated site home pages. Once a
+`apps/releases.json` is the single public catalogue. A pending record hides actual install links; the home-page app choice and both Links QR codes remain visible so visitors can still open the studies online. Once a
 production Android app has been signed with a permanently retained release
 key, tested on actual devices, and approved for public distribution, upload
 its signed APK to `apps/downloads/` or use its Google Play URL. For iPhone,
@@ -34,8 +35,7 @@ public download. The official portal validates URL shapes (same-origin
 `/apps/downloads/*.apk`, the matching Google Play listing, or an Apple App
 Store listing). Change the manifest and binary together in a single commit.
 
-Buttons appear only on the mapped site home routes, only for released
-platforms, and never in readers that append `ETBSMobileApp/1` to their user
+The app choice appears above the study content on the mapped home routes. Actual platform install links appear only for released platforms. The original printed GTKJ and Creation QR destinations remain unchanged; each home page now provides a choice to open the relevant download page or continue to the studies without redirecting existing users. Links has two locally generated, language-specific QR codes at the top. No app-download UI appears in readers that append `ETBSMobileApp/1` to their user
 agent. The Website Manager preserves the shared script loader on builds.
 The download page and manual update checks use the same catalogue.
 

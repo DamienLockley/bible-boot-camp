@@ -15,7 +15,7 @@
     const path=normalize(url.pathname);
     if(!Object.prototype.hasOwnProperty.call(HOME_ROUTES,path))return null;
     if(!['','#home','#main','#sections','#top','#pagetop','#chapters','#book-overview'].includes(url.hash.toLowerCase()))return null;
-    for(const k of url.searchParams.keys())if(!/^utm_|^(fbclid|gclid)$/i.test(k))return null;
+    for(const k of url.searchParams.keys())if(!/^utm_|^(fbclid|gclid|_refresh)$/i.test(k))return null;
     return HOME_ROUTES[path];
   }
   function isApp(ua){return String(ua).includes(UA_MARKER)}
@@ -50,14 +50,30 @@
     }
     return releases;
   }
-  function getPortalURL(edition,platform,tl){
-    const url=new URL('/apps/',HOST);
-    if(edition!=='all')url.searchParams.set('edition',edition);
-    if(platform)url.searchParams.set('platform',platform);
+  const STUDIES={
+    gtkj:[['gtkj','Get to Know Jesus','Kilalanin si Hesus','/'],['creation','Creation','Paglikha','/creation/'],['answers','Bible Answers','Mga Sagot sa Bibliya','/bible-answers/'],['steps','Steps to Christ','Steps to Christ','/steps-to-christ/']],
+    library:[['daniel','Daniel','Daniel','/daniel/'],['revelation','Revelation','Apocalipsis','/revelation/'],['teachers','Teachers Guide','Gabay ng Guro','/teachers-guide/'],['links','All study websites','Lahat ng website ng pag-aaral','/links/']]
+  };
+  function languagePath(path,tl){return tl?path+'tl/':path}
+  function portalEdition(url){
+    const path=normalize(url.pathname);
+    if(path==='/apps/library/')return 'library';
+    if(path==='/apps/gtkj/')return 'gtkj';
+    return url.searchParams.get('edition')==='library'?'library':'gtkj';
+  }
+  function sourceStudy(edition,path){
+    const enPath=normalize(path).replace(/tl\/$/,'');
+    return STUDIES[edition]?.find(entry=>entry[3]===enPath)?.[0]||null;
+  }
+  function getPortalURL(edition,platform,tl,from){
+    const id=edition==='library'?'library':'gtkj';
+    const url=new URL('/apps/'+id+'/',HOST);
+    if(PLATFORMS[platform])url.searchParams.set('platform',platform);
     url.searchParams.set('lang',tl?'tl':'en');
+    if(STUDIES[id].some(entry=>entry[0]===from))url.searchParams.set('from',from);
     return url.href;
   }
-  if(typeof module==='object'&&module.exports){module.exports={homeEdition,isApp,safeRelease,readManifest,getPortalURL};return}
+  if(typeof module==='object'&&module.exports){module.exports={homeEdition,isApp,safeRelease,readManifest,getPortalURL,portalEdition,sourceStudy,languagePath};return}
   if(!root.document||root.__ETBS_APP_DOWNLOADS__)return;
   root.__ETBS_APP_DOWNLOADS__=true;
   const doc=root.document;
@@ -71,77 +87,111 @@
   }
   function injectCss(){
     if(doc.getElementById('etbs-app-downloads-css'))return;
-    const link=el('link');link.id='etbs-app-downloads-css';link.rel='stylesheet';link.href='/apps/app-downloads.css?v=1';doc.head.append(link);
+    const link=el('link');link.id='etbs-app-downloads-css';link.rel='stylesheet';link.href='/apps/app-downloads.css?v=2';doc.head.append(link);
   }
-  async function home(){
+  function titleFor(id,tl){return id==='library'?'Daniel & Revelation':text(tl,'New Believers','Mga Bagong Mananampalataya')}
+  function home(){
     // Native readers identify themselves before any page script runs.
     if(isApp(root.navigator.userAgent))return;
     if(!HOME_ROUTES[normalize(root.location.pathname)])return;
-    let releases;
-    try{releases=await load()}catch(_){return}
-    const tl=/\/tl\/?$/.test(normalize(root.location.pathname))||normalize(root.location.pathname)==='/tl/';
-    let panel=null, renderedEdition=null;
-    function refresh(){
+    const tl=/\/tl\/$/.test(normalize(root.location.pathname));
+    let panel=null, renderedEdition=null, releases=null, releaseChecked=false;
+    function refresh(force=false){
       const edition=homeEdition(new URL(root.location.href));
-      if(edition===renderedEdition&&panel?.isConnected)return;
+      if(!force&&edition===renderedEdition&&panel?.isConnected)return;
       if(panel){panel.remove();panel=null}
       renderedEdition=null;
       if(!edition)return;
-      const ids=edition==='all'?Object.keys(EDITIONS):[edition];
-      const available=ids.filter(id=>Object.keys(PLATFORMS).some(p=>releases[id][p]));
-      if(!available.length)return;
       const main=doc.querySelector('main');
+      const header=doc.querySelector('header');
       if(!main||!main.parentNode)return;
       injectCss();
-      panel=el('aside','etbs-app-downloads');
+      panel=el('aside','etbs-app-downloads'+(edition==='all'?' app-qr-panel':''));
       panel.setAttribute('aria-label',text(tl,'Mobile app downloads','Mga app para sa mobile'));
-      for(const id of available){
-        const group=el('div','app-download-edition'),title=el('span','app-download-title');
-        const logo=el('img');logo.src='/etbs-official-header-icon.png';logo.alt='';logo.width=34;logo.height=34;
-        title.append(logo,doc.createTextNode(EDITIONS[id].name));group.append(title);
-        for(const platform of Object.keys(PLATFORMS)){
-          if(!releases[id][platform])continue;
-          const link=el('a','app-download-link');link.href=getPortalURL(id,platform,tl);
-          link.append(platformIcon(),doc.createTextNode(platform==='android'?text(tl,'Get Android app','Kunin ang Android app'):text(tl,'Get iPhone app','Kunin ang iPhone app')));
-          group.append(link);
+      if(edition==='all'){
+        // QR images are local and contain the exact bilingual portal URL.
+        for(const id of ['gtkj','library']){
+          const card=el('a','app-qr-card');
+          card.href=getPortalURL(id,null,tl);
+          const img=el('img','app-qr-image');img.src='/apps/qr-'+id+'-'+(tl?'tl':'en')+'.png';img.width=112;img.height=112;img.alt='';
+          const copy=el('div','app-qr-copy');
+          copy.append(el('strong',null,titleFor(id,tl)),el('span',null,EDITIONS[id].name),
+            el('span','app-qr-action',text(tl,'Scan or tap · App & websites','I-scan o pindutin · App at mga website')));
+          card.append(img,copy);panel.append(card);
         }
-        panel.append(group);
+      } else {
+        const group=el('div','app-download-edition'),title=el('span','app-download-title');
+        const logo=el('img');logo.src='/etbs-official-header-icon.png';logo.alt='';logo.width=36;logo.height=36;
+        const name=el('span','app-download-name');
+        name.append(el('strong',null,EDITIONS[edition].name+' '+text(tl,'app','app')),el('small',null,text(tl,'Keep your studies one tap away','Isang pindot lang sa iyong mga pag-aaral')));
+        title.append(logo,name);group.append(title);
+        const actions=el('div','app-download-actions');
+        const from=sourceStudy(edition,root.location.pathname);
+        const available=Object.keys(PLATFORMS).filter(p=>releases?.[edition]?.[p]);
+        if(available.length){
+          for(const platform of available){
+            const link=el('a','app-download-link');link.href=getPortalURL(edition,platform,tl,from);
+            link.append(platformIcon(),doc.createTextNode(platform==='android'?text(tl,'Get Android app','Kunin ang Android app'):text(tl,'Get iPhone app','Kunin ang iPhone app')));
+            actions.append(link);
+          }
+          if(available.length!==2){const more=el('a','app-download-other',text(tl,'Other devices','Iba pang device'));more.href=getPortalURL(edition,null,tl,from);actions.append(more)}
+        } else {
+          const link=el('a','app-download-link',text(tl,'App downloads','Mga download ng app'));
+          link.href=getPortalURL(edition,null,tl,from);actions.append(link);
+          if(releaseChecked&&releases)actions.append(el('small','app-download-status',text(tl,'Coming soon','Malapit nang ilabas')));
+        }
+        const continueButton=el('button','app-continue',text(tl,'Continue to studies','Magpatuloy sa pag-aaral'));
+        continueButton.type='button';
+        continueButton.addEventListener('click',()=>main.scrollIntoView({behavior:'smooth',block:'start'}));
+        actions.append(continueButton);group.append(actions);panel.append(group);
       }
-      main.parentNode.insertBefore(panel,main);
+      // Put the choice above the study content, but below the site header.
+      // Links has its header inside main; Daniel has a sidebar/main grid.
+      // Do not insert an extra child into that grid.
+      if(header&&header.parentNode)header.parentNode.insertBefore(panel,header.nextSibling);
+      else main.parentNode.insertBefore(panel,main);
       renderedEdition=edition;
     }
-    // The current catalog has no releases until explicitly enabled. Avoid
-    // attaching UI or observers when no platform is ready.
-    if(!Object.values(releases).some(row=>Object.values(row).some(Boolean)))return;
     refresh();
-    root.addEventListener('hashchange',refresh);
-    root.addEventListener('popstate',refresh);
-    // Some dynamic study sites change history through pushState without a
-    // hashchange event. Observe their main content and handle user navigation.
+    // Pending or offline still offers the portal and the original website.
+    // Availability only controls actual store/APK links.
+    load().then(data=>{releases=data;releaseChecked=true;refresh(true)}).catch(()=>{releaseChecked=true});
+    root.addEventListener('hashchange',()=>refresh());
+    root.addEventListener('popstate',()=>refresh());
     const main=doc.querySelector('main');
-    if(main&&root.MutationObserver)new root.MutationObserver(refresh).observe(main,{childList:true,subtree:true});
-    doc.addEventListener('click',()=>root.setTimeout(refresh,0),true);
+    if(main&&root.MutationObserver)new root.MutationObserver(()=>refresh()).observe(main,{childList:true,subtree:true});
+    doc.addEventListener('click',()=>root.setTimeout(()=>refresh(),0),true);
   }
   async function portal(){
     const params=new URL(root.location.href).searchParams;
     const tl=params.get('lang')==='tl';
-    const selected=Object.prototype.hasOwnProperty.call(EDITIONS,params.get('edition'))?params.get('edition'):'all';
+    const selected=portalEdition(new URL(root.location.href));
+    const from=STUDIES[selected].find(entry=>entry[0]===params.get('from'))||STUDIES[selected][0];
     const picked=Object.prototype.hasOwnProperty.call(PLATFORMS,params.get('platform'))?params.get('platform'):null;
     doc.documentElement.lang=tl?'tl':'en';
-    doc.title=text(tl,'Mobile apps | EndTimeBibleStudies','Mga mobile app | EndTimeBibleStudies');
-    doc.getElementById('apps-heading').textContent=text(tl,'Mobile apps','Mga mobile app');
-    doc.getElementById('apps-intro').textContent=text(tl,'Keep your Bible studies just one tap away.','Buksan ang iyong mga pag-aaral sa Bibliya sa isang pindot lamang.');
+    doc.title=EDITIONS[selected].name+' | EndTimeBibleStudies';
+    doc.getElementById('apps-heading').textContent=selected==='library'?'Daniel & Revelation':EDITIONS[selected].name;
+    doc.getElementById('apps-intro').textContent=text(tl,'Choose the app for your phone, or continue studying on the website.','Piliin ang app para sa iyong telepono, o magpatuloy sa pag-aaral sa website.');
     for(const id of ['en','tl']){
       const link=doc.getElementById('app-lang-'+id);
-      link.href=getPortalURL(selected,picked,id==='tl');
+      link.href=getPortalURL(selected,picked,id==='tl',from[0]);
       if(id===(tl?'tl':'en'))link.setAttribute('aria-current','page');
     }
     const back=doc.getElementById('apps-back');back.href=tl?'/links/tl/':'/links/';back.textContent=text(tl,'Return to the study websites','Bumalik sa mga website ng pag-aaral');
+    const continueLink=doc.getElementById('apps-continue');
+    continueLink.href=languagePath(from[3],tl);
+    continueLink.textContent=text(tl,'Continue to ','Magpatuloy sa ')+from[tl?2:1];
+    const studyLinks=doc.getElementById('apps-study-links');
+    studyLinks.replaceChildren();
+    for(const study of STUDIES[selected]){
+      const link=el('a','portal-study-link',study[tl?2:1]);link.href=languagePath(study[3],tl);studyLinks.append(link);
+    }
+    doc.getElementById('apps-study-heading').textContent=text(tl,'Open a study website','Magbukas ng website ng pag-aaral');
     const list=doc.getElementById('apps-list');
     try{
       const releases=await load();
       list.replaceChildren();
-      for(const id of selected==='all'?Object.keys(EDITIONS):[selected]){
+      for(const id of [selected]){
         const card=el('article','portal-card'),heading=el('h2',null,EDITIONS[id].name);
         card.append(heading,el('p',null,tl?EDITIONS[id].tl:EDITIONS[id].en));
         const platforms=el('div','portal-platforms');
