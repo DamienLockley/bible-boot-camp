@@ -30,6 +30,8 @@ jobs:
           grep -q 'Mandatory pre-commit procedure' AGENTS.md || { echo "::error::Required Sites Agent instructions missing"; exit 1; }
           echo "Sites Agent instructions loaded:"
           sed -n '1,12p' AGENTS.md
+      - name: Verify app download catalogue and published APK integrity
+        run: node apps/app-downloads.test.js
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Prepare public analytics files

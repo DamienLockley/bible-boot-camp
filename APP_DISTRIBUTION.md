@@ -41,3 +41,16 @@ The download page and manual update checks use the same catalogue.
 
 Run `node apps/app-downloads.test.js` before changes. Test the actual deployment
 in ordinary browsers and in both mobile apps before enabling a release.
+
+## First public Get to Know Jesus Android release
+
+V0.1.4 (production application ID `org.endtimebiblestudies.gtkj`, build 5).
+The owner signed the production candidate on Windows and confirmed that the
+signed APK worked on a real Android phone. The APK's v2 and v3 signatures
+and its checksums were independently verified; its executable, manifest
+and resources match the unsigned CI production candidate exactly. The
+public release record includes its size, SHA-256 and public signing
+certificate fingerprint. Do not change the signer for future releases:
+existing installations depend on the same signing certificate. Keep the
+private key only with the owner. Privacy and support information is visible
+on the GTKJ download page. iOS and ETBS-Library remain pending.

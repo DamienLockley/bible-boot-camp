@@ -7,7 +7,21 @@ assert.equal(homeEdition(new URL(site+'/links/tl/')),'all');
 for(const path of ['/creation/day-1.html','/#study-1','/teachers-guide/?study=1','/daniel/#chapter1','/apps/'])assert.equal(homeEdition(new URL(site+path)),null);
 assert.equal(homeEdition(new URL(site+'/?utm_source=shared')),'gtkj');
 assert(isApp('Mozilla ETBSMobileApp/1'));assert(!isApp('Mozilla Mobile Safari'));
-readManifest(require('./releases.json'));
+const actual=readManifest(require('./releases.json'));
+const fs=require('node:fs'), path=require('node:path'), crypto=require('node:crypto');
+// The public manifest and the exact approved production binary must travel
+// together. Every direct APK release must carry its byte size and checksum.
+for(const edition of Object.keys(actual)){
+  const release=actual[edition].android;
+  if(!release||new URL(release.url).origin!==site)continue;
+  const apk=path.join(__dirname,'downloads',path.basename(new URL(release.url).pathname));
+  const bytes=fs.readFileSync(apk);
+  assert.equal(bytes.length,release.sizeBytes,'Published APK size');
+  assert.match(release.sha256,/^[a-f0-9]{64}$/,'Missing APK SHA-256');
+  assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),release.sha256,'Published APK checksum');
+  assert.match(release.signerSha256,/^[a-f0-9]{64}$/,'Missing publisher certificate fingerprint');
+  if(edition==='gtkj')assert.equal(release.signerSha256,'f20cb4fec0b67ad05a4ee43964f510cb580b884505e47f7b650473706db395f4','GTKJ signing certificate must remain compatible with existing installations');
+}
 const none={status:'pending'};const pending=readManifest({schemaVersion:1,apps:{gtkj:{android:none,ios:none},library:{android:none,ios:none}}});assert.equal(pending.gtkj.android,null);assert.equal(pending.library.ios,null);
 const ready={status:'released',version:'1.0.0',build:10,url:site+'/apps/downloads/gtkj-1.0.0.apk'};
 assert(safeRelease(ready,'gtkj','android'));

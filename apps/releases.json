@@ -2,12 +2,28 @@
   "schemaVersion": 1,
   "apps": {
     "gtkj": {
-      "android": {"status": "pending"},
-      "ios": {"status": "pending"}
+      "android": {
+        "status": "released",
+        "version": "0.1.4",
+        "build": 5,
+        "url": "https://endtimebiblestudies.org/apps/downloads/Get-to-Know-Jesus-Android-v0.1.4.apk",
+        "sizeBytes": 779300,
+        "sha256": "c4579a3a01d153bdf238d2b6c89f51ff8d3a2392712f624250570c5db00fb22e",
+        "signerSha256": "f20cb4fec0b67ad05a4ee43964f510cb580b884505e47f7b650473706db395f4",
+        "notesEN": "First public Android release. Includes English and Tagalog studies, verified account sign-in and manual update checks.",
+        "notesTL": "Unang pampublikong bersyon para sa Android. May mga pag-aaral sa Ingles at Tagalog, beripikadong pag-sign in, at manu-manong pagsuri ng mga update."
+      },
+      "ios": {
+        "status": "pending"
+      }
     },
     "library": {
-      "android": {"status": "pending"},
-      "ios": {"status": "pending"}
+      "android": {
+        "status": "pending"
+      },
+      "ios": {
+        "status": "pending"
+      }
     }
   }
 }
