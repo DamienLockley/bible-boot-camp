@@ -56,3 +56,49 @@
 .etbs-app-portal .portal-study-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:8px; }
 .etbs-app-portal .portal-study-link { background:#fff; border:1px solid #d7e4da; border-radius:9px; padding:12px; text-decoration:none; color:#21483e; font-weight:650; }
 @media(max-width:520px) { .etbs-app-downloads .app-download-actions{width:100%}.etbs-app-downloads .app-continue { flex:1 }.etbs-app-downloads .app-qr-card { flex-direction:column; text-align:center; gap:4px; padding:7px 4px; }.etbs-app-downloads .app-qr-copy strong { font-size:15px }.etbs-app-downloads .app-qr-image { width:106px;height:106px; } }
+
+/* Links: match the site's dark, gold-accented header. Keep each QR independent
+   and its full quiet zone on white. Below desktop, keep both in normal flow. */
+.app-qr-heading { position:relative; }
+.app-qr-heading .etbs-app-downloads.app-qr-panel {
+  box-sizing:border-box; width:100%; max-width:none; margin:22px 0 0; padding:0;
+  background:none; border:0; border-radius:0; gap:14px;
+  grid-template-columns:repeat(2,minmax(0,1fr)); color:#faf5e9;
+}
+.app-qr-heading .app-qr-card {
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:10px; min-width:0; padding:15px 10px 14px; text-align:center;
+  border:1px solid #b69a64; border-radius:18px;
+  background:linear-gradient(150deg,#263f3f 0%,#162831 100%);
+  color:#faf5e9; box-shadow:0 6px 22px #0003;
+  transition:border-color .18s,background .18s;
+}
+.app-qr-heading .app-qr-card:hover { border-color:#f3dca6; background:#304a4a; }
+.app-qr-heading .app-qr-card:focus-visible { outline:3px solid #f3dca6; outline-offset:3px; }
+.app-qr-heading .app-qr-image {
+  box-sizing:content-box; display:block; width:112px; height:112px; max-width:calc(100% - 16px);
+  padding:6px; border-radius:10px; background:#fff; object-fit:contain;
+}
+.app-qr-heading .app-qr-copy { align-items:center; gap:4px; }
+.app-qr-heading .app-qr-copy strong {
+  color:#fff4d8; font:600 clamp(14px,2vw,19px)/1.2 Georgia,serif; text-wrap:balance;
+}
+.app-qr-heading .app-qr-copy span { color:#d8d6c8; font:500 12px/1.35 system-ui,sans-serif; }
+.app-qr-heading .app-qr-copy .app-qr-action {
+  color:#f3d698; font-weight:700; margin-top:2px; padding:6px 9px;
+  border:1px solid #a58a58; border-radius:999px;
+}
+@media(min-width:1050px) {
+  .app-qr-heading .etbs-app-downloads.app-qr-panel {
+    position:absolute; inset:0; margin:0; display:flex; align-items:center;
+    justify-content:space-between; pointer-events:none; 
+  }
+  .app-qr-heading .app-qr-card { pointer-events:auto; width:clamp(210px,22%,248px); min-height:218px; box-sizing:border-box; }
+}
+@media(max-width:520px) {
+  .app-qr-heading .etbs-app-downloads.app-qr-panel { gap:10px; margin-top:18px; }
+  .app-qr-heading .app-qr-card { padding:11px 7px; gap:6px; }
+  .app-qr-heading .app-qr-image { width:104px; height:104px; }
+  .app-qr-heading .app-qr-copy .app-qr-action { padding:5px 6px; font-size:11px; }
+}
+@media(prefers-reduced-motion:reduce){.app-qr-heading .app-qr-card{transition:none;}}

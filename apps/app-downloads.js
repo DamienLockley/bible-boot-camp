@@ -87,7 +87,7 @@
   }
   function injectCss(){
     if(doc.getElementById('etbs-app-downloads-css'))return;
-    const link=el('link');link.id='etbs-app-downloads-css';link.rel='stylesheet';link.href='/apps/app-downloads.css?v=2';doc.head.append(link);
+    const link=el('link');link.id='etbs-app-downloads-css';link.rel='stylesheet';link.href='/apps/app-downloads.css?v=3';doc.head.append(link);
   }
   function titleFor(id,tl){return id==='library'?'Daniel & Revelation':text(tl,'New Believers','Mga Bagong Mananampalataya')}
   function home(){
@@ -103,7 +103,7 @@
       renderedEdition=null;
       if(!edition)return;
       const main=doc.querySelector('main');
-      const header=doc.querySelector('header');
+      const header=edition==='all'?main?.querySelector('header'):doc.querySelector('header');
       if(!main||!main.parentNode)return;
       injectCss();
       panel=el('aside','etbs-app-downloads'+(edition==='all'?' app-qr-panel':''));
@@ -116,7 +116,7 @@
           const img=el('img','app-qr-image');img.src='/apps/qr-'+id+'-'+(tl?'tl':'en')+'.png';img.width=112;img.height=112;img.alt='';
           const copy=el('div','app-qr-copy');
           copy.append(el('strong',null,titleFor(id,tl)),el('span',null,EDITIONS[id].name),
-            el('span','app-qr-action',text(tl,'Scan or tap · App & websites','I-scan o pindutin · App at mga website')));
+            el('span','app-qr-action',text(tl,'Scan or tap to open','I-scan o pindutin upang buksan')+' ›'));
           card.append(img,copy);panel.append(card);
         }
       } else {
@@ -148,7 +148,8 @@
       // Put the choice above the study content, but below the site header.
       // Links has its header inside main; Daniel has a sidebar/main grid.
       // Do not insert an extra child into that grid.
-      if(header&&header.parentNode)header.parentNode.insertBefore(panel,header.nextSibling);
+      if(edition==='all'&&header){header.classList.add('app-qr-heading');header.append(panel);}
+      else if(header&&header.parentNode)header.parentNode.insertBefore(panel,header.nextSibling);
       else main.parentNode.insertBefore(panel,main);
       renderedEdition=edition;
     }
