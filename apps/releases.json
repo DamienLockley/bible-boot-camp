@@ -33,7 +33,10 @@
         "notesTL": "Scrolling added to heading selections"
       },
       "ios": {
-        "status": "pending"
+        "status": "released",
+        "version": "1.0",
+        "build": 301,
+        "url": "https://apps.apple.com/app/id6852061969"
       }
     }
   }
