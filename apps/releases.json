@@ -14,7 +14,10 @@
         "notesTL": "sharing button added for app sharing"
       },
       "ios": {
-        "status": "pending"
+        "status": "released",
+        "version": "0.1.8",
+        "build": 601,
+        "url": "https://apps.apple.com/app/id6851919944"
       }
     },
     "library": {
