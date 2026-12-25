@@ -5,8 +5,10 @@
 const conf=window.SITE_CONFIG||{};
 let auth=null,db=null,current=null,hydrating=false,authFlow=false,view='signin',syncTimer=null;
 let actionCode='',actionMode='';
+let deletionAvailable=false,deleting=false,syncInFlight=null,accountOpened=false;
 const query=new URLSearchParams(location.search);
 const requestedAction=query.get('mode')||'';
+const openAccountOnLoad=query.get('account')==='manage';
 const requestedCode=query.get('oobCode')||'';
 const button=document.createElement('button');
 button.type='button';button.className='btn btn-outline';button.textContent='My account';
@@ -29,6 +31,8 @@ dialog.innerHTML=`<div class="account-inner">
     <button type="button" id="accountBack" hidden>Back to sign in</button>
   </div>
   <button type="button" id="accountLogout" class="btn btn-outline" hidden>Sign out</button>
+  <button type="button" id="accountDelete" class="btn btn-outline" style="color:#a32929;border-color:#a32929" hidden>Delete account</button>
+  <a href="/apps/gtkj/?lang=en#privacy-support" style="font-size:.88rem">Privacy & support</a>
   <p id="accountStatus" role="status" aria-live="polite" style="margin:0;overflow-wrap:anywhere"></p>
   <button type="button" id="accountClose" class="btn btn-outline">Close</button>
 </div>`;
@@ -51,31 +55,80 @@ function open(){if(!dialog.open)dialog.showModal()}
 function cleanActionUrl(){history.replaceState(null,'',location.pathname+location.hash)}
 function mode(next,keepMessage=false){
  view=next;const signed=!!current;
- const titles={signin:'Welcome back',signup:'Create your account',forgot:'Forgot your password?',recovery:'Choose a new password',signed:'My Bible study account'};
+ const titles={delete:"Delete your account",signin:'Welcome back',signup:'Create your account',forgot:'Forgot your password?',recovery:'Choose a new password',signed:'My Bible study account'};
  $('accountHeading').textContent=titles[next]||titles.signin;
  $('accountDescription').textContent=({
+   delete:"This permanently deletes your ministry account, synced study progress, notes and special study access. This cannot be undone. Enter your password and select Permanently delete account. Website progress on this device will also be cleared.",
    signin:'Sign in to continue your Bible studies on any device.',
    signup:'Create a free account to save your progress.',
    forgot:'Enter your email address and we will send you a password reset link.',
    recovery:'Enter and confirm a new password to finish resetting your account.',
    signed:`Signed in as ${current?.email||''}. Your progress is stored in your account.`
  })[next];
- $('accountForm').hidden=next==='signed';$('accountLogout').hidden=next!=='signed';
- $('accountEmailLabel').hidden=next==='recovery';
+ $('accountForm').hidden=next==='signed';$('accountLogout').hidden=next!=='signed';$('accountDelete').hidden=next!=='signed'||!deletionAvailable;
+ $('accountEmailLabel').hidden=next==='recovery'||next==='delete';
  $('accountPasswordLabel').hidden=next==='forgot';$('accountConfirmLabel').hidden=next!=='recovery';
  $('accountPasswordLabel').firstChild.textContent=next==='recovery'?'New password':'Password';
- $('accountPassword').autocomplete=next==='signin'?'current-password':'new-password';
- $('accountPrimary').textContent=({signin:'Sign in',signup:'Create account',forgot:'Send reset email',recovery:'Save new password'})[next]||'Sign in';
+ $('accountPassword').autocomplete=next==='signin'||next==='delete'?'current-password':'new-password';
+ $('accountPrimary').style.background=next==='delete'?'#a32929':'';
+ $('accountPrimary').textContent=({delete:"Permanently delete account",signin:'Sign in',signup:'Create account',forgot:'Send reset email',recovery:'Save new password'})[next]||'Sign in';
  $('accountLinks').hidden=next==='signed'||next==='recovery';
  $('accountForgot').hidden=next!=='signin';$('accountRegister').hidden=next!=='signin';
  $('accountBack').hidden=next==='signin';
+ $('accountBack').textContent=next==='delete'?"Cancel":"Back to sign in";
+ if(next==='signed'&&dialog.open&&!deletionAvailable)void checkDeletionAvailability();
  if(!keepMessage)msg('');
  button.textContent=signed?'My account ✓':'My account';
 }
-function showNormal(){mode(current?'signed':'signin');open()}
+function showNormal(){mode(current?'signed':'signin');open();if(current&&!deletionAvailable)void checkDeletionAvailability()}
 button.onclick=()=>{if(actionMode==='resetPassword')mode('recovery',true);else showNormal();open()};
-$('accountClose').onclick=()=>dialog.close();
-$('accountForgot').onclick=()=>mode('forgot');$('accountRegister').onclick=()=>mode('signup');$('accountBack').onclick=()=>mode('signin');
+$('accountClose').onclick=()=>{if(!deleting)dialog.close()};
+$('accountForgot').onclick=()=>mode('forgot');$('accountRegister').onclick=()=>mode('signup');$('accountBack').onclick=()=>{if(deleting)return;$('accountPassword').value='';mode(view==='delete'&&current?'signed':'signin')};
+$('accountDelete').onclick=()=>{if(!current||!deletionAvailable||deleting)return;$('accountPassword').value='';mode('delete')};
+dialog.addEventListener('cancel',e=>{if(deleting)e.preventDefault()});
+function deleteCallable(){return firebase.app().functions('us-central1').httpsCallable('gtkDeleteAccount')}
+async function checkDeletionAvailability(){
+ const uid=current?.uid;if(!uid||deleting)return;
+ try{
+  const result=await deleteCallable()({action:'status'});
+  if(current?.uid!==uid)return;
+  deletionAvailable=result?.data?.available===true;
+  $('accountDelete').hidden=view!=='signed'||!deletionAvailable;
+ }catch(_){if(current?.uid===uid){deletionAvailable=false;$('accountDelete').hidden=true}}
+}
+async function deleteSignedInAccount(password){
+ if(deleting||!deletionAvailable||!current||!auth?.currentUser)return;
+ if(!password){msg("Enter your password to confirm account deletion.");return}
+ const user=auth.currentUser,uid=user.uid;
+ if(uid!==current.uid)return;
+ deleting=true;authFlow=true;clearTimeout(syncTimer);
+ $('accountPrimary').disabled=true;$('accountBack').disabled=true;$('accountClose').disabled=true;
+ msg("Confirming your password and deleting your account…");
+ let deleted=false;
+ try{
+   if(syncInFlight)await syncInFlight.catch(()=>{});
+   await user.reauthenticateWithCredential(firebase.auth.EmailAuthProvider.credential(user.email,password));
+   await user.getIdToken(true);
+   if(auth.currentUser?.uid!==uid)throw Error('Account changed');
+   const result=await deleteCallable()({confirmation:'DELETE'});
+   if(result?.data?.deleted!==true)throw Error('Deletion not confirmed');
+   deleted=true;
+   try{await auth.signOut()}catch(_){}
+   current=null;deletionAvailable=false;hydrating=false;
+   window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;
+   window.BIBLE_PROGRESS?.replace({completed:[],notes:{},read:{},quizPassed:{}});
+   try{localStorage.removeItem('discover-truth-v3');localStorage.removeItem('discover-truth-tl-v1')}catch(_){}
+   window.dispatchEvent(new Event('bible-access-changed'));
+   mode('signin',true);
+   msg(result.data.cleanupPending?"Your account has been deleted. Remaining account-data cleanup is being completed.":"Your account and synced study data have been deleted.");
+ }catch(error){
+   if(deleted){current=null;mode('signin',true);msg("Your account has been deleted.")}
+   else msg(firebaseError(error));
+ }finally{
+   $('accountPassword').value='';$('accountPrimary').disabled=false;$('accountBack').disabled=false;$('accountClose').disabled=false;
+   authFlow=false;deleting=false;
+ }
+}
 function firebaseError(error){
  const messages={
   'auth/invalid-credential':'Email or password is incorrect.',
@@ -92,6 +145,7 @@ function firebaseError(error){
 $('accountForm').onsubmit=async e=>{
  e.preventDefault();if(!auth||!db){msg('Firebase is not configured. Please contact the website owner.');return}
  const email=$('accountEmail').value.trim(),password=$('accountPassword').value;
+ if(view==='delete'){await deleteSignedInAccount(password);return}
  if(view!=='recovery'&&!email){msg('Enter your email address.');return}
  if(view!=='forgot'&&password.length<8){msg('Password must be at least 8 characters long.');return}
  if(view==='recovery'&&password!==$('accountConfirmPassword').value){msg('The new passwords do not match.');return}
@@ -151,19 +205,21 @@ async function loadCloud(user){
  finally{hydrating=false;if(readSucceeded&&!hasCloudProgress)scheduleSync()}
 }
 async function flush(){
- if(!db||!current||hydrating)return;const data=window.BIBLE_PROGRESS?.get();if(!data)return;
- try{await db.collection('study_progress').doc(current.uid).set({progress:data,updated_at:firebase.firestore.FieldValue.serverTimestamp()},{mergeFields:['progress.completed','progress.notes','progress.read','progress.theme','progress.font','updated_at']})}
+ if(!db||!current||hydrating||deleting)return;const data=window.BIBLE_PROGRESS?.get();if(!data)return;
+ try{const pending=db.collection('study_progress').doc(current.uid).set({progress:data,updated_at:firebase.firestore.FieldValue.serverTimestamp()},{mergeFields:['progress.completed','progress.notes','progress.read','progress.theme','progress.font','updated_at']});syncInFlight=pending;await pending}
  catch(error){console.warn('Account save failed',error);msg('Online saving failed. Progress remains on this device.')}
+ finally{syncInFlight=null}
 }
-function scheduleSync(){if(hydrating||!current)return;clearTimeout(syncTimer);syncTimer=setTimeout(flush,800)}
+function scheduleSync(){if(hydrating||!current||deleting)return;clearTimeout(syncTimer);syncTimer=setTimeout(flush,800)}
 window.BIBLE_ACCOUNT={save:scheduleSync,isSignedIn:()=>!!current};
 async function onSession(user){
  const nextUser=user?.emailVerified?user:null;
  const changed=current?.uid!==nextUser?.uid;
- if(changed){clearTimeout(syncTimer);hydrating=true}
+ if(changed){clearTimeout(syncTimer);hydrating=true;deletionAvailable=false}
  current=nextUser;
  window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;window.dispatchEvent(new Event('bible-access-changed'));
  if(actionMode!=='resetPassword')mode(current?'signed':'signin',true);
+ if(openAccountOnLoad&&!accountOpened&&!actionMode){accountOpened=true;showNormal()}
  if(!current){hydrating=false;return 'signed-out'}
  const requestedUid=current.uid;
  const progressState=changed?await loadCloud(current):'already-loaded';

@@ -8,3 +8,20 @@ async function report(period){const [a,b]=bounds(period),snap=await days.where('
 exports.ministryReport=onCall({region:'us-central1'},async r=>{if(!r.auth?.token.gtkAdmin)throw new HttpsError('permission-denied','Administrator required');return report(r.data?.period)});
 async function send(period){const data=await report(period),res=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+key.value(),'Content-Type':'application/json','Idempotency-Key':'ministry-'+period+'-'+localDay()},body:JSON.stringify({from:from.value(),to:[to.value()],subject:'Ministry analytics — '+period,text:data.text})});if(!res.ok)throw Error('Email delivery failed: '+res.status)}
 for(const [name,period,schedule] of [['ministryDaily','day','0 7 * * *'],['ministryWeekly','week','0 7 * * 1'],['ministryMonthly','month','0 7 1 * *']])exports[name]=onSchedule({region:'us-central1',schedule,timeZone:zone,secrets:[key]},()=>send(period));
+
+// Account deletion: authorized only by the caller's verified Firebase identity.
+const {getAuth}=require('firebase-admin/auth');
+const functionsV1=require('firebase-functions/v1');
+const {DeletionError,deleteOwnAccount,cleanupDeletedAccount}=require('./account-deletion');
+exports.gtkDeleteAccount=onCall({region:'us-central1',cors:['https://endtimebiblestudies.org'],maxInstances:2},async request=>{
+ try{
+   return await deleteOwnAccount(request,{auth:getAuth(),db,serverTimestamp:()=>FieldValue.serverTimestamp()});
+ }catch(error){
+   if(error instanceof DeletionError)throw new HttpsError(error.code,error.message);
+   console.error('Account deletion request did not complete:',String(error?.code||'unknown'));
+   throw new HttpsError('internal','Account deletion did not complete. Try again, or contact support.');
+ }
+});
+exports.gtkAccountDeletionCleanup=functionsV1.region('us-central1').runWith({failurePolicy:true}).auth.user().onDelete(async user=>{
+ await cleanupDeletedAccount(db,user.uid);
+});

@@ -5,9 +5,11 @@
 const conf=window.SITE_CONFIG||{};
 let auth=null,db=null,current=null,hydrating=false,authFlow=false,view='signin',syncTimer=null;
 let actionCode='',actionMode='';
+let deletionAvailable=false,deleting=false,syncInFlight=null,accountOpened=false;
 const EMAIL_ACTION_URL='https://endtimebiblestudies.org/tl/';
 const query=new URLSearchParams(location.search);
 const requestedAction=query.get('mode')||'';
+const openAccountOnLoad=query.get('account')==='manage';
 const requestedCode=query.get('oobCode')||'';
 const button=document.createElement('button');
 button.type='button';button.className='btn btn-outline';button.textContent='Aking account';
@@ -30,6 +32,8 @@ dialog.innerHTML=`<div class="account-inner">
     <button type="button" id="accountBack" hidden>Bumalik sa pag-sign in</button>
   </div>
   <button type="button" id="accountLogout" class="btn btn-outline" hidden>Mag-sign out</button>
+  <button type="button" id="accountDelete" class="btn btn-outline" style="color:#a32929;border-color:#a32929" hidden>Burahin ang account</button>
+  <a href="/apps/gtkj/?lang=tl#privacy-support" style="font-size:.88rem">Privacy at suporta</a>
   <p id="accountStatus" role="status" aria-live="polite" style="margin:0;overflow-wrap:anywhere"></p>
   <button type="button" id="accountClose" class="btn btn-outline">Isara</button>
 </div>`;
@@ -52,31 +56,80 @@ function open(){if(!dialog.open)dialog.showModal()}
 function cleanActionUrl(){history.replaceState(null,'',location.pathname+location.hash)}
 function mode(next,keepMessage=false){
  view=next;const signed=!!current;
- const titles={signin:'Maligayang pagbabalik',signup:'Gumawa ng iyong account',forgot:'Nakalimutan mo ba ang password?',recovery:'Pumili ng bagong password',signed:'Aking account sa pag-aaral ng Biblia'};
+ const titles={delete:"Burahin ang iyong account",signin:'Maligayang pagbabalik',signup:'Gumawa ng iyong account',forgot:'Nakalimutan mo ba ang password?',recovery:'Pumili ng bagong password',signed:'Aking account sa pag-aaral ng Biblia'};
  $('accountHeading').textContent=titles[next]||titles.signin;
  $('accountDescription').textContent=({
+   delete:"Permanenteng buburahin ang iyong account sa ministeryo, naka-sync na progreso, mga tala at espesyal na access sa pag-aaral. Hindi na ito maibabalik. Ilagay ang password at piliin ang Permanenteng burahin ang account. Buburahin din ang progreso ng website sa device na ito.",
    signin:'Mag-sign in upang maipagpatuloy ang pag-aaral sa alinmang device.',
    signup:'Gumawa ng libreng account upang i-save ang iyong progreso.',
    forgot:'Ilagay ang iyong email at padadalhan ka namin ng link upang palitan ang password.',
    recovery:'Ilagay at kumpirmahin ang bagong password upang matapos ang pagpapalit.',
    signed:`Naka-sign in bilang ${current?.email||''}. Naka-save sa account mo ang iyong progreso.`
  })[next];
- $('accountForm').hidden=next==='signed';$('accountLogout').hidden=next!=='signed';
- $('accountEmailLabel').hidden=next==='recovery';
+ $('accountForm').hidden=next==='signed';$('accountLogout').hidden=next!=='signed';$('accountDelete').hidden=next!=='signed'||!deletionAvailable;
+ $('accountEmailLabel').hidden=next==='recovery'||next==='delete';
  $('accountPasswordLabel').hidden=next==='forgot';$('accountConfirmLabel').hidden=next!=='recovery';
  $('accountPasswordLabel').firstChild.textContent=next==='recovery'?'Bagong password':'Password';
- $('accountPassword').autocomplete=next==='signin'?'current-password':'new-password';
- $('accountPrimary').textContent=({signin:'Mag-sign in',signup:'Gumawa ng account',forgot:'Ipadala ang email sa pagpapalit',recovery:'I-save ang bagong password'})[next]||'Mag-sign in';
+ $('accountPassword').autocomplete=next==='signin'||next==='delete'?'current-password':'new-password';
+ $('accountPrimary').style.background=next==='delete'?'#a32929':'';
+ $('accountPrimary').textContent=({delete:"Permanenteng burahin ang account",signin:'Mag-sign in',signup:'Gumawa ng account',forgot:'Ipadala ang email sa pagpapalit',recovery:'I-save ang bagong password'})[next]||'Mag-sign in';
  $('accountLinks').hidden=next==='signed'||next==='recovery';
  $('accountForgot').hidden=next!=='signin';$('accountRegister').hidden=next!=='signin';
  $('accountBack').hidden=next==='signin';
+ $('accountBack').textContent=next==='delete'?"Kanselahin":"Bumalik sa pag-sign in";
+ if(next==='signed'&&dialog.open&&!deletionAvailable)void checkDeletionAvailability();
  if(!keepMessage)msg('');
  button.textContent=signed?'Aking account ✓':'Aking account';
 }
-function showNormal(){mode(current?'signed':'signin');open()}
+function showNormal(){mode(current?'signed':'signin');open();if(current&&!deletionAvailable)void checkDeletionAvailability()}
 button.onclick=()=>{if(actionMode==='resetPassword')mode('recovery',true);else showNormal();open()};
-$('accountClose').onclick=()=>dialog.close();
-$('accountForgot').onclick=()=>mode('forgot');$('accountRegister').onclick=()=>mode('signup');$('accountBack').onclick=()=>mode('signin');
+$('accountClose').onclick=()=>{if(!deleting)dialog.close()};
+$('accountForgot').onclick=()=>mode('forgot');$('accountRegister').onclick=()=>mode('signup');$('accountBack').onclick=()=>{if(deleting)return;$('accountPassword').value='';mode(view==='delete'&&current?'signed':'signin')};
+$('accountDelete').onclick=()=>{if(!current||!deletionAvailable||deleting)return;$('accountPassword').value='';mode('delete')};
+dialog.addEventListener('cancel',e=>{if(deleting)e.preventDefault()});
+function deleteCallable(){return firebase.app().functions('us-central1').httpsCallable('gtkDeleteAccount')}
+async function checkDeletionAvailability(){
+ const uid=current?.uid;if(!uid||deleting)return;
+ try{
+  const result=await deleteCallable()({action:'status'});
+  if(current?.uid!==uid)return;
+  deletionAvailable=result?.data?.available===true;
+  $('accountDelete').hidden=view!=='signed'||!deletionAvailable;
+ }catch(_){if(current?.uid===uid){deletionAvailable=false;$('accountDelete').hidden=true}}
+}
+async function deleteSignedInAccount(password){
+ if(deleting||!deletionAvailable||!current||!auth?.currentUser)return;
+ if(!password){msg("Ilagay ang password upang kumpirmahin ang pagbura ng account.");return}
+ const user=auth.currentUser,uid=user.uid;
+ if(uid!==current.uid)return;
+ deleting=true;authFlow=true;clearTimeout(syncTimer);
+ $('accountPrimary').disabled=true;$('accountBack').disabled=true;$('accountClose').disabled=true;
+ msg("Kinukumpirma ang password at binubura ang iyong account…");
+ let deleted=false;
+ try{
+   if(syncInFlight)await syncInFlight.catch(()=>{});
+   await user.reauthenticateWithCredential(firebase.auth.EmailAuthProvider.credential(user.email,password));
+   await user.getIdToken(true);
+   if(auth.currentUser?.uid!==uid)throw Error('Account changed');
+   const result=await deleteCallable()({confirmation:'DELETE'});
+   if(result?.data?.deleted!==true)throw Error('Deletion not confirmed');
+   deleted=true;
+   try{await auth.signOut()}catch(_){}
+   current=null;deletionAvailable=false;hydrating=false;
+   window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;
+   window.BIBLE_PROGRESS?.replace({completed:[],notes:{},read:{},quizPassed:{}});
+   try{localStorage.removeItem('discover-truth-v3');localStorage.removeItem('discover-truth-tl-v1')}catch(_){}
+   window.dispatchEvent(new Event('bible-access-changed'));
+   mode('signin',true);
+   msg(result.data.cleanupPending?"Nabura na ang iyong account. Kinukumpleto ang natitirang paglilinis ng data ng account.":"Nabura na ang iyong account at naka-sync na data ng pag-aaral.");
+ }catch(error){
+   if(deleted){current=null;mode('signin',true);msg("Nabura na ang iyong account.")}
+   else msg(firebaseError(error));
+ }finally{
+   $('accountPassword').value='';$('accountPrimary').disabled=false;$('accountBack').disabled=false;$('accountClose').disabled=false;
+   authFlow=false;deleting=false;
+ }
+}
 function firebaseError(error){
  const messages={
   'auth/invalid-credential':'Mali ang email o password.',
@@ -93,6 +146,7 @@ function firebaseError(error){
 $('accountForm').onsubmit=async e=>{
  e.preventDefault();if(!auth||!db){msg('Hindi pa nakaayos ang serbisyo ng account. Makipag-ugnayan sa may-ari ng website.');return}
  const email=$('accountEmail').value.trim(),password=$('accountPassword').value;
+ if(view==='delete'){await deleteSignedInAccount(password);return}
  if(view!=='recovery'&&!email){msg('Ilagay ang iyong email address.');return}
  if(view!=='forgot'&&password.length<8){msg('Kailangan ng hindi bababa sa 8 karakter ang password.');return}
  if(view==='recovery'&&password!==$('accountConfirmPassword').value){msg('Hindi magkatugma ang mga bagong password.');return}
@@ -152,19 +206,21 @@ async function loadCloud(user){
  finally{hydrating=false;if(readSucceeded&&!hasCloudProgress)scheduleSync()}
 }
 async function flush(){
- if(!db||!current||hydrating)return;const data=window.BIBLE_PROGRESS?.get();if(!data)return;
- try{await db.collection('study_progress').doc(current.uid).set({progress:{tagalog:data},updated_at:firebase.firestore.FieldValue.serverTimestamp()},{mergeFields:['progress.tagalog','updated_at']})}
+ if(!db||!current||hydrating||deleting)return;const data=window.BIBLE_PROGRESS?.get();if(!data)return;
+ try{const pending=db.collection('study_progress').doc(current.uid).set({progress:{tagalog:data},updated_at:firebase.firestore.FieldValue.serverTimestamp()},{mergeFields:['progress.tagalog','updated_at']});syncInFlight=pending;await pending}
  catch(error){console.warn('Account save failed',error);msg('Hindi na-save online. Nananatili ang progreso sa device na ito.')}
+ finally{syncInFlight=null}
 }
-function scheduleSync(){if(hydrating||!current)return;clearTimeout(syncTimer);syncTimer=setTimeout(flush,800)}
+function scheduleSync(){if(hydrating||!current||deleting)return;clearTimeout(syncTimer);syncTimer=setTimeout(flush,800)}
 window.BIBLE_ACCOUNT={save:scheduleSync,isSignedIn:()=>!!current};
 async function onSession(user){
  const nextUser=user?.emailVerified?user:null;
  const changed=current?.uid!==nextUser?.uid;
- if(changed){clearTimeout(syncTimer);hydrating=true}
+ if(changed){clearTimeout(syncTimer);hydrating=true;deletionAvailable=false}
  current=nextUser;
  window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;window.dispatchEvent(new Event('bible-access-changed'));
  if(actionMode!=='resetPassword')mode(current?'signed':'signin',true);
+ if(openAccountOnLoad&&!accountOpened&&!actionMode){accountOpened=true;showNormal()}
  if(!current){hydrating=false;return 'signed-out'}
  const requestedUid=current.uid;
  const progressState=changed?await loadCloud(current):'already-loaded';
