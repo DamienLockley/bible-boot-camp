@@ -20,14 +20,14 @@
     "library": {
       "android": {
         "status": "released",
-        "version": "0.1.1",
-        "build": 2,
-        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.1.apk",
+        "version": "0.1.2",
+        "build": 3,
+        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.2.apk",
         "sizeBytes": 988440,
-        "sha256": "33e7268f0dd84c7e899e94139f4f5e733e18f50cb6cc1300f1e3ab238245f143",
+        "sha256": "6b4a6e6fc1ecc1f1a3346b4f18ba67f28136b93421d700c1628fafaeba53165b",
         "signerSha256": "33126bcfe666c009652d7a9961ca9a71bcf6c7a24bfebf217e2fe0e7ec57f27d",
-        "notesEN": "Fixed the brief sign-in screen flash when returning to Home. Improved navigation stability.",
-        "notesTL": "Inayos ang panandaliang paglitaw ng sign-in screen kapag bumabalik sa Home. Pinahusay ang katatagan ng nabigasyon."
+        "notesEN": "Scrolling added to heading selections",
+        "notesTL": "Scrolling added to heading selections"
       },
       "ios": {
         "status": "pending"
