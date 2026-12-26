@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Return to your Bible study app</title>
+<style>
+:root{color-scheme:light;--green:#21483e;--ink:#182d26;--muted:#52645d}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f4f1;color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(100% - 32px,480px);margin:clamp(20px,7vh,72px) auto}
+header{display:flex;align-items:center;gap:10px;background:var(--green);color:white;padding:12px 16px;border-radius:14px}
+header img{width:36px;height:36px;object-fit:contain}
+header strong{font-size:1.05rem}
+section{background:white;border:1px solid #dce6df;border-radius:18px;padding:24px;margin-top:16px}
+h1{font-size:1.55rem;line-height:1.2;margin:0 0 12px}
+p{margin:0 0 16px;color:var(--muted)}
+#open-app{display:block;background:var(--green);color:white;border-radius:12px;padding:14px 16px;font-weight:700;text-align:center;text-decoration:none;min-height:48px}
+#open-app:focus-visible{outline:3px solid #9d7b40;outline-offset:3px}
+#fallback{margin:16px 0 0;font-size:.925rem}
+[hidden]{display:none!important}
+</style>
+<script src="return.js?v=1" defer></script>
+</head>
+<body>
+<main>
+<header><img src="/etbs-official-header-icon.png" alt=""><strong>EndTimeBibleStudies</strong></header>
+<section>
+<h1 id="heading">Return to your Bible study app</h1>
+<p id="message">After checking your email, open the app and sign in with your verified account.</p>
+<a id="open-app" hidden>Open app</a>
+<p id="fallback">If the app does not open, return to it manually and sign in. If you opened your email on another device, go back to the device where you installed the app.</p>
+<noscript>Return to your installed app manually and sign in with your verified account.</noscript>
+</section>
+</main>
+</body>
+</html>

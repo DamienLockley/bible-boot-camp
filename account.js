@@ -12,6 +12,23 @@ const activeProgressKey='discover-truth-v3';
 const progressOwnerKey='etbs-progress-owner-v2';
 const nativeApp=/ETBSMobileApp\//.test(typeof navigator!=='undefined'?navigator.userAgent||'':'');
 const nativeSessionV2=nativeApp&&/ETBSAuth\/2(?:\s|$)/.test(typeof navigator!=='undefined'?navigator.userAgent||'':'');
+// Only an updated native app advertises its own return route. A normal browser
+// or an older installed app keeps the existing, unmodified verification URL.
+const nativeReturnEdition=nativeApp?(typeof navigator!=='undefined'?navigator.userAgent||'':'').match(/(?:^|\s)ETBSReturn\/(gtkj(?:\.preview)?|library(?:\.preview)?)(?:\s|$)/)?.[1]:null;
+function verificationContinueUrl(){
+ return nativeReturnEdition
+   ? location.origin+'/apps/verify/?app='+nativeReturnEdition+'&lang=en'
+   : location.origin+location.pathname;
+}
+function approvedMobileReturn(raw){
+ try{
+   const u=new URL(raw),app=u.searchParams.get('app'),lang=u.searchParams.get('lang');
+   if(u.origin!==location.origin||u.pathname!=='/apps/verify/'||u.username||u.password||
+      !['gtkj','library','gtkj.preview','library.preview'].includes(app)||!['en','tl'].includes(lang))return null;
+   return location.origin+'/apps/verify/?app='+app+'&lang='+lang;
+ }catch(_){return null}
+}
+
 const emptyProgress=()=>({completed:[],notes:{},read:{},quizPassed:{}});
 function readLocal(key){try{return localStorage.getItem(key)}catch(_){return null}}
 function writeLocal(key,value){try{localStorage.setItem(key,value)}catch(_){}}
@@ -224,10 +241,10 @@ $('accountForm').onsubmit=async e=>{
      authFlow=true;
      const credential=await auth.signInWithEmailAndPassword(email,password);
      if(!credential.user.emailVerified){
-       await credential.user.sendEmailVerification({url:location.origin+location.pathname,handleCodeInApp:false});
+       await credential.user.sendEmailVerification({url:verificationContinueUrl(),handleCodeInApp:false});
        await auth.signOut();current=null;authFlow=false;await onSession(null);
        mode('signin',true);$('accountEmail').value=email;
-       msg('Please verify your email using the link we sent. We sent a fresh verification email just now.');open();return;
+       msg(nativeReturnEdition?'We sent a new verification email. Open it, complete verification, tap Continue, then return to the app to sign in.':'Please verify your email using the link we sent. We sent a fresh verification email just now.');open();return;
      }
      authFlow=false;
      await onSession(credential.user);
@@ -236,10 +253,10 @@ $('accountForm').onsubmit=async e=>{
    if(view==='signup'){
      authFlow=true;
      const credential=await auth.createUserWithEmailAndPassword(email,password);
-     await credential.user.sendEmailVerification({url:location.origin+location.pathname,handleCodeInApp:false});
+     await credential.user.sendEmailVerification({url:verificationContinueUrl(),handleCodeInApp:false});
      await auth.signOut();current=null;authFlow=false;await onSession(null);
      mode('signin',true);$('accountEmail').value=email;
-     msg('Your account is ready. Check your inbox and verify your email before signing in.');
+     msg(nativeReturnEdition?'Check your inbox. Verify your email, tap Continue, then return to the app to sign in.':'Your account is ready. Check your inbox and verify your email before signing in.');
    }
    if(view==='forgot'){
      await auth.sendPasswordResetEmail(email,{url:location.origin+location.pathname,handleCodeInApp:false});
@@ -326,6 +343,8 @@ async function handleEmailAction(){
  try{
    if(requestedAction==='verifyEmail'){
      await auth.applyActionCode(requestedCode);actionCode='';actionMode='';cleanActionUrl();
+     const appReturn=approvedMobileReturn(query.get('continueUrl'));
+     if(appReturn){location.replace(appReturn);return;}
      mode('signin',true);msg('Email verified. You can now sign in.');return;
    }
    if(requestedAction==='resetPassword'){

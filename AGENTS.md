@@ -33,3 +33,13 @@ These instructions apply to changes made by an automated assistant to the websit
 4. Report actual checks and the resulting commit SHA. Never assert an agent consulted this file without having fetched/read it in the current task.
 5. If the file is unavailable, **stop autonomous commits** and report the blocker rather than claiming compliance.
 6. GitHub Actions can verify that the instruction file exists and is read by the build, but cannot prove that a human or AI considered its instructions before a commit. Do not misrepresent this safeguard as a guarantee.
+
+## App-originated email verification
+- Preserve ordinary website registration and password-reset continue URLs.
+- Only an updated native app with a recognized edition marker requests the
+  dedicated /apps/verify/ return page for email verification/resend. Keep that
+  page lightweight and separate from study pages, without analytics,
+  credentials, email addresses, or verification codes in its app link.
+- Keep the return route restricted to the known app editions; the native app
+  must still verify the account with Firebase on sign-in. Run tests for the
+  browser and all native editions in both languages before deploying.
