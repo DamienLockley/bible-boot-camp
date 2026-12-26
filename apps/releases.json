@@ -23,14 +23,14 @@
     "library": {
       "android": {
         "status": "released",
-        "version": "0.1.4",
-        "build": 5,
-        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.4.apk",
-        "sizeBytes": 988440,
-        "sha256": "f9d632869aec40f9ff23f913ec8fd71631acc7819b03eba49327790c918f8d70",
+        "version": "0.1.5",
+        "build": 6,
+        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.5.apk",
+        "sizeBytes": 992536,
+        "sha256": "3efbc8b506e65fb2d04a360665db32139a6cf0ce799895b3cdb557ec08ea33d9",
         "signerSha256": "33126bcfe666c009652d7a9961ca9a71bcf6c7a24bfebf217e2fe0e7ec57f27d",
-        "notesEN": "Improved the main screen with a smaller header and removed duplicate language buttons. Language selection remains available within each study resource.",
-        "notesTL": "Pinahusay ang pangunahing screen gamit ang mas maliit na header at inalis ang mga dobleng pindutan para sa pagpili ng wika. Maaari pa ring pumili ng wika sa bawat materyal sa pag-aaral."
+        "notesEN": "Account details now in home screen",
+        "notesTL": "Account details now in home screen"
       },
       "ios": {
         "status": "released",
