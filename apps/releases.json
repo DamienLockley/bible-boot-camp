@@ -4,14 +4,14 @@
     "gtkj": {
       "android": {
         "status": "released",
-        "version": "0.1.8",
-        "build": 9,
-        "url": "https://endtimebiblestudies.org/apps/downloads/Get-to-Know-Jesus-Android-v0.1.8.apk",
-        "sizeBytes": 988440,
-        "sha256": "4fea2205c6f54dad054f737000dd37935dd0ac5f9ca02e7024eab0a3ca0a92e5",
+        "version": "0.1.9",
+        "build": 10,
+        "url": "https://endtimebiblestudies.org/apps/downloads/Get-to-Know-Jesus-Android-v0.1.9.apk",
+        "sizeBytes": 992536,
+        "sha256": "50226f02630e4420b1b14d8aa45d70eae5f13c8e1b2a6ba2e9afa74259267397",
         "signerSha256": "f20cb4fec0b67ad05a4ee43964f510cb580b884505e47f7b650473706db395f4",
-        "notesEN": "Improved the main screen with a smaller header and removed duplicate language buttons. Language selection remains available within each study resource.",
-        "notesTL": "Pinahusay ang pangunahing screen gamit ang mas maliit na header at inalis ang mga dobleng pindutan para sa pagpili ng wika. Maaari pa ring pumili ng wika sa bawat materyal sa pag-aaral."
+        "notesEN": "Account details now in home screen",
+        "notesTL": "Account details now in home screen"
       },
       "ios": {
         "status": "released",
