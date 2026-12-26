@@ -3,8 +3,17 @@ if(window.MinistryAnalytics)return;
 const cfg=window.MINISTRY_ANALYTICS_CONFIG;if(!cfg?.enabled||location.protocol!=='https:'||location.hostname!=='endtimebiblestudies.org')return;
 const parts=location.pathname.split('/').filter(Boolean),sites=['teachers-guide','bible-answers','creation','daniel','revelation'],site=sites.includes(parts[0])?parts[0]:'gtkj',lang=parts.includes('tl')?'tl':'en';
 const key='ministry-analytics-consent',idKey='ministry-analytics-browser';let last=Date.now(),busy=false;
-function preference(){try{return localStorage.getItem(key)}catch{return null}}
-function choose(v){try{localStorage.setItem(key,v);if(v!=='yes')localStorage.removeItem(idKey)}catch{}}
+// New native apps explicitly supply the installation's optional analytics choice.
+// Before a choice is made, deny tracking. Never re-prompt inside individual studies.
+// Browser visitors and older app versions retain their existing consent flow.
+const ua=String(navigator.userAgent||'');
+const appChoice=/\bETBSMobileApp\/1\b/.test(ua)?ua.match(/\bETBSAnalytics\/(yes|no|undecided)(?:\s|$)/)?.[1]:null;
+let nativeDisabled=false;
+function preference(){if(appChoice)return nativeDisabled?'no':appChoice==='undecided'?null:appChoice;try{return localStorage.getItem(key)}catch{return null}}
+function choose(v){
+ if(appChoice){if(v!=='yes'){nativeDisabled=true;try{localStorage.removeItem(idKey)}catch{}}return}
+ try{localStorage.setItem(key,v);if(v!=='yes')localStorage.removeItem(idKey)}catch{}
+}
 async function track(event){if(preference()!=='yes'||busy||!['visit','active_minute','study_start','study_complete'].includes(event))return;
 try{if(window.firebase?.apps?.length){const u=firebase.auth().currentUser;if(u&&(await u.getIdTokenResult()).claims.gtkAdmin)return;}if(sessionStorage.getItem('ministry-admin-exclude')==='yes'||localStorage.getItem('ministry-admin-exclude')==='yes')return;
 let id=localStorage.getItem(idKey);if(!id){id=crypto.randomUUID();localStorage.setItem(idKey,id)}busy=true;
@@ -13,6 +22,12 @@ window.MinistryAnalytics={track,disable:()=>choose('no')};
 function excluded(){try{return sessionStorage.getItem('ministry-admin-exclude')==='yes'||localStorage.getItem('ministry-admin-exclude')==='yes'}catch{return false}}
 function init(){
  if(excluded())return;
+ if(appChoice){
+  // Native Home > Privacy settings owns this decision, including explicit decline.
+  if(preference()==='yes')track('visit');
+  else try{localStorage.removeItem(idKey)}catch{}
+  return;
+ }
  let box;
  function showChoices(){
   if(box)return;
