@@ -4,14 +4,14 @@
     "gtkj": {
       "android": {
         "status": "released",
-        "version": "0.1.9",
-        "build": 10,
-        "url": "https://endtimebiblestudies.org/apps/downloads/Get-to-Know-Jesus-Android-v0.1.9.apk",
+        "version": "0.1.10",
+        "build": 11,
+        "url": "https://endtimebiblestudies.org/apps/downloads/Get-to-Know-Jesus-Android-v0.1.10.apk",
         "sizeBytes": 992536,
-        "sha256": "50226f02630e4420b1b14d8aa45d70eae5f13c8e1b2a6ba2e9afa74259267397",
+        "sha256": "20b3b3a77d8fe2ff639dbc29d06779aac57a36c3b7009b804372a1f4adfb0447",
         "signerSha256": "f20cb4fec0b67ad05a4ee43964f510cb580b884505e47f7b650473706db395f4",
-        "notesEN": "Account details now in home screen",
-        "notesTL": "Account details now in home screen"
+        "notesEN": "fixed account sign out memory of previous user",
+        "notesTL": "fixed account sign out memory of previous user"
       },
       "ios": {
         "status": "released",
