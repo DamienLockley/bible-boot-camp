@@ -23,14 +23,14 @@
     "library": {
       "android": {
         "status": "released",
-        "version": "0.1.6",
-        "build": 7,
-        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.6.apk",
+        "version": "0.1.8",
+        "build": 9,
+        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.8.apk",
         "sizeBytes": 992536,
-        "sha256": "d082b455cd3f7041496c3962ff4363b3fcd7674ef301284e266fb605289e5f97",
+        "sha256": "952c9c12ab080681b96b1bab86139d55d061fced11e07af299ff0ab8bb6bc01f",
         "signerSha256": "33126bcfe666c009652d7a9961ca9a71bcf6c7a24bfebf217e2fe0e7ec57f27d",
-        "notesEN": "fixed account sign out memory of previous user",
-        "notesTL": "fixed account sign out memory of previous user"
+        "notesEN": "account creation verify back to app",
+        "notesTL": "account creation verify back to app"
       },
       "ios": {
         "status": "released",
