@@ -5,6 +5,74 @@
 const conf=window.SITE_CONFIG||{};
 let auth=null,db=null,current=null,hydrating=false,authFlow=false,view='signin',syncTimer=null;
 let actionCode='',actionMode='';
+// The raw study keys are shared by every user of this browser. Associate
+// them with the verified Firebase UID and stash progress before changing users.
+const progressKeys=['discover-truth-v3','discover-truth-tl-v1'];
+const activeProgressKey='discover-truth-tl-v1';
+const progressOwnerKey='etbs-progress-owner-v2';
+const nativeApp=/ETBSMobileApp\//.test(typeof navigator!=='undefined'?navigator.userAgent||'':'');
+const nativeSessionV2=nativeApp&&/ETBSAuth\/2(?:\s|$)/.test(typeof navigator!=='undefined'?navigator.userAgent||'':'');
+const emptyProgress=()=>({completed:[],notes:{},read:{},quizPassed:{}});
+function readLocal(key){try{return localStorage.getItem(key)}catch(_){return null}}
+function writeLocal(key,value){try{localStorage.setItem(key,value)}catch(_){}}
+function removeLocal(key){try{localStorage.removeItem(key)}catch(_){}}
+function backupKey(uid,key){return 'etbs-progress-backup-v2:'+uid+':'+key}
+function stashProgress(uid){
+ for(const key of progressKeys){
+  const raw=key===activeProgressKey&&window.BIBLE_PROGRESS?.get
+     ?JSON.stringify(window.BIBLE_PROGRESS.get()):readLocal(key);
+  if(raw!==null&&raw!==undefined){
+   if(uid)writeLocal(backupKey(uid,key),raw);
+   // Legacy data has no verified owner; retain it without assigning it to
+   // a different account or uploading it to the cloud.
+   else if(!readLocal('etbs-progress-unassigned-v2:'+key))writeLocal('etbs-progress-unassigned-v2:'+key,raw);
+  }
+ }
+}
+function clearDisplayedProgress(){
+ // replace() writes through the existing progress API; callers set hydrating
+ // before clearing so blank progress cannot be synced to the departing user.
+ try{window.BIBLE_PROGRESS?.replace(emptyProgress())}finally{
+  for(const key of progressKeys)removeLocal(key);
+  removeLocal(progressOwnerKey);
+ }
+}
+function restoreOwnedProgress(uid){
+ for(const key of progressKeys){
+  const raw=readLocal(backupKey(uid,key));
+  if(raw===null)continue;
+  try{
+   const data=JSON.parse(raw);
+   if(!data||typeof data!=='object')continue;
+   if(key===activeProgressKey)window.BIBLE_PROGRESS?.replace(data);
+   else writeLocal(key,raw);
+  }catch(_){}
+ }
+}
+function changeProgressOwner(nextUid){
+ const oldUid=readLocal(progressOwnerKey)||current?.uid||null;
+ if(oldUid===nextUid&&oldUid)return;
+ // In the mobile app there is no guest journey. On migration, keep
+ // unowned legacy data separate instead of assigning it to a test account.
+ if(oldUid||nativeApp||(nextUid&&progressKeys.some(key=>readLocal(backupKey(nextUid,key))!==null))){
+  stashProgress(oldUid);
+  clearDisplayedProgress();
+  if(nextUid)restoreOwnedProgress(nextUid);
+ }
+ if(nextUid)writeLocal(progressOwnerKey,nextUid);
+}
+function clearDeletedProgress(uid){
+ for(const key of progressKeys)removeLocal(backupKey(uid,key));
+ clearDisplayedProgress();
+}
+function signalNativeExit(reason){
+ if(!nativeSessionV2)return;
+ window.__etbsAccountExit=reason;
+ // Same-origin main-frame navigation is intercepted by the native app.
+ // A local flag is also available to the account-management polling script.
+ try{location.assign(location.origin+'/?etbsNativeSession='+reason)}catch(_){}
+}
+
 let deletionAvailable=false,deleting=false,syncInFlight=null,accountOpened=false;
 const EMAIL_ACTION_URL='https://endtimebiblestudies.org/tl/';
 const query=new URLSearchParams(location.search);
@@ -102,7 +170,7 @@ async function deleteSignedInAccount(password){
  if(!password){msg("Ilagay ang password upang kumpirmahin ang pagbura ng account.");return}
  const user=auth.currentUser,uid=user.uid;
  if(uid!==current.uid)return;
- deleting=true;authFlow=true;clearTimeout(syncTimer);
+ deleting=true;authFlow=true;window.__etbsAccountExitPending=true;clearTimeout(syncTimer);
  $('accountPrimary').disabled=true;$('accountBack').disabled=true;$('accountClose').disabled=true;
  msg("Kinukumpirma ang password at binubura ang iyong account…");
  let deleted=false;
@@ -115,19 +183,20 @@ async function deleteSignedInAccount(password){
    if(result?.data?.deleted!==true)throw Error('Deletion not confirmed');
    deleted=true;
    try{await auth.signOut()}catch(_){}
-   current=null;deletionAvailable=false;hydrating=false;
+   current=null;deletionAvailable=false;hydrating=true;
    window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;
-   window.BIBLE_PROGRESS?.replace({completed:[],notes:{},read:{},quizPassed:{}});
-   try{localStorage.removeItem('discover-truth-v3');localStorage.removeItem('discover-truth-tl-v1')}catch(_){}
+   clearDeletedProgress(uid);
+   hydrating=false;
    window.dispatchEvent(new Event('bible-access-changed'));
+   signalNativeExit('deleted');
    mode('signin',true);
    msg(result.data.cleanupPending?"Nabura na ang iyong account. Kinukumpleto ang natitirang paglilinis ng data ng account.":"Nabura na ang iyong account at naka-sync na data ng pag-aaral.");
  }catch(error){
-   if(deleted){current=null;mode('signin',true);msg("Nabura na ang iyong account.")}
+   if(deleted){current=null;hydrating=true;try{clearDeletedProgress(uid)}catch(_){}hydrating=false;signalNativeExit('deleted');mode('signin',true);msg("Nabura na ang iyong account.")}
    else msg(firebaseError(error));
  }finally{
    $('accountPassword').value='';$('accountPrimary').disabled=false;$('accountBack').disabled=false;$('accountClose').disabled=false;
-   authFlow=false;deleting=false;
+   authFlow=false;deleting=false;window.__etbsAccountExitPending=false;
  }
 }
 function firebaseError(error){
@@ -188,8 +257,9 @@ $('accountForm').onsubmit=async e=>{
  finally{$('accountPrimary').disabled=false}
 };
 $('accountLogout').onclick=async()=>{
- if(!auth)return;try{await auth.signOut();current=null;clearTimeout(syncTimer);mode('signin');msg('Naka-sign out ka na.');}
+ if(!auth)return;window.__etbsAccountExitPending=true;authFlow=true;try{clearTimeout(syncTimer);await auth.signOut();await onSession(null);mode('signin');msg('Naka-sign out ka na.');}
  catch(error){msg(firebaseError(error))}
+ finally{authFlow=false;window.__etbsAccountExitPending=false}
 };
 function mergeData(cloud){const app=window.BIBLE_PROGRESS;if(!app)return;if(cloud&&typeof cloud==='object')app.replace(cloud);else scheduleSync()}
 async function loadCloud(user){
@@ -197,13 +267,15 @@ async function loadCloud(user){
  let hasCloudProgress=false,readSucceeded=false;
  try{
    const snap=await waitFor(db.collection('study_progress').doc(user.uid).get());
+   // A previous account's request may finish after logout or another login.
+   if(current?.uid!==user.uid)return 'superseded';
    readSucceeded=true;
    const cloud=snap.exists?snap.data()?.progress?.tagalog:null;
    if(cloud&&typeof cloud==='object'){window.BIBLE_PROGRESS?.replace(cloud);hasCloudProgress=true}
    return hasCloudProgress?'loaded':'empty';
  }
  catch(error){console.warn('Could not load online progress:',error);return 'failed'}
- finally{hydrating=false;if(readSucceeded&&!hasCloudProgress)scheduleSync()}
+ finally{if(current?.uid===user.uid){hydrating=false;if(readSucceeded&&!hasCloudProgress)scheduleSync()}}
 }
 async function flush(){
  if(!db||!current||hydrating||deleting)return;const data=window.BIBLE_PROGRESS?.get();if(!data)return;
@@ -215,13 +287,18 @@ function scheduleSync(){if(hydrating||!current||deleting)return;clearTimeout(syn
 window.BIBLE_ACCOUNT={save:scheduleSync,isSignedIn:()=>!!current};
 async function onSession(user){
  const nextUser=user?.emailVerified?user:null;
+ const previousUid=current?.uid||readLocal(progressOwnerKey);
  const changed=current?.uid!==nextUser?.uid;
- if(changed){clearTimeout(syncTimer);hydrating=true;deletionAvailable=false}
+ if(changed||!nextUser||readLocal(progressOwnerKey)!==nextUser.uid){
+   clearTimeout(syncTimer);hydrating=true;deletionAvailable=false;
+   changeProgressOwner(nextUser?.uid||null);
+ }
  current=nextUser;
+ if(current)window.__etbsAccountExit='';
  window.BIBLE_SELECTED_STUDIES=[];window.BIBLE_ALL_UNLOCKED=false;window.dispatchEvent(new Event('bible-access-changed'));
  if(actionMode!=='resetPassword')mode(current?'signed':'signin',true);
  if(openAccountOnLoad&&!accountOpened&&!actionMode){accountOpened=true;showNormal()}
- if(!current){hydrating=false;return 'signed-out'}
+ if(!current){hydrating=false;if(previousUid)signalNativeExit('signedout');return 'signed-out'}
  const requestedUid=current.uid;
  const progressState=changed?await loadCloud(current):'already-loaded';
  if(current?.uid!==requestedUid)return 'superseded';
@@ -233,7 +310,7 @@ async function onSession(user){
    window.dispatchEvent(new Event('bible-access-changed'));
  }catch(error){console.warn('Could not check special study access:',error)}
  finally{
-   hydrating=false;
+   if(current?.uid===requestedUid)hydrating=false;
    if(current?.uid===requestedUid&&view==='signed'){
      msg(progressState==='failed'
        ?'Naka-sign in ka na, pero hindi pa masuri ang online na progreso. Nananatiling ligtas ang progreso sa device na ito.'
