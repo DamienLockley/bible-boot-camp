@@ -43,3 +43,7 @@ These instructions apply to changes made by an automated assistant to the websit
 - Keep the return route restricted to the known app editions; the native app
   must still verify the account with Firebase on sign-in. Run tests for the
   browser and all native editions in both languages before deploying.
+
+## ETBS Library catalogue
+- The public `apps/library-catalog.json` is the shared live resource list for the next Library releases on Android and iOS. Publish both language pages and approved artwork first, then update this data-only catalogue using Website Manager → Android Apps → Library catalogue. Preserve unique stable IDs, ordered resources, bilingual paths and fallback art; do not replace the live catalogue from stale templates or delete it during site generation.
+- Keep GTKJ independent. Resource-only changes must not trigger mobile binary rebuilds, signing or App Review submission. Native releases require separate owner approval and physical-device testing.

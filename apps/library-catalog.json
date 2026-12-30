@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "edition": "library",
+  "name": "ETBS-Library",
+  "host": "endtimebiblestudies.org",
+  "resources": [
+    {
+      "id": "daniel",
+      "nameEN": "Daniel",
+      "nameTL": "Daniel",
+      "descriptionEN": "Explore the prophecies and messages of Daniel.",
+      "descriptionTL": "Tuklasin ang mga propesiya at mensahe ng Daniel.",
+      "urlEN": "https://endtimebiblestudies.org/daniel/",
+      "urlTL": "https://endtimebiblestudies.org/daniel/tl/",
+      "art": "DanielCard"
+    },
+    {
+      "id": "revelation",
+      "nameEN": "Revelation",
+      "nameTL": "Apocalipsis",
+      "descriptionEN": "Understand the prophetic messages of Revelation.",
+      "descriptionTL": "Unawain ang mga propetikong mensahe ng Apocalipsis.",
+      "urlEN": "https://endtimebiblestudies.org/revelation/",
+      "urlTL": "https://endtimebiblestudies.org/revelation/tl/",
+      "art": "RevelationCard"
+    },
+    {
+      "id": "teachers",
+      "nameEN": "Teachers Guide",
+      "nameTL": "Gabay ng Guro",
+      "descriptionEN": "Access teaching guides and supplementary Bible studies.",
+      "descriptionTL": "Buksan ang mga gabay sa pagtuturo at karagdagang pag-aaral sa Bibliya.",
+      "urlEN": "https://endtimebiblestudies.org/teachers-guide/",
+      "urlTL": "https://endtimebiblestudies.org/teachers-guide/tl/",
+      "art": "TeachersCard"
+    },
+    {
+      "id": "gtkj",
+      "nameEN": "Get to Know Jesus",
+      "nameTL": "Kilalanin si Hesus",
+      "descriptionEN": "Discover Jesus and the foundations of faith.",
+      "descriptionTL": "Kilalanin si Hesus at ang mga saligan ng pananampalataya.",
+      "urlEN": "https://endtimebiblestudies.org/",
+      "urlTL": "https://endtimebiblestudies.org/tl/",
+      "art": "GTKJCard"
+    },
+    {
+      "id": "creation",
+      "nameEN": "Creation",
+      "nameTL": "Paglikha",
+      "descriptionEN": "Explore the origins of life and God's creation.",
+      "descriptionTL": "Tuklasin ang pinagmulan ng buhay at ang paglikha ng Diyos.",
+      "urlEN": "https://endtimebiblestudies.org/creation/",
+      "urlTL": "https://endtimebiblestudies.org/creation/tl/",
+      "art": "CreationCard"
+    },
+    {
+      "id": "answers",
+      "nameEN": "Bible Answers",
+      "nameTL": "Mga Sagot sa Bibliya",
+      "descriptionEN": "Find biblical answers to common questions.",
+      "descriptionTL": "Hanapin ang mga sagot ng Bibliya sa karaniwang mga tanong.",
+      "urlEN": "https://endtimebiblestudies.org/bible-answers/",
+      "urlTL": "https://endtimebiblestudies.org/bible-answers/tl/",
+      "art": "AnswersCard"
+    },
+    {
+      "id": "steps",
+      "nameEN": "Steps to Christ",
+      "nameTL": "Steps to Christ",
+      "descriptionEN": "Read about a closer walk with Jesus.",
+      "descriptionTL": "Basahin kung paano higit na mapalapit kay Hesus.",
+      "urlEN": "https://endtimebiblestudies.org/steps-to-christ/",
+      "urlTL": "https://endtimebiblestudies.org/steps-to-christ/tl/",
+      "art": "StepsCard"
+    },
+    {
+      "id": "health",
+      "nameEN": "Health & Faith",
+      "nameTL": "Kalusugan at Pananampalataya",
+      "descriptionEN": "Explore biblical principles of health and the relationship between health and faith.",
+      "descriptionTL": "Tuklasin ang mga prinsipyo ng kalusugan sa Bibliya at ang kaugnayan ng kalusugan at pananampalataya.",
+      "urlEN": "https://endtimebiblestudies.org/health/",
+      "urlTL": "https://endtimebiblestudies.org/health/tl/",
+      "art": "HealthCard",
+      "artURL": "https://endtimebiblestudies.org/assets/health.webp"
+    }
+  ]
+}
