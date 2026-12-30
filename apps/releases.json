@@ -23,14 +23,14 @@
     "library": {
       "android": {
         "status": "released",
-        "version": "0.1.8",
-        "build": 9,
-        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.8.apk",
-        "sizeBytes": 992536,
-        "sha256": "952c9c12ab080681b96b1bab86139d55d061fced11e07af299ff0ab8bb6bc01f",
+        "version": "0.1.9",
+        "build": 10,
+        "url": "https://endtimebiblestudies.org/apps/downloads/ETBS-Library-Android-v0.1.9.apk",
+        "sizeBytes": 1140048,
+        "sha256": "b00cd5813face00c666a42cdce4bb56be80f8e1cd4e0305ec4727bf80c3b3cd8",
         "signerSha256": "33126bcfe666c009652d7a9961ca9a71bcf6c7a24bfebf217e2fe0e7ec57f27d",
-        "notesEN": "account creation verify back to app",
-        "notesTL": "account creation verify back to app"
+        "notesEN": "ETBS Library v0.1.9 – Build 10\n- Added Health & Faith studies in English and Tagalog.\n- Introduced a dynamic study library that supports new resources without reinstalling the app.\n- Added a Refresh Study List option.\n- Retains the last available study catalogue when offline.\n- Preserves existing accounts, saved pages and study progress.",
+        "notesTL": "ETBS Library v0.1.9 – Build 10\n- Added Health & Faith studies in English and Tagalog.\n- Introduced a dynamic study library that supports new resources without reinstalling the app.\n- Added a Refresh Study List option.\n- Retains the last available study catalogue when offline.\n- Preserves existing accounts, saved pages and study progress."
       },
       "ios": {
         "status": "released",
