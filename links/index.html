@@ -85,6 +85,17 @@
     .tile { aspect-ratio: 1.38; min-height: 106px; border-radius: 12px; }
     .tile span { min-width: 0; padding: 10px; font-size: clamp(1rem, 4.3vw, 1.45rem); }
   }
+
+  @media (min-width: 1050px) {
+    main > header.app-qr-heading {
+      padding-inline: calc(clamp(210px, 22%, 248px) + 16px);
+      min-height: 258px;
+      align-content: center;
+    }
+    main > header.app-qr-heading h1 {
+      font-size: clamp(2rem, 4vw, 3.75rem);
+    }
+  }
   @media (prefers-reduced-motion: reduce) { .tile { transition: none; } .tile:hover { transform: none; } }
 
 .link-card{position:relative;min-width:0}
