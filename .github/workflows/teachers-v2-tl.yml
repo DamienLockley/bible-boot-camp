@@ -44,7 +44,7 @@ jobs:
           name: teachers-tl-translation-checkpoint-${{ github.run_id }}
           path: tools/.teacher-tl-cache.json
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 7
       - name: Check language and structural consistency
         run: |
           python - <<'PY'

@@ -57,4 +57,4 @@ jobs:
           name: Teachers_Guide_V2_EN_Master
           path: output/Teachers_Guide_V2_EN_Master.docx
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7

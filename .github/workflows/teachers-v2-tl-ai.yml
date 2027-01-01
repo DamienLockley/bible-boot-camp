@@ -49,7 +49,7 @@ jobs:
           name: teachers-v2-tl-ai-checkpoint
           path: tools/.teacher-v2-ai-tl-cache.json
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 7
       - name: Validate Tagalog V2 Word and HTML package
         run: |
           python - <<'PY'

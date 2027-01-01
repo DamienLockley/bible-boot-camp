@@ -112,7 +112,7 @@ jobs:
           name: Teachers_Guide_TL_V2_Review
           path: teachers-guide/_tl_translation_work/review/Teachers_Guide_V2_TL_Review_Package.zip
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 7
       - name: Commit generated review files without publishing the website
         run: |
           git config user.name "github-actions[bot]"
